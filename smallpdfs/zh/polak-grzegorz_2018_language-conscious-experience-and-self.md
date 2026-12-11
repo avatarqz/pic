@@ -1,10 +1,10 @@
-# 语言意识体验与自我
+﻿# 语言意识体验与自我
 
 > **原文标题**：Language Conscious Experience And Self
 
 **作者**：Polak Grzegorz　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/polak-grzegorz_2018_language-conscious-experience-and-self.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/polak-grzegorz_2018_language-conscious-experience-and-self.pdf)
 
 ## 全文（机器翻译）
 

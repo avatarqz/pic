@@ -1,10 +1,10 @@
-# 巴利经名索引 A5
+﻿# 巴利经名索引 A5
 
 > **原文标题**：Pali Sutta Name Index A5
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/pali-name-index.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/pali-name-index.pdf)
 
 ## 全文（机器翻译）
 

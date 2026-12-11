@@ -1,10 +1,10 @@
-# 印度教与佛教的密宗及密宗传统 | 牛津宗教学研究百科全书
+﻿# 印度教与佛教的密宗及密宗传统 | 牛津宗教学研究百科全书
 
 > **原文标题**：Tantra and the Tantric Traditions of Hinduism and Buddhism | Oxford Research Encyclopedia of Religion
 
 **作者**：Gray David　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gray-david_2016_tantra.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gray-david_2016_tantra.pdf)
 
 ## 全文（机器翻译）
 

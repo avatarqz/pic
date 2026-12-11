@@ -1,10 +1,10 @@
-# 生存还是毁灭 | 玛莎·盖森著 | 纽约书评
+﻿# 生存还是毁灭 | 玛莎·盖森著 | 纽约书评
 
 > **原文标题**：To Be, or Not to Be | by Masha Gessen | The New York Review of Books
 
 **作者**：Gessen Masha　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gessen-masha_2018_to-be-or-not-to-be.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gessen-masha_2018_to-be-or-not-to-be.pdf)
 
 ## 全文（机器翻译）
 

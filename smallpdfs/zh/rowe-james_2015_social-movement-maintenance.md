@@ -1,10 +1,10 @@
-# 社会运动维护
+﻿# 社会运动维护
 
 > **原文标题**：Social Movement Maintenance
 
 **作者**：Rowe James　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rowe-james_2015_social-movement-maintenance.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rowe-james_2015_social-movement-maintenance.pdf)
 
 ## 全文（机器翻译）
 

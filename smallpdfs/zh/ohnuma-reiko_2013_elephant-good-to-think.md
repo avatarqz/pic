@@ -1,10 +1,10 @@
-# 2012_35_JIABS-test.indb
+﻿# 2012_35_JIABS-test.indb
 
 > **原文标题**：2012_35_JIABS-test.indb
 
 **作者**：Birgit Kellner　**年份**：2013
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ohnuma-reiko_2013_elephant-good-to-think.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ohnuma-reiko_2013_elephant-good-to-think.pdf)
 
 ## 全文（机器翻译）
 

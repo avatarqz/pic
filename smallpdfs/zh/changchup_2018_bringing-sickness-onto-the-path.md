@@ -1,10 +1,10 @@
-# 将疾病带到道路上
+﻿# 将疾病带到道路上
 
 > **原文标题**：Bringing Sickness onto the Path
 
 **作者**：Changchup　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/changchup_2018_bringing-sickness-onto-the-path.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/changchup_2018_bringing-sickness-onto-the-path.pdf)
 
 ## 全文（机器翻译）
 

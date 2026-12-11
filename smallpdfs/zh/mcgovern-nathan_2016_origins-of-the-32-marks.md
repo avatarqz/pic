@@ -1,10 +1,10 @@
-# 32相起源
+﻿# 32相起源
 
 > **原文标题**：Origins Of The 32 Marks
 
 **作者**：Mcgovern Nathan　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mcgovern-nathan_2016_origins-of-the-32-marks.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mcgovern-nathan_2016_origins-of-the-32-marks.pdf)
 
 ## 全文（机器翻译）
 

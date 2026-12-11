@@ -1,10 +1,10 @@
-# 内观禅修 – Sirimangalo.Org
+﻿# 内观禅修 – Sirimangalo.Org
 
 > **原文标题**：Vipassana Meditation – Sirimangalo.Org
 
 **作者**：Sirimangalo　**年份**：2010
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sirimangalo_2010_vipassana.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sirimangalo_2010_vipassana.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,4 +1,4 @@
----
+﻿---
 title: Indian Buddhist Theories Of Person Vasubandhus  Refutation of the Theory of a Self (Routledgecurzon Critical Studies in Buddhism)  (俱舍论破我品)
 tags:
   - mediumfiles

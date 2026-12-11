@@ -1,10 +1,10 @@
-# 坎卓的恳求
+﻿# 坎卓的恳求
 
 > **原文标题**：Khandro's Plea
 
 **作者**：Chokyi Lodro　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2021_khandros-plea.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2021_khandros-plea.pdf)
 
 ## 全文（机器翻译）
 

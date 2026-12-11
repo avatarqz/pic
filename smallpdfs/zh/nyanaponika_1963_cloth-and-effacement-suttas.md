@@ -1,10 +1,10 @@
-# 第61/62讲 《布的比喻与消隐论述：两篇讲述》
+﻿# 第61/62讲 《布的比喻与消隐论述：两篇讲述》
 
 > **原文标题**：Wh. 61/62. The Simile of the Cloth & The Discourse on Effacement: Two Discourses
 
 **作者**：Nyanaponika Thera　**年份**：1963
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanaponika_1963_cloth-and-effacement-suttas.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanaponika_1963_cloth-and-effacement-suttas.pdf)
 
 ## 全文（机器翻译）
 

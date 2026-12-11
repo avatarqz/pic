@@ -1,10 +1,10 @@
-# 如牛奶与水混合：佛教对爱的思考
+﻿# 如牛奶与水混合：佛教对爱的思考
 
 > **原文标题**：Like Milk and Water Mixed: Buddhist Reflections on Love
 
 **作者**：S. Dhammika　**年份**：2013
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2013_like-milk-and-water-mixed.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2013_like-milk-and-water-mixed.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 阿查里亚·马哈·布瓦在伦敦
+﻿# 阿查里亚·马哈·布瓦在伦敦
 
 > **原文标题**：Acariya Maha Boowa in London
 
 **作者**：Ajaan Maha Boowa Ñanasampanno　**年份**：2012　**出版者**：Forest Dhamma Books
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/mahaboowa-in-london.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/mahaboowa-in-london.epub)
 
 
 ## 前文（机器翻译）

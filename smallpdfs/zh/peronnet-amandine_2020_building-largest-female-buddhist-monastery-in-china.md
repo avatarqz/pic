@@ -1,10 +1,10 @@
-# 在当代中国建设最大的女性佛教寺院：如瑞法师在延续与变革之间
+﻿# 在当代中国建设最大的女性佛教寺院：如瑞法师在延续与变革之间
 
 > **原文标题**：Building the Largest Female Buddhist Monastery in Contemporary China: Master Rurui between Continuity and Change
 
 **作者**：Amandine Peronnet　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/peronnet-amandine_2020_building-largest-female-buddhist-monastery-in-china.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/peronnet-amandine_2020_building-largest-female-buddhist-monastery-in-china.pdf)
 
 ## 全文（机器翻译）
 

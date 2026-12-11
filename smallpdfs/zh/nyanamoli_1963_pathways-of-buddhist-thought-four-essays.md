@@ -1,10 +1,10 @@
-# 佛教思想的途径 第53/54页
+﻿# 佛教思想的途径 第53/54页
 
 > **原文标题**：Wh 53/54. Pathways of Buddhist Thought
 
 **作者**：Ñāṇamoli Thera　**年份**：1963
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanamoli_1963_pathways-of-buddhist-thought-four-essays.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanamoli_1963_pathways-of-buddhist-thought-four-essays.pdf)
 
 ## 全文（机器翻译）
 

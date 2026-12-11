@@ -1,10 +1,10 @@
-# 二十一世纪的收入不平等与民主侵蚀
+﻿# 二十一世纪的收入不平等与民主侵蚀
 
 > **原文标题**：Income inequality and the erosion of democracy in the twenty-first century
 
 **作者**：Rau Eli Gavin Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rau-eli-gavin-et-al_2024_income-inequality-and-democratic-erosion.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rau-eli-gavin-et-al_2024_income-inequality-and-democratic-erosion.pdf)
 
 ## 全文（机器翻译）
 

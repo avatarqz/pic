@@ -1,10 +1,10 @@
-# Wh 167. 重生解释
+﻿# Wh 167. 重生解释
 
 > **原文标题**：Wh 167. Rebirth Explained
 
 **作者**：V. F. Gunaratna　**年份**：1971
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gunaratna_1971_rebirth-explained.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gunaratna_1971_rebirth-explained.pdf)
 
 ## 全文（机器翻译）
 

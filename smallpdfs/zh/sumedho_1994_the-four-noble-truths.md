@@ -1,10 +1,10 @@
-# 四圣谛
+﻿# 四圣谛
 
 > **原文标题**：THE FOUR NOBLE TRUTHS
 
 **作者**：Ajahn Sumedho　**年份**：1994
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sumedho_1994_the-four-noble-truths.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sumedho_1994_the-four-noble-truths.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 跨模态注意提示改变视觉刺激的外观和早期皮层处理
+﻿# 跨模态注意提示改变视觉刺激的外观和早期皮层处理
 
 > **原文标题**：Cross-modal cueing of attention alters appearance and early cortical processing of visual stimuli
 
 **作者**：Stormer Viola S Et Al　**年份**：2009
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/stormer-viola-s-et-al_2009_cross-modal-cueing-of-attention.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/stormer-viola-s-et-al_2009_cross-modal-cueing-of-attention.pdf)
 
 ## 全文（机器翻译）
 

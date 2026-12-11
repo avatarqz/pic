@@ -1,10 +1,10 @@
-# 古代佛教印度地图
+﻿# 古代佛教印度地图
 
 > **原文标题**：Maps of Ancient Buddhist India
 
 **作者**：Anandajoti Bhikkhu　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/anandajoti_2012_maps-of-ancient-india.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/anandajoti_2012_maps-of-ancient-india.pdf)
 
 ## 全文（机器翻译）
 

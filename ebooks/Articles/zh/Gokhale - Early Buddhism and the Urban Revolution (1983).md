@@ -1,4 +1,4 @@
----
+﻿---
 title: Gokhale - Early Buddhism and the Urban Revolution (1983)
 description:
   The rise and popular acceptance of early Buddhism were intrinsically linked to the significant urban revolution in the Gangetic region around the sixth century B.C., a period of agricultural surplus, increased trade, and the emergence of a powerful new class of merchants and bankers alongside new monarchies. Statistical analysis of early Pāli texts reveals that the vast majority of the Buddha's discourses were delivered in a few major cities, particularly the commercial hub of Sāvatthi, indicating that Buddhism drew its primary social and material support from these new urban classes. This association shaped the religion's character, emphasizing practical, individual ethics over speculative metaphysics and Vedic ritual to meet the needs of its patrons. The text argues that the later decline of this urbanism and the "feudalization" of monasteries, which became dependent on land grants, contributed to Buddhism's subsequent shift towards metaphysics and a weakening of its original, socially-vital foundations.

@@ -1,10 +1,10 @@
-# 解码佛陀的两个奇迹
+﻿# 解码佛陀的两个奇迹
 
 > **原文标题**：Decoding Two Miracles Of The Buddha
 
 **作者**：Oxford Centre for Buddhist Studies　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/likhitpreechakul_2012_decoding-two-miracles-of-the-buddha.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/likhitpreechakul_2012_decoding-two-miracles-of-the-buddha.pdf)
 
 ## 全文（机器翻译）
 

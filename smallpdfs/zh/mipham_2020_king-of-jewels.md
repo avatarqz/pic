@@ -1,10 +1,10 @@
-# 赐愿宝王
+﻿# 赐愿宝王
 
 > **原文标题**：Wish-Granting King of Jewels
 
 **作者**：Mipham　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mipham_2020_king-of-jewels.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mipham_2020_king-of-jewels.pdf)
 
 ## 全文（机器翻译）
 

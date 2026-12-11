@@ -1,10 +1,10 @@
-# 正念和催眠中的意图元认知
+﻿# 正念和催眠中的意图元认知
 
 > **原文标题**：Metacognition of intentions in mindfulness and hypnosis
 
 **作者**：Lush Et Al　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/lush-et-al_2016_metacognition-in-mindfulness-and-hypnosis.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/lush-et-al_2016_metacognition-in-mindfulness-and-hypnosis.pdf)
 
 ## 全文（机器翻译）
 

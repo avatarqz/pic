@@ -1,10 +1,10 @@
-# WH 258. 佛教哲学的当代意义
+﻿# WH 258. 佛教哲学的当代意义
 
 > **原文标题**：Wh 258. The Contemporary Relevance of Buddhist Philosophy
 
 **作者**：K. N. Jayatilleke　**年份**：1969
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jayatilleke_1969_relevance-of-buddhist-philosophy.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jayatilleke_1969_relevance-of-buddhist-philosophy.pdf)
 
 ## 全文（机器翻译）
 

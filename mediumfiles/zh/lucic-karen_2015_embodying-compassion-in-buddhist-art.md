@@ -1,4 +1,4 @@
----
+﻿---
 title: lucic-karen_2015_embodying-compassion-in-buddhist-art
 tags:
   - mediumfiles

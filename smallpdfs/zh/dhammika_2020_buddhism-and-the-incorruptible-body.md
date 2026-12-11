@@ -1,10 +1,10 @@
-# 佛教与不腐的身体
+﻿# 佛教与不腐的身体
 
 > **原文标题**：Buddhism And The Incorruptible Body
 
 **作者**：Banu Priya　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2020_buddhism-and-the-incorruptible-body.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2020_buddhism-and-the-incorruptible-body.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 佛教法轮象征
+﻿# 佛教法轮象征
 
 > **原文标题**：The Buddhist Wheel Symbol
 
 **作者**：T. B. Karunaratne　**年份**：1969　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/karunaratne_1969_buddhist-wheel-symbol.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/karunaratne_1969_buddhist-wheel-symbol.epub)
 
 
 ## 前文（机器翻译）

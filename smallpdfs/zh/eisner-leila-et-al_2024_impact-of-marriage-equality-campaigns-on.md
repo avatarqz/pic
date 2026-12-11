@@ -1,10 +1,10 @@
-# 婚姻平等运动对压力的影响：瑞士公众投票是否触动了内心？
+﻿# 婚姻平等运动对压力的影响：瑞士公众投票是否触动了内心？
 
 > **原文标题**：The impact of marriage equality campaigns on stress: Did a Swiss public vote get under the skin?
 
 **作者**：Eisner Leila Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/eisner-leila-et-al_2024_impact-of-marriage-equality-campaigns-on.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/eisner-leila-et-al_2024_impact-of-marriage-equality-campaigns-on.pdf)
 
 ## 全文（机器翻译）
 

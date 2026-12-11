@@ -1,10 +1,10 @@
-# Kor 什么？—瓦帕南查寺
+﻿# Kor 什么？—瓦帕南查寺
 
 > **原文标题**：Kor What? — Wat Pah Nanachat
 
 **作者**：Chandako　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chandako_2019_kor-what.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chandako_2019_kor-what.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 36-埃德尔格拉斯-第36章.indd
+﻿# 36-埃德尔格拉斯-第36章.indd
 
 > **原文标题**：36-Edelglass-Chap 36.indd
 
 **作者**：MMuthu　**年份**：2009
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/edelglass-william_2009_interbeing.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/edelglass-william_2009_interbeing.pdf)
 
 ## 全文（机器翻译）
 

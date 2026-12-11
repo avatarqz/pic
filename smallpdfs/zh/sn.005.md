@@ -1,10 +1,10 @@
-# BL143：古代比丘尼的讲道集：比丘尼相应篇（纯文本）
+﻿# BL143：古代比丘尼的讲道集：比丘尼相应篇（纯文本）
 
 > **原文标题**：BL143: Discourses of the Ancient Nuns: Bhikkhuni-samyutta (plain text)
 
 **作者**：Bhikkhu Bodhi
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sn.005.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sn.005.pdf)
 
 ## 全文（机器翻译）
 

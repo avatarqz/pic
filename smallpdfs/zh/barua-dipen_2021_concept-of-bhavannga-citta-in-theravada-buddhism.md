@@ -1,10 +1,10 @@
-# 上座部佛教中巴万那心的概念
+﻿# 上座部佛教中巴万那心的概念
 
 > **原文标题**：Concept Of Bhavannga Citta In Theravada Buddhism
 
 **作者**：Barua Dipen　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/barua-dipen_2021_concept-of-bhavannga-citta-in-theravada-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/barua-dipen_2021_concept-of-bhavannga-citta-in-theravada-buddhism.pdf)
 
 ## 全文（机器翻译）
 

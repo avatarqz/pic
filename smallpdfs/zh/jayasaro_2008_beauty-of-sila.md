@@ -1,10 +1,10 @@
-# 希拉之美 — 瓦帕那纳查寺
+﻿# 希拉之美 — 瓦帕那纳查寺
 
 > **原文标题**：Beauty of Sila — Wat Pah Nanachat
 
 **作者**：Jayasaro　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jayasaro_2008_beauty-of-sila.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jayasaro_2008_beauty-of-sila.pdf)
 
 ## 全文（机器翻译）
 

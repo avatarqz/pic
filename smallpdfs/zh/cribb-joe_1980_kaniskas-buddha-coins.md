@@ -1,10 +1,10 @@
-# 迦腻色伽的佛陀硬币——释迦牟尼与弥勒的官方图像学
+﻿# 迦腻色伽的佛陀硬币——释迦牟尼与弥勒的官方图像学
 
 > **原文标题**：Kaniṣka's Buddha Coins – The Official Iconography of Śākyamuni & Maitreya
 
 **作者**：Cribb, Joseph　**年份**：1980
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/cribb-joe_1980_kaniskas-buddha-coins.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/cribb-joe_1980_kaniskas-buddha-coins.pdf)
 
 ## 全文（机器翻译）
 

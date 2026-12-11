@@ -1,10 +1,10 @@
-# 巴察尤德萨尼德萨
+﻿# 巴察尤德萨尼德萨
 
 > **原文标题**：The Enumeration and Explanation of the Conditions
 
 **作者**：Anandajoti Bhikkhu　**年份**：2013　**出版者**：Ancient Buddhist Texts
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/patthana.paccayuddesaniddesa.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/patthana.paccayuddesaniddesa.epub)
 
 
 ## 前文（机器翻译）

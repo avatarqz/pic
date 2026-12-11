@@ -1,10 +1,10 @@
-# 给自己的建议
+﻿# 给自己的建议
 
 > **原文标题**：Advice to Myself
 
 **作者**：Chokyi Lodro　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2021_advice-to-myself.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2021_advice-to-myself.pdf)
 
 ## 全文（机器翻译）
 

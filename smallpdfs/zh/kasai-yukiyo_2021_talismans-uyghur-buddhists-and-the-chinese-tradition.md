@@ -1,10 +1,10 @@
-# JIABS44014.pdf
+﻿# JIABS44014.pdf
 
 > **原文标题**：JIABS44014.pdf
 
 **作者**：admin　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kasai-yukiyo_2021_talismans-uyghur-buddhists-and-the-chinese-tradition.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kasai-yukiyo_2021_talismans-uyghur-buddhists-and-the-chinese-tradition.pdf)
 
 ## 全文（机器翻译）
 

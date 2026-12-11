@@ -1,10 +1,10 @@
-# 每日忏悔
+﻿# 每日忏悔
 
 > **原文标题**：Daily Confession
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/vajrapanjara-confession.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/vajrapanjara-confession.pdf)
 
 ## 全文（机器翻译）
 

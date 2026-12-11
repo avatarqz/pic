@@ -1,10 +1,10 @@
-# 人际心率同步能够预测自然情境下群体决策任务中的有效信息处理
+﻿# 人际心率同步能够预测自然情境下群体决策任务中的有效信息处理
 
 > **原文标题**：Interpersonal heart rate synchrony predicts effective information processing in a naturalistic group decision-making task
 
 **作者**：Sharika K M Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sharika-k-m-et-al_2024_interpersonal-heart-rate-synchrony.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sharika-k-m-et-al_2024_interpersonal-heart-rate-synchrony.pdf)
 
 ## 全文（机器翻译）
 

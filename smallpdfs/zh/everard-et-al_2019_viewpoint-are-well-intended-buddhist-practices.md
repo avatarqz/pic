@@ -1,10 +1,10 @@
-# 观点是善意的佛教修行
+﻿# 观点是善意的佛教修行
 
 > **原文标题**：Viewpoint Are Well Intended Buddhist Practices
 
 **作者**：bhanson　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/everard-et-al_2019_viewpoint-are-well-intended-buddhist-practices.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/everard-et-al_2019_viewpoint-are-well-intended-buddhist-practices.pdf)
 
 ## 全文（机器翻译）
 

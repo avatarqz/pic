@@ -1,10 +1,10 @@
-# 佛教宇宙
+﻿# 佛教宇宙
 
 > **原文标题**：THE BUDDHIST COSMOS
 
 **作者**：Punna Dhammo　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/punnadhammo_2018_buddhist-cosmos.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/punnadhammo_2018_buddhist-cosmos.pdf)
 
 ## 全文（机器翻译）
 

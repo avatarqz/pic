@@ -1,10 +1,10 @@
-# vol-23-2-dec-2006-proof3indd.indd
+﻿# vol-23-2-dec-2006-proof3indd.indd
 
 > **原文标题**：vol-23-2-dec-2006-proof3indd.indd
 
 **作者**：Kate　**年份**：2007
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/appleton_2007_story-of-the-horse-king.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/appleton_2007_story-of-the-horse-king.pdf)
 
 ## 全文（机器翻译）
 

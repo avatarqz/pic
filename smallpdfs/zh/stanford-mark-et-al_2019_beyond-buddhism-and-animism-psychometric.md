@@ -1,10 +1,10 @@
-# 超越佛教与万物有灵论：缅甸上座部佛教结构的心理测量测试
+﻿# 超越佛教与万物有灵论：缅甸上座部佛教结构的心理测量测试
 
 > **原文标题**：Beyond Buddhism and animism: A psychometric test of the structure of Burmese Theravada Buddhism
 
 **作者**：Mark Stanford, Jonathan Jong　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/stanford-mark-et-al_2019_beyond-buddhism-and-animism-psychometric.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/stanford-mark-et-al_2019_beyond-buddhism-and-animism-psychometric.pdf)
 
 ## 全文（机器翻译）
 

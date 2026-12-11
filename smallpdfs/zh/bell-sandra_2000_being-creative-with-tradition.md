@@ -1,10 +1,10 @@
-# 钟罩
+﻿# 钟罩
 
 > **原文标题**：bell cover
 
 **作者**：Daniel McShane　**年份**：2000
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bell-sandra_2000_being-creative-with-tradition.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bell-sandra_2000_being-creative-with-tradition.pdf)
 
 ## 全文（机器翻译）
 

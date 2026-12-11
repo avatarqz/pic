@@ -1,10 +1,10 @@
-# 吸烟
+﻿# 吸烟
 
 > **原文标题**：Smoking
 
 **作者**：USER　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2008_smoking.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2008_smoking.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 内在品质的生活
+﻿# 内在品质的生活
 
 > **原文标题**：A Life of inner Quality
 
 **作者**：Than Acharn Maha Boowa　**年份**：1989
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mahabua_1989_life-of-inner-quality.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mahabua_1989_life-of-inner-quality.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# WH 346/347/348。佛教对生态危机的观点
+﻿# WH 346/347/348。佛教对生态危机的观点
 
 > **原文标题**：Wh 346/347/348. Buddhist Perspectives on the Ecocrisis
 
 **作者**：Klas Sandell (Ed.,)
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ecocrisis-perspectives.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ecocrisis-perspectives.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 对长期态度变化的广泛误解
+﻿# 对长期态度变化的广泛误解
 
 > **原文标题**：Widespread misperceptions of long-term attitude change
 
 **作者**：Mastroianni Adam Et Al　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mastroianni-adam-et-al_2022_widespread-misperceptions-of-long-term.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mastroianni-adam-et-al_2022_widespread-misperceptions-of-long-term.pdf)
 
 ## 全文（机器翻译）
 

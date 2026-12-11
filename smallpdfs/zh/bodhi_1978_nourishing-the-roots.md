@@ -1,10 +1,10 @@
-# Wh 259/260。滋养根基：佛教伦理学论文集
+﻿# Wh 259/260。滋养根基：佛教伦理学论文集
 
 > **原文标题**：Wh 259/260. Nourishing the Roots: Essays on Buddhist Ethics
 
 **作者**：Bhikkhu Bodhi　**年份**：1978
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_1978_nourishing-the-roots.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_1978_nourishing-the-roots.pdf)
 
 ## 全文（机器翻译）
 

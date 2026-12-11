@@ -1,10 +1,10 @@
-# 佛教过去的未来：对读者的回应
+﻿# 佛教过去的未来：对读者的回应
 
 > **原文标题**：THE FUTURE OF THE BUDDHIST PAST: A RESPONSE TO THE READERS
 
 **作者**：Peggy Blomenberg　**年份**：2010
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/lopez-donald-s_2010_future-of-buddhist-past.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/lopez-donald-s_2010_future-of-buddhist-past.pdf)
 
 ## 全文（机器翻译）
 

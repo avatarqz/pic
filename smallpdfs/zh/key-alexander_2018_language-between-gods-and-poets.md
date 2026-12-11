@@ -1,10 +1,10 @@
-# 上帝与诗人之间的语言
+﻿# 上帝与诗人之间的语言
 
 > **原文标题**：Language between God and the Poets
 
 **作者**：Alexander Key　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/key-alexander_2018_language-between-gods-and-poets.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/key-alexander_2018_language-between-gods-and-poets.pdf)
 
 ## 全文（机器翻译）
 

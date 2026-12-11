@@ -1,10 +1,10 @@
-# 向地神忏悔
+﻿# 向地神忏悔
 
 > **原文标题**：Confession to Earth Lords
 
 **作者**：Chakme　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chakme_2017_confession-to-earth-lords.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chakme_2017_confession-to-earth-lords.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 隐性群际态度与信念之间的关系
+﻿# 隐性群际态度与信念之间的关系
 
 > **原文标题**：The relationship between implicit intergroup attitudes and beliefs
 
 **作者**：Kurdi Benedek Et Al　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kurdi-benedek-et-al_2019_relationship-btw-implicit-intergroup-attitude-beliefs.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kurdi-benedek-et-al_2019_relationship-btw-implicit-intergroup-attitude-beliefs.pdf)
 
 ## 全文（机器翻译）
 

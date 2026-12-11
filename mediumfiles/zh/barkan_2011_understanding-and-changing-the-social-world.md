@@ -1,4 +1,4 @@
----
+﻿---
 title: barkan_2011_understanding-and-changing-the-social-world
 tags:
   - mediumfiles

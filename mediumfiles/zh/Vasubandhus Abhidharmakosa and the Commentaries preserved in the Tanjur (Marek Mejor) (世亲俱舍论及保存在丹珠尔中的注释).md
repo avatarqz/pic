@@ -1,4 +1,4 @@
----
+﻿---
 title: Vasubandhus Abhidharmakosa and the Commentaries preserved in the Tanjur (Marek Mejor) (世亲俱舍论及保存在丹珠尔中的注释)
 tags:
   - mediumfiles

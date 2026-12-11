@@ -1,10 +1,10 @@
-# 柬埔寨佛教僧侣与在家人的关系
+﻿# 柬埔寨佛教僧侣与在家人的关系
 
 > **原文标题**：Relationship Btw Buddhist Monks And Lay In Cambodia
 
 **作者**：Kiyoyuki Koike　**年份**：2003
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kiyoyuki-koike_2003_relationship-btw-buddhist-monks-and-lay-in-cambodia.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kiyoyuki-koike_2003_relationship-btw-buddhist-monks-and-lay-in-cambodia.pdf)
 
 ## 全文（机器翻译）
 

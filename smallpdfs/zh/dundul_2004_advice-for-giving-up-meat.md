@@ -1,10 +1,10 @@
-# 劝戒戒肉之歌
+﻿# 劝戒戒肉之歌
 
 > **原文标题**：Song of Advice for Giving Up Meat Eating
 
 **作者**：Dundul　**年份**：2004
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dundul_2004_advice-for-giving-up-meat.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dundul_2004_advice-for-giving-up-meat.pdf)
 
 ## 全文（机器翻译）
 

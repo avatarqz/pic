@@ -1,10 +1,10 @@
-# WH 292/293。佛陀时代的佛教女性
+﻿# WH 292/293。佛陀时代的佛教女性
 
 > **原文标题**：Wh 292/293. Buddhist Women at the Time of the Buddha
 
 **作者**：Hellmuth Hecker & Sister Khemā (trans.)　**年份**：1982
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/hecker_1982_buddhist-women.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/hecker_1982_buddhist-women.pdf)
 
 ## 全文（机器翻译）
 

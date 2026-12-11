@@ -1,6 +1,6 @@
 # 电子书库总目（ebooks）
 
-本页为 `ebooks/` 目录内全部 Markdown 电子书与资料的导航总目，共 **242** 篇，按所在子目录分组。
+本页为 `ebooks/` 目录内全部 Markdown 电子书与资料的导航总目，共 **243** 篇，按所在子目录分组。
 
 > 在下方输入书名关键词可即时筛选；分组标题后的数字为当前可见篇数。
 
@@ -8,8 +8,10 @@
 <div id="ebook-nohit" style="display:none;color:#999;padding:.5em 0;">没有匹配的书名。</div>
 
 <section class="ebook-group">
-<h2>根目录（<span class="ebook-count">84</span> 篇）</h2>
+<h2>根目录（<span class="ebook-count">85</span> 篇）</h2>
 <ul>
+<li class="ebook-item" data-title="大乘：经典与起源_斯基林_辛嶋静志_2025"><a href="ebooks/%E5%A4%A7%E4%B9%98%EF%BC%9A%E7%BB%8F%E5%85%B8%E4%B8%8E%E8%B5%B7%E6%BA%90_%E6%96%AF%E5%9F%BA%E6%9E%97_%E8%BE%9B%E5%B6%8B%E9%9D%99%E5%BF%97_2025.pdf">大乘：经典与起源_斯基林_辛嶋静志_2025</a></li>
+<li class="ebook-item" data-title="Buddhist Hermeneutics (Lopez 1988)"><a href="ebooks/Buddhist%20Hermeneutics%20%28Lopez%201988%29.md">Buddhist Hermeneutics (Lopez 1988)</a> <a href="ebooks/zh/Buddhist%20Hermeneutics%20%28Lopez%201988%29.md">[中译]</a></li>
 <li class="ebook-item" data-title="Candrakirti Prasannapada明句论"><a href="ebooks/Candrakirti%20Prasannapada明句论.md">Candrakirti Prasannapada明句论</a></li>
 <li class="ebook-item" data-title="Cognitive Psychology Mind and Brain 认知心理学心智与脑"><a href="ebooks/Cognitive%20Psychology%20Mind%20and%20Brain%20认知心理学心智与脑.md">Cognitive Psychology Mind and Brain 认知心理学心智与脑</a></li>
 <li class="ebook-item" data-title="History of Indian Philosophy, (Vol 1) Erich Frauwallner Motilal Banarsidass_MinerU__20251028062142"><a href="ebooks/History%20of%20Indian%20Philosophy%2C%20%28Vol%201%29%20Erich%20Frauwallner%20Motilal%20Banarsidass_MinerU__20251028062142.md">History of Indian Philosophy, (Vol 1) Erich Frauwallner Motilal Banarsidass_MinerU__20251028062142</a></li>
@@ -31,7 +33,6 @@
 <li class="ebook-item" data-title="二十唯识论疏 王恩洋"><a href="ebooks/二十唯识论疏%20王恩洋.md">二十唯识论疏 王恩洋</a></li>
 <li class="ebook-item" data-title="于凌波居士-唯识三十颂讲记"><a href="ebooks/于凌波居士-唯识三十颂讲记.md">于凌波居士-唯识三十颂讲记</a></li>
 <li class="ebook-item" data-title="人类及其象征"><a href="ebooks/人类及其象征.md">人类及其象征</a></li>
-<li class="ebook-item" data-title="代理服务器"><a href="ebooks/代理服务器.md">代理服务器</a></li>
 <li class="ebook-item" data-title="伤寒论"><a href="ebooks/伤寒论.md">伤寒论</a></li>
 <li class="ebook-item" data-title="何欢欢：汉语哲学核心概念“无我”的词汇变迁与思想演进"><a href="ebooks/何欢欢：汉语哲学核心概念“无我”的词汇变迁与思想演进.md">何欢欢：汉语哲学核心概念“无我”的词汇变迁与思想演进</a></li>
 <li class="ebook-item" data-title="佛学论文集李潤生_上"><a href="ebooks/佛学论文集李潤生_上.md">佛学论文集李潤生_上</a></li>

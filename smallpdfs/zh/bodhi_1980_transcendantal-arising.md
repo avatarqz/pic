@@ -1,10 +1,10 @@
-# 缘起超越：乌巴尼萨经的翻译与阐述
+﻿# 缘起超越：乌巴尼萨经的翻译与阐述
 
 > **原文标题**：Transcendental Dependent Arising: A Translation and Exposition of the Upanisa Sutta
 
 **作者**：Bodhi　**年份**：1980
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_1980_transcendantal-arising.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_1980_transcendantal-arising.pdf)
 
 ## 全文（机器翻译）
 

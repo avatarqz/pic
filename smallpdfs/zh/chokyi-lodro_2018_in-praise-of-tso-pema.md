@@ -1,10 +1,10 @@
-# 赞颂卓佩玛
+﻿# 赞颂卓佩玛
 
 > **原文标题**：In Praise of Tso Pema
 
 **作者**：Chokyi Lodro　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2018_in-praise-of-tso-pema.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2018_in-praise-of-tso-pema.pdf)
 
 ## 全文（机器翻译）
 

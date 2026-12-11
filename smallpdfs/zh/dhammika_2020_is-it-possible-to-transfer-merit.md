@@ -1,10 +1,10 @@
-# 是否可以转移功德
+﻿# 是否可以转移功德
 
 > **原文标题**：Is It Possible To Transfer Merit
 
 **作者**：shravasti dhammika　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2020_is-it-possible-to-transfer-merit.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2020_is-it-possible-to-transfer-merit.pdf)
 
 ## 全文（机器翻译）
 

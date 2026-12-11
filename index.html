@@ -9,6 +9,8 @@
     .wikilink { color:#2c662d; border-bottom:1px dotted #2c662d; text-decoration:none; }
     .wikilink:hover { background:#eaf6ea; }
     .obs-anchor { display:inline; }
+    /* SDP 对读语料里由 ![[页#^锚]] 展开的章节点 */
+    .sdp-h { color:#1f5fa8; font-weight:600; }
     .markdown-section { max-width: 920px; }
     .missing-link { color:#999; }
     /* footnotes */
@@ -23,6 +25,7 @@
   <div id="app">载入中…</div>
   <script src="vendor_docsify.min.js"></script>
   <script src="vendor_search.min.js"></script>
+  <script src="wiki-pages.js"></script>
   <script>
   // Known wikilink targets that have a corresponding page in this repo.
   // Anything else is rendered as plain text (no dead links), since the full
@@ -34,6 +37,12 @@
     "1579-083(2005)_辑注_精简-8": 1,
     "1579-084(2005)_辑注": 1
   };
+  // 收录的整批语料：页面名 -> 站点路径（由 scripts/site/gen_miaofa_index.py 生成）
+  var WIKI_PAGES = window.SDP_WIKI_PAGES || {};
+  var WIKI_PAGES_LOWER = {};
+  for (var wp in WIKI_PAGES) {
+    if (WIKI_PAGES.hasOwnProperty(wp)) WIKI_PAGES_LOWER[wp.toLowerCase()] = WIKI_PAGES[wp];
+  }
 
   // Convert a single Obsidian wikilink [[target#^anchor|label]] -> docsify <a>.
   // Wikilinks may embed Obsidian attributes (data-page / data-source); those are
@@ -54,7 +63,7 @@
 
     // Obsidian apparatus links often carry a numeric/bracket alias; use the
     // page name as the visible label in that case.
-    if (!label || /^\[?\d+\]?$/.test(label)) label = target;
+    if (!label || /^\d+$/.test(label)) label = target;
 
     if (!target) {
       // same-page anchor only
@@ -68,6 +77,13 @@
     if (KNOWN_PAGES.hasOwnProperty(target) || KNOWN_PAGES.hasOwnProperty(bare)) {
       var href = '#/' + (KNOWN_PAGES.hasOwnProperty(target) ? target : bare) + (anchor ? '?id=' + anchor : '');
       return '<a href="' + href + '" class="wikilink">' + label + '</a>';
+    }
+    // 整批语料（如妙法蓮華經 SDP）的页名 -> 站点路径；源数据大小写不统一，
+    // 先精确匹配，再忽略大小写回退。
+    var route = WIKI_PAGES.hasOwnProperty(bare) ? WIKI_PAGES[bare]
+      : WIKI_PAGES_LOWER[bare.toLowerCase()];
+    if (route) {
+      return '<a href="#/' + route + (anchor ? '?id=' + anchor : '') + '" class="wikilink">' + label + '</a>';
     }
     return label;
   }
@@ -143,10 +159,10 @@
     for (var i = 0; i < parts.length; i++) {
       if (i % 2 === 1) continue;
       var seg = parts[i];
-      seg = seg.replace(/\[\[([\s\S]*?)\]\](?!\])/g, function (m, inner) {
+      seg = seg.replace(/!?\[\[([\s\S]*?)\]\](?!\])/g, function (m, inner) {
         return convertWikilink(inner);
       });
-      seg = seg.replace(/\^([A-Za-z0-9][A-Za-z0-9\-]*)/g, function (m, id) {
+      seg = seg.replace(/\^([A-Za-z0-9][A-Za-z0-9_\-]*)/g, function (m, id) {
         return '<span id="' + id + '" class="obs-anchor"></span>';
       });
       parts[i] = seg;
@@ -163,8 +179,8 @@
       }
       blk += '</ol>\n\n</section>\n';
       // also convert any wikilinks / anchors inside the definitions
-      blk = blk.replace(/\[\[([\s\S]*?)\]\](?!\])/g, function (m, inner) { return convertWikilink(inner); });
-      blk = blk.replace(/\^([A-Za-z0-9][A-Za-z0-9\-]*)/g, function (m, id) { return '<span id="' + id + '" class="obs-anchor"></span>'; });
+      blk = blk.replace(/!?\[\[([\s\S]*?)\]\](?!\])/g, function (m, inner) { return convertWikilink(inner); });
+      blk = blk.replace(/\^([A-Za-z0-9][A-Za-z0-9_\-]*)/g, function (m, id) { return '<span id="' + id + '" class="obs-anchor"></span>'; });
       result += blk;
     }
     return result;
@@ -328,10 +344,13 @@
         function isExcluded(p) {
           // Keep the big collections out of the auto tree nav; a single fixed
           // index link for each is injected in renderSidebar instead:
-          // smallpdfs/ (629), ebooks/ (242), 04journal/ (51, PTS 各期不铺开).
+          // smallpdfs/ (629), ebooks/ (242), 04journal/ (51, PTS 各期不铺开),
+          // abhk俱舍論福严/ (91, 从固定入口 index.md 进入).
           return EXCLUDE.indexOf(p) >= 0 || p === 'all-catalog.md' ||
             p.indexOf('src/site/notes/') === 0 || p.indexOf('smallpdfs/') === 0 ||
-            p.indexOf('ebooks/') === 0 || p.indexOf('04journal/') === 0;
+            p.indexOf('ebooks/') === 0 || p.indexOf('04journal/') === 0 ||
+            p.indexOf('abhk俱舍論福严/') === 0 ||
+            p.indexOf('妙法蓮華經sdp-dila/') === 0;
         }
         function renderSidebar(tree) {
           var nav = document.querySelector('.sidebar-nav');
@@ -351,7 +370,9 @@
             html += '<li><a href="#/README.md">首页</a></li>';
           }
           // Fixed local entries: not guaranteed to be in the GitHub tree (served locally).
-          html += '<li><a href="#/all-catalog.md">三库合并总目（1018 篇 · 统一搜索）</a></li>';
+          html += '<li><a href="#/all-catalog.md">七库合并总目（1230 篇 · 统一搜索）</a></li>';
+          html += '<li><a href="#/abhk俱舍論福严/index.md">俱舍論福严（91 篇）</a></li>';
+          html += '<li><a href="#/妙法蓮華經sdp-dila/index.md">妙法蓮華經 SDP 對照（130 篇）</a></li>';
           html += '<li><a href="#/smallpdfs/zh/README.md">论文译文总目（629 篇）</a></li>';
           html += '<li><a href="#/ebooks/README.md">电子书库总目（242 篇）</a></li>';
           html += '<li><a href="#/pts.md">PTS 学报总目</a></li>';

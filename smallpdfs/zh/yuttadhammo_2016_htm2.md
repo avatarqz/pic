@@ -1,10 +1,10 @@
-# 如何冥想 II
+﻿# 如何冥想 II
 
 > **原文标题**：How to Meditate II
 
 **作者**：Yuttadhammo　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/yuttadhammo_2016_htm2.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/yuttadhammo_2016_htm2.pdf)
 
 ## 全文（机器翻译）
 

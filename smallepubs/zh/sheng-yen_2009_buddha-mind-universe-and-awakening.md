@@ -1,10 +1,10 @@
-# 佛心宇宙与觉醒
+﻿# 佛心宇宙与觉醒
 
 > **原文标题**：The Buddha Mind, Universe, and Awakening -- A dialogue between Master Sheng Yen and Astronaut Dr. Edgar Mitchell
 
 **作者**：Master Sheng Yen、Astronaut Dr. Edgar Mitchell　**年份**：2009　**出版者**：法鼓佛教學院
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/sheng-yen_2009_buddha-mind-universe-and-awakening.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/sheng-yen_2009_buddha-mind-universe-and-awakening.epub)
 
 
 ## 前文（机器翻译）

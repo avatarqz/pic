@@ -1,10 +1,10 @@
-# 佛教浪漫主义
+﻿# 佛教浪漫主义
 
 > **原文标题**：Buddhist Romanticism
 
 **作者**：Ṭhānissaro Bhikkhu　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/geoff_2015_buddhist-romanticism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/geoff_2015_buddhist-romanticism.pdf)
 
 ## 全文（机器翻译）
 

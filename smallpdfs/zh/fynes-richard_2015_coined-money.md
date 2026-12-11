@@ -1,10 +1,10 @@
-# 铸币
+﻿# 铸币
 
 > **原文标题**：Coined Money
 
 **作者**：Oxford Centre for Buddhist Studies　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/fynes-richard_2015_coined-money.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/fynes-richard_2015_coined-money.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 徒冬
+﻿# 徒冬
 
 > **原文标题**：Tudong
 
 **作者**：VHO　**年份**：1984
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/amaro_1984_tudong.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/amaro_1984_tudong.pdf)
 
 ## 全文（机器翻译）
 

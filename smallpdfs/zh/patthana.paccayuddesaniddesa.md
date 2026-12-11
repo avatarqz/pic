@@ -1,10 +1,10 @@
-# 巴察尤德萨尼德萨
+﻿# 巴察尤德萨尼德萨
 
 > **原文标题**：Paccayuddesaniddesa
 
 **作者**：Anandajoti Bhikkhu
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/patthana.paccayuddesaniddesa.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/patthana.paccayuddesaniddesa.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# pone.0044111 1..8
+﻿# pone.0044111 1..8
 
 > **原文标题**：pone.0044111 1..8
 
 **作者**：Borg Charmaine Et Al　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/borg-charmaine-et-al_2012_feelings-of-disgust-and-sexual-arousal.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/borg-charmaine-et-al_2012_feelings-of-disgust-and-sexual-arousal.pdf)
 
 ## 全文（机器翻译）
 

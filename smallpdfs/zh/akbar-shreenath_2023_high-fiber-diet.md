@@ -1,10 +1,10 @@
-# 高纤维饮食
+﻿# 高纤维饮食
 
 > **原文标题**：High Fiber Diet
 
 **作者**：Akbar Shreenath　**年份**：2023
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/akbar-shreenath_2023_high-fiber-diet.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/akbar-shreenath_2023_high-fiber-diet.pdf)
 
 ## 全文（机器翻译）
 

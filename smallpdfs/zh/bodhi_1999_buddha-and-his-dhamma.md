@@ -1,10 +1,10 @@
-# WH 433/434. 佛陀与他的法：关于佛教的两次讲座
+﻿# WH 433/434. 佛陀与他的法：关于佛教的两次讲座
 
 > **原文标题**：Wh 433/434. The Buddha and His Dhamma: Two Lectures on Buddhism
 
 **作者**：Bhikkhu Bodhi　**年份**：1999
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_1999_buddha-and-his-dhamma.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_1999_buddha-and-his-dhamma.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 胜利的形状
+﻿# 胜利的形状
 
 > **原文标题**：Shape Of Victory
 
 **作者**：Smith Doug　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/smith-doug_2022_shape-of-victory.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/smith-doug_2022_shape-of-victory.pdf)
 
 ## 全文（机器翻译）
 

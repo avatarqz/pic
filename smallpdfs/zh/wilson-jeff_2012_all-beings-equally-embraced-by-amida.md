@@ -1,10 +1,10 @@
-# 一切众生平等被阿弥陀接纳
+﻿# 一切众生平等被阿弥陀接纳
 
 > **原文标题**：All Beings Equally Embraced By Amida
 
 **作者**：Wilson Jeff　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wilson-jeff_2012_all-beings-equally-embraced-by-amida.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wilson-jeff_2012_all-beings-equally-embraced-by-amida.pdf)
 
 ## 全文（机器翻译）
 

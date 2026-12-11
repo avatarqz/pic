@@ -1,10 +1,10 @@
-# 创新 互文性 Pancaskandhaka
+﻿# 创新 互文性 Pancaskandhaka
 
 > **原文标题**：Innovation Intertextuality Pancaskandhaka
 
 **作者**：Kramer　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kramer_2015_innovation-intertextuality-pancaskandhaka.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kramer_2015_innovation-intertextuality-pancaskandhaka.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 与众不同
+﻿# 与众不同
 
 > **原文标题**：Out Of The Ordinary
 
 **作者**：Shravasti Dhammika　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2021_out-of-the-ordinary.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2021_out-of-the-ordinary.pdf)
 
 ## 全文（机器翻译）
 

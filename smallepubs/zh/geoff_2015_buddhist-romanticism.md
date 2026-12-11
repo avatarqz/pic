@@ -1,10 +1,10 @@
-# 佛教浪漫主义
+﻿# 佛教浪漫主义
 
 > **原文标题**：Buddhist Romanticism
 
 **作者**：Ṭhānissaro Bhikkhu　**年份**：2015　**出版者**：Metta Forest Monastery
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/geoff_2015_buddhist-romanticism.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/geoff_2015_buddhist-romanticism.epub)
 
 
 ## 前文（机器翻译）

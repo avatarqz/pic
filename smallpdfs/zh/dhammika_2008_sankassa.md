@@ -1,10 +1,10 @@
-# 桑卡萨
+﻿# 桑卡萨
 
 > **原文标题**：Sankassa
 
 **作者**：Shravasti Dhammika　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2008_sankassa.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2008_sankassa.pdf)
 
 ## 全文（机器翻译）
 

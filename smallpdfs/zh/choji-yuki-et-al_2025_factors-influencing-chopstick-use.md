@@ -1,10 +1,10 @@
-# 影响儿童使用筷子的因素及传统握筷技巧的客观识别
+﻿# 影响儿童使用筷子的因素及传统握筷技巧的客观识别
 
 > **原文标题**：Factors influencing chopstick use and an objective identification of traditional holding techniques in children
 
 **作者**：Yuki Choji, Nanami Hirokawa, Chie Morimoto, Norihito China, Akio Nakai, Kazunori Miyata　**年份**：2025
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/choji-yuki-et-al_2025_factors-influencing-chopstick-use.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/choji-yuki-et-al_2025_factors-influencing-chopstick-use.pdf)
 
 ## 全文（机器翻译）
 

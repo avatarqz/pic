@@ -1,10 +1,10 @@
-# 四念处
+﻿# 四念处
 
 > **原文标题**：TT: Four Protective Offerings
 
 **作者**：Anandajoti Bhikkhu　**年份**：2012　**出版者**：Ancient Buddhist Texts
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/caturarakkha.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/caturarakkha.epub)
 
 
 ## 前文（机器翻译）

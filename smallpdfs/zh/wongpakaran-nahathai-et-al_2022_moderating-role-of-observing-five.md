@@ -1,10 +1,10 @@
-# 佛教五戒的遵守在神经质、感知压力和抑郁症状中的调节作用
+﻿# 佛教五戒的遵守在神经质、感知压力和抑郁症状中的调节作用
 
 > **原文标题**：Moderating role of observing the five precepts of Buddhism on neuroticism, perceived stress, and depressive symptoms
 
 **作者**：Nahathai Wongpakaran, Phurich Pooriwarangkakul, Nadnipa Suwannachot, Zsuzsanna Mirnics, Zsuzsanna Kövi, Tinakon Wongpakaran　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wongpakaran-nahathai-et-al_2022_moderating-role-of-observing-five.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wongpakaran-nahathai-et-al_2022_moderating-role-of-observing-five.pdf)
 
 ## 全文（机器翻译）
 

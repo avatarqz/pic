@@ -1,10 +1,10 @@
-# 巧妙的欲望
+﻿# 巧妙的欲望
 
 > **原文标题**：Skilful Desires
 
 **作者**：Jayasaro　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jayasaro_2014_skilful-desires.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jayasaro_2014_skilful-desires.pdf)
 
 ## 全文（机器翻译）
 

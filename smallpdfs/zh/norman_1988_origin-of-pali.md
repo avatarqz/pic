@@ -1,10 +1,10 @@
-# 巴利语的起源及其在印欧语言中的地位
+﻿# 巴利语的起源及其在印欧语言中的地位
 
 > **原文标题**：The Origin of Pāli and its Position among the Indo-European Languages
 
 **作者**：K.R. Norman　**年份**：1988
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/norman_1988_origin-of-pali.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/norman_1988_origin-of-pali.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 大圆满指引
+﻿# 大圆满指引
 
 > **原文标题**：Instruction on Great Perfection
 
 **作者**：Chokyi Lodro　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2017_great-perfection.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2017_great-perfection.pdf)
 
 ## 全文（机器翻译）
 

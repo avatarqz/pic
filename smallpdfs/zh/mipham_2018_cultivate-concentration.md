@@ -1,10 +1,10 @@
-# 如何培养专注力
+﻿# 如何培养专注力
 
 > **原文标题**：How to Cultivate Concentration
 
 **作者**：Mipham　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mipham_2018_cultivate-concentration.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mipham_2018_cultivate-concentration.pdf)
 
 ## 全文（机器翻译）
 

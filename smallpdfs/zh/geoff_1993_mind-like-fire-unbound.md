@@ -1,10 +1,10 @@
-# 心如火未束：早期佛教讲述中的一个意象
+﻿# 心如火未束：早期佛教讲述中的一个意象
 
 > **原文标题**：The Mind Like Fire Unbound: An Image in the Early Buddhist Discourses
 
 **作者**：Thanissaro Bhikkhu　**年份**：1993
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/geoff_1993_mind-like-fire-unbound.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/geoff_1993_mind-like-fire-unbound.pdf)
 
 ## 全文（机器翻译）
 

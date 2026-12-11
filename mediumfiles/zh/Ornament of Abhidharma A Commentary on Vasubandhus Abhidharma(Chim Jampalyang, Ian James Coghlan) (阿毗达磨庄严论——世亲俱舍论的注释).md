@@ -1,4 +1,4 @@
----
+﻿---
 title: Ornament of Abhidharma A Commentary on Vasubandhus Abhidharma(Chim Jampalyang, Ian James Coghlan) (阿毗达磨庄严论——世亲俱舍论的注释)
 tags:
   - mediumfiles

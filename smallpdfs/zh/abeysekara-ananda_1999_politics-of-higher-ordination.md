@@ -1,10 +1,10 @@
-# 斯里兰卡丹布拉寺的高僧任命政治、佛教僧侣身份与领导力
+﻿# 斯里兰卡丹布拉寺的高僧任命政治、佛教僧侣身份与领导力
 
 > **原文标题**：Politics of Higher Ordination, Buddhist Monastic Identitiy, and Leadership at the Dambulla Temple in Sri Lanka
 
 **作者**：Abeysekara, Ananda　**年份**：1999
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/abeysekara-ananda_1999_politics-of-higher-ordination.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/abeysekara-ananda_1999_politics-of-higher-ordination.pdf)
 
 ## 全文（机器翻译）
 

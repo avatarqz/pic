@@ -1,10 +1,10 @@
-# 受启发于开明尼姑
+﻿# 受启发于开明尼姑
 
 > **原文标题**：Inspiration from Enlightened Nuns
 
 **作者**：Susan Elbaum Jootla　**年份**：1984
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jootla_1984_inspiration-from-enlightened-nuns.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jootla_1984_inspiration-from-enlightened-nuns.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# WH 308/309/310/311。尊贵的八正道：通往解除痛苦之路
+﻿# WH 308/309/310/311。尊贵的八正道：通往解除痛苦之路
 
 > **原文标题**：Wh 308/309/310/311. The Noble Eightfold Path: The Way to the End of Suffering
 
 **作者**：Bhikkhu Bodhi　**年份**：1984
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_1984_noble-eightfold-path.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_1984_noble-eightfold-path.pdf)
 
 ## 全文（机器翻译）
 

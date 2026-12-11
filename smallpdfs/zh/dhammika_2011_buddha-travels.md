@@ -1,10 +1,10 @@
-# 佛陀旅行
+﻿# 佛陀旅行
 
 > **原文标题**：Buddha Travels
 
 **作者**：USER　**年份**：2011
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2011_buddha-travels.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2011_buddha-travels.pdf)
 
 ## 全文（机器翻译）
 

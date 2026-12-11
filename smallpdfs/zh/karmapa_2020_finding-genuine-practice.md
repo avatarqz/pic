@@ -1,10 +1,10 @@
-# 寻找真正的实践
+﻿# 寻找真正的实践
 
 > **原文标题**：Finding Genuine Practice
 
 **作者**：The Karmapa, Ogyen Trinley Dorje　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/karmapa_2020_finding-genuine-practice.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/karmapa_2020_finding-genuine-practice.pdf)
 
 ## 全文（机器翻译）
 

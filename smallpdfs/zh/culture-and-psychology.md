@@ -1,10 +1,10 @@
-# 文化与心理学
+﻿# 文化与心理学
 
 > **原文标题**：Culture and Psychology
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/culture-and-psychology.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/culture-and-psychology.pdf)
 
 ## 全文（机器翻译）
 

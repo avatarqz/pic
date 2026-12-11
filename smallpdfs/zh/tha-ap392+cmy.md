@@ -1,10 +1,10 @@
-# 与以往行为的联系
+﻿# 与以往行为的联系
 
 > **原文标题**：The Connection with Previous Deeds
 
 **作者**：Anandajoti Bhikkhu
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/tha-ap392%2Bcmy.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/tha-ap392+cmy.pdf)
 
 ## 全文（机器翻译）
 

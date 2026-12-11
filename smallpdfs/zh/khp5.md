@@ -1,10 +1,10 @@
-# Khp5
+﻿# Khp5
 
 > **原文标题**：Khp5
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/khp5.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/khp5.pdf)
 
 ## 全文（机器翻译）
 

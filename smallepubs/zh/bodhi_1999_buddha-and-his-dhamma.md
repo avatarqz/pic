@@ -1,10 +1,10 @@
-# 佛陀与他的法：关于佛教的两次讲座
+﻿# 佛陀与他的法：关于佛教的两次讲座
 
 > **原文标题**：The Buddha and His Dhamma: Two Lectures on Buddhism
 
 **作者**：Bhikkhu Bodhi　**年份**：1999　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/bodhi_1999_buddha-and-his-dhamma.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/bodhi_1999_buddha-and-his-dhamma.epub)
 
 
 ## 前文（机器翻译）

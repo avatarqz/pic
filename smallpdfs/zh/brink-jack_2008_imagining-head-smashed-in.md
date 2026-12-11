@@ -1,10 +1,10 @@
-# 想象被砸头的地方：北方平原的原住民猎水牛
+﻿# 想象被砸头的地方：北方平原的原住民猎水牛
 
 > **原文标题**：Imagining Head-Smashed-In:  Aboriginal Buffalo Hunting on the Northern Plains
 
 **作者**：Jack W. Brink　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/brink-jack_2008_imagining-head-smashed-in.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/brink-jack_2008_imagining-head-smashed-in.pdf)
 
 ## 全文（机器翻译）
 

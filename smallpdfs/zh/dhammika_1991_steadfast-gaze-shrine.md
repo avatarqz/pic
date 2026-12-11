@@ -1,10 +1,10 @@
-# 坚定凝视神社
+﻿# 坚定凝视神社
 
 > **原文标题**：Steadfast Gaze Shrine
 
 **作者**：shravasti dhammika　**年份**：1991
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_1991_steadfast-gaze-shrine.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_1991_steadfast-gaze-shrine.pdf)
 
 ## 全文（机器翻译）
 

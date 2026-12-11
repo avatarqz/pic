@@ -1,10 +1,10 @@
-# 无对象的慈爱和同情
+﻿# 无对象的慈爱和同情
 
 > **原文标题**：Objectless Loving Kindness Compassion
 
 **作者**：Dorji Tsering　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dorji-tsering_2020_objectless-loving-kindness-compassion.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dorji-tsering_2020_objectless-loving-kindness-compassion.pdf)
 
 ## 全文（机器翻译）
 

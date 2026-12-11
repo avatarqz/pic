@@ -1,10 +1,10 @@
-# 阿毗达摩研究
+﻿# 阿毗达摩研究
 
 > **原文标题**：Abhidhamma Studies: Buddhist Explorations of Consciousness & Time
 
 **作者**：Venerable Nyanaponika Thera　**年份**：1949　**出版者**：Wisdom Publications
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/nyanaponika_1949_abhidharma-studies.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/nyanaponika_1949_abhidharma-studies.epub)
 
 
 ## 前文（机器翻译）

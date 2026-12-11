@@ -1,10 +1,10 @@
-# 佛国记；由中国僧人法显撰写，他于公元399-414年间游历印度和锡兰，寻找佛教戒律经文的记述。翻译并注释了含有中文文本朝鲜版本的版本
+﻿# 佛国记；由中国僧人法显撰写，他于公元399-414年间游历印度和锡兰，寻找佛教戒律经文的记述。翻译并注释了含有中文文本朝鲜版本的版本
 
 > **原文标题**：A record of Buddhistic kingdoms; being an account by the Chinese monk Fâ-Hien of his travels in India and Ceylon, A.D. 399-414, in search of the Buddhist books of discipline. Translated and annotated with a Corean recension of the Chinese text
 
 **作者**：Fa-hsien, ca. 337-ca. 422
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/fa-hsien.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/fa-hsien.pdf)
 
 ## 全文（机器翻译）
 
@@ -96,8 +96,7 @@ vi
 
 ### 佛陀传说
 
-甘地
-.a.
+甘地.a.
 
 ### 佛陀传说
 
@@ -13219,8 +13218,7 @@ M 插入 i。" S, M ^。测试在«上有^
 
 '=
 
-S, ]
- 省略。
+S, ] 省略。
 
 S,
 

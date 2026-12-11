@@ -1,10 +1,10 @@
-# 放大视角：在虚拟学习环境中的一项干预在以色列的两项实地实验中提高了少数族裔学生的成绩
+﻿# 放大视角：在虚拟学习环境中的一项干预在以色列的两项实地实验中提高了少数族裔学生的成绩
 
 > **原文标题**：Zoom out: An intervention on the virtual learning environment improves minority students’ grades in two field experiments in Israel
 
 **作者**：Endevelt Kinneret Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/endevelt-kinneret-et-al_2024_zoom-out.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/endevelt-kinneret-et-al_2024_zoom-out.pdf)
 
 ## 全文（机器翻译）
 

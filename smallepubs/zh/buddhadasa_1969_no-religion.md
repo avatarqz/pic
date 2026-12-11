@@ -1,10 +1,10 @@
-# 比丘 佛陀达萨 - 无宗教
+﻿# 比丘 佛陀达萨 - 无宗教
 
 > **原文标题**：No Religion
 
 **作者**：Buddhadasa Indapanno Archives　**年份**：1969　**出版者**：Buddhadasa Indapanno Archives
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/buddhadasa_1969_no-religion.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/buddhadasa_1969_no-religion.epub)
 
 
 ## 前文（机器翻译）

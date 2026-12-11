@@ -1,10 +1,10 @@
-# 佛教 树木与森林
+﻿# 佛教 树木与森林
 
 > **原文标题**：Buddhism Trees And Forests
 
 **作者**：USER　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2016_buddhism-trees-and-forests.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2016_buddhism-trees-and-forests.pdf)
 
 ## 全文（机器翻译）
 

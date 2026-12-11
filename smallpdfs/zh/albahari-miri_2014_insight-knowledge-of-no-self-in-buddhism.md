@@ -1,10 +1,10 @@
-# 佛教中无我的洞察知识：一种认识论分析
+﻿# 佛教中无我的洞察知识：一种认识论分析
 
 > **原文标题**：Insight Knowledge of No Self in Buddhism: An Epistemic Analysis
 
 **作者**：Miri Albahari　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/albahari-miri_2014_insight-knowledge-of-no-self-in-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/albahari-miri_2014_insight-knowledge-of-no-self-in-buddhism.pdf)
 
 ## 全文（机器翻译）
 

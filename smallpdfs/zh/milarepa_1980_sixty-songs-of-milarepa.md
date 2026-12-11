@@ -1,10 +1,10 @@
-# 米拉日巴的六十首歌
+﻿# 米拉日巴的六十首歌
 
 > **原文标题**：Sixty Songs of Milarepa
 
 **作者**：Translated by Garma C.C. Chang　**年份**：1980
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/milarepa_1980_sixty-songs-of-milarepa.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/milarepa_1980_sixty-songs-of-milarepa.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# Wh. 60。《念处经》及其在现代生活中的应用
+﻿# Wh. 60。《念处经》及其在现代生活中的应用
 
 > **原文标题**：Wh. 60. The Satipaṭṭhāna Sutta and Its Application to Modern Life
 
 **作者**：V.F. Gunaratna　**年份**：1963
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gunaratna_1963_satipatthana.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gunaratna_1963_satipatthana.pdf)
 
 ## 全文（机器翻译）
 

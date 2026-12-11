@@ -1,10 +1,10 @@
-# Wh 112. 佛陀的最后遗赠，中国三藏翻译
+﻿# Wh 112. 佛陀的最后遗赠，中国三藏翻译
 
 > **原文标题**：Wh 112. The Buddha’s Last Bequest, A Translation from the Chinese Tipiṭaka
 
 **作者**：Chu Ch’an, et. al.　**年份**：1967
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/khantipalo_1967_buddhas-last-bequest.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/khantipalo_1967_buddhas-last-bequest.pdf)
 
 ## 全文（机器翻译）
 

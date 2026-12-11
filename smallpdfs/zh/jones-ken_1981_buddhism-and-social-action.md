@@ -1,10 +1,10 @@
-# WH 285/286。佛教与社会行动：一种探索
+﻿# WH 285/286。佛教与社会行动：一种探索
 
 > **原文标题**：Wh 285/286. Buddhism and Social Action: An Exploration
 
 **作者**：Ken Jones　**年份**：1981
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jones-ken_1981_buddhism-and-social-action.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jones-ken_1981_buddhism-and-social-action.pdf)
 
 ## 全文（机器翻译）
 

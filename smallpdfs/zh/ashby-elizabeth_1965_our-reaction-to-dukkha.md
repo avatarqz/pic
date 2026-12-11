@@ -1,10 +1,10 @@
-# BL026：我们对苦的反应（纯文本）
+﻿# BL026：我们对苦的反应（纯文本）
 
 > **原文标题**：BL026: Our Reactions to Dukkha (Plain text)
 
 **作者**：Dr. Elizabeth Ashby　**年份**：1965
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ashby-elizabeth_1965_our-reaction-to-dukkha.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ashby-elizabeth_1965_our-reaction-to-dukkha.pdf)
 
 ## 全文（机器翻译）
 

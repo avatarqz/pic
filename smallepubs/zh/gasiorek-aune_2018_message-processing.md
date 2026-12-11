@@ -1,10 +1,10 @@
-# 信息处理：创造理解的科学
+﻿# 信息处理：创造理解的科学
 
 > **原文标题**：Message Processing: The Science of Creating Understanding
 
 **作者**：Jessica Gasiorek　**年份**：2018
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/gasiorek-aune_2018_message-processing.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/gasiorek-aune_2018_message-processing.epub)
 
 
 ## 前文（机器翻译）

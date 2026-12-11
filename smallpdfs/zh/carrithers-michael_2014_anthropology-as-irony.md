@@ -1,10 +1,10 @@
-# 人类学作为讽刺与哲学，或简单民族志项目中的纠结
+﻿# 人类学作为讽刺与哲学，或简单民族志项目中的纠结
 
 > **原文标题**：Anthropology as irony and philosophy, or the knots in simple ethnographic projects
 
 **作者**：Michael Carrithers　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/carrithers-michael_2014_anthropology-as-irony.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/carrithers-michael_2014_anthropology-as-irony.pdf)
 
 ## 全文（机器翻译）
 

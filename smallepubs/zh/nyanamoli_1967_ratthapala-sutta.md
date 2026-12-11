@@ -1,10 +1,10 @@
-# 《国守经》：中部第82经
+﻿# 《国守经》：中部第82经
 
 > **原文标题**：Raṭṭhapāla Sutta: Majjhima Nikāya No. 82
 
 **作者**：Ñāṇamoli Thera　**年份**：1967　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/nyanamoli_1967_ratthapala-sutta.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/nyanamoli_1967_ratthapala-sutta.epub)
 
 
 ## 前文（机器翻译）

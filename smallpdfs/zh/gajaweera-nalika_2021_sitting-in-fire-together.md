@@ -1,10 +1,10 @@
-# 一起坐在火中
+﻿# 一起坐在火中
 
 > **原文标题**：Sitting In Fire Together
 
 **作者**：Gajaweera Nalika　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gajaweera-nalika_2021_sitting-in-fire-together.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gajaweera-nalika_2021_sitting-in-fire-together.pdf)
 
 ## 全文（机器翻译）
 

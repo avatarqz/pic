@@ -1,10 +1,10 @@
-# 巴米扬大佛
+﻿# 巴米扬大佛
 
 > **原文标题**：Big Buddhas Of Bamiyan
 
 **作者**：USER　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2016_big-buddhas-of-bamiyan.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2016_big-buddhas-of-bamiyan.pdf)
 
 ## 全文（机器翻译）
 

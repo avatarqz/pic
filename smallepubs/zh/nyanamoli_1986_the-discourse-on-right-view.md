@@ -1,10 +1,10 @@
-# 《正见论述：正见经及其注解》
+﻿# 《正见论述：正见经及其注解》
 
 > **原文标题**：The Discourse on Right View: The Sammādiṭṭhi Sutta and its Commentary
 
 **作者**：Bhikkhu Ñāṇamoli　**年份**：1986　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/nyanamoli_1986_the-discourse-on-right-view.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/nyanamoli_1986_the-discourse-on-right-view.epub)
 
 
 ## 前文（机器翻译）

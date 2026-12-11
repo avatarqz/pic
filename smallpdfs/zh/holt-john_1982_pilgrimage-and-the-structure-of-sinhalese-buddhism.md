@@ -1,10 +1,10 @@
-# 朝圣与僧伽罗佛教的结构
+﻿# 朝圣与僧伽罗佛教的结构
 
 > **原文标题**：Pilgrimage and the Structure of Sinhalese Buddhism
 
 **作者**：Holt, John C.　**年份**：1982
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/holt-john_1982_pilgrimage-and-the-structure-of-sinhalese-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/holt-john_1982_pilgrimage-and-the-structure-of-sinhalese-buddhism.pdf)
 
 ## 全文（机器翻译）
 

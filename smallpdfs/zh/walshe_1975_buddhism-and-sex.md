@@ -1,10 +1,10 @@
-# WH 2325. 佛教与性
+﻿# WH 2325. 佛教与性
 
 > **原文标题**：Wh 2325. Buddhism and Sex
 
 **作者**：M. O'C. Walshe　**年份**：1975
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/walshe_1975_buddhism-and-sex.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/walshe_1975_buddhism-and-sex.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 转化疾病等
+﻿# 转化疾病等
 
 > **原文标题**：Transforming Sickness etc.
 
 **作者**：Gyalse Tokme Zangpo　**年份**：2007
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gyalse-tokme-zangpo_2007_how-to-transform-sickness-and-other-circumstances.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gyalse-tokme-zangpo_2007_how-to-transform-sickness-and-other-circumstances.pdf)
 
 ## 全文（机器翻译）
 

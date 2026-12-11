@@ -1,10 +1,10 @@
-# 佛法为（大学）学生
+﻿# 佛法为（大学）学生
 
 > **原文标题**：Buddha-Dhamma for (University) Students
 
 **作者**：Buddhadasa Bhikkhu　**年份**：1968
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/buddhadasa_1968_buddhadhamma-for-students.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/buddhadasa_1968_buddhadhamma-for-students.pdf)
 
 ## 全文（机器翻译）
 

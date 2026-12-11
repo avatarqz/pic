@@ -1,10 +1,10 @@
-# 有效利他主义的消亡 | WIRED
+﻿# 有效利他主义的消亡 | WIRED
 
 > **原文标题**：The Deaths of Effective Altruism | WIRED
 
 **作者**：Wenar Leif　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wenar-leif_2024_deaths-of-ea.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wenar-leif_2024_deaths-of-ea.pdf)
 
 ## 全文（机器翻译）
 

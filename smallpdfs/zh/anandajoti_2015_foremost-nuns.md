@@ -1,10 +1,10 @@
-# 关于著名尼姑弟子的故事
+﻿# 关于著名尼姑弟子的故事
 
 > **原文标题**：The Stories about the Foremost Nun Disciples
 
 **作者**：Anandajoti Bhikkhu　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/anandajoti_2015_foremost-nuns.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/anandajoti_2015_foremost-nuns.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 亚洲的旅游政治
+﻿# 亚洲的旅游政治
 
 > **原文标题**：The Politics of Tourism in Asia
 
 **作者**：Richter Linda　**年份**：1989
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/richter-linda_1989_politics-of-tourism-in-asia.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/richter-linda_1989_politics-of-tourism-in-asia.pdf)
 
 ## 全文（机器翻译）
 

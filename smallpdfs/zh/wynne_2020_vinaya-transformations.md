@@ -1,10 +1,10 @@
-# 比奈亚的转变
+﻿# 比奈亚的转变
 
 > **原文标题**：Vinaya Transformations
 
 **作者**：Wynne　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wynne_2020_vinaya-transformations.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wynne_2020_vinaya-transformations.pdf)
 
 ## 全文（机器翻译）
 

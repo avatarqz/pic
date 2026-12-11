@@ -1,10 +1,10 @@
-# 关于爱
+﻿# 关于爱
 
 > **原文标题**：On Love
 
 **作者**：Ajahn Jayasaro　**年份**：2010
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/jayasaro_2010_on-love.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/jayasaro_2010_on-love.epub)
 
 
 ## 前文（机器翻译）

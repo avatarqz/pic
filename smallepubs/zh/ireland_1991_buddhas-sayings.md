@@ -1,10 +1,10 @@
-# 《伊提目达卡：佛陀言教》
+﻿# 《伊提目达卡：佛陀言教》
 
 > **原文标题**：Itivuttaka: The Buddha’s Sayings
 
 **作者**：John D. Ireland　**年份**：1991　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/ireland_1991_buddhas-sayings.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/ireland_1991_buddhas-sayings.epub)
 
 
 ## 前文（机器翻译）

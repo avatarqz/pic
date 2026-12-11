@@ -1,10 +1,10 @@
-# 涅槃
+﻿# 涅槃
 
 > **原文标题**：Nibbana
 
 **作者**：Nyanananda　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanananda_2012_nibbana.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanananda_2012_nibbana.pdf)
 
 ## 全文（机器翻译）
 

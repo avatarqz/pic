@@ -1,10 +1,10 @@
-# 通过工具性学习将社会刻板印象传递到个人层面的偏见
+﻿# 通过工具性学习将社会刻板印象传递到个人层面的偏见
 
 > **原文标题**：Transmission of societal stereotypes to individual-level prejudice through instrumental learning
 
 **作者**：Schultner David Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/schultner-david-et-al_2024_transmission-of-societal-stereotypes.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/schultner-david-et-al_2024_transmission-of-societal-stereotypes.pdf)
 
 ## 全文（机器翻译）
 

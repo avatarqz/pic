@@ -1,10 +1,10 @@
-# pone.0096110 1..13
+﻿# pone.0096110 1..13
 
 > **原文标题**：pone.0096110 1..13
 
 **作者**：Strauss Clara Et Al　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/strauss-clara-et-al_2014_mindfulness-based-interventions-for.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/strauss-clara-et-al_2014_mindfulness-based-interventions-for.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 萨塔瓦哈那·纳加尔朱纳
+﻿# 萨塔瓦哈那·纳加尔朱纳
 
 > **原文标题**：Satavahana Nagarjuna
 
 **作者**：imac-freddy　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ollett-andrew_2018_satavahana-nagarjuna.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ollett-andrew_2018_satavahana-nagarjuna.pdf)
 
 ## 全文（机器翻译）
 

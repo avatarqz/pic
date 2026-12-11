@@ -1,10 +1,10 @@
-# WH 372。《韦拉摩经的讯息》
+﻿# WH 372。《韦拉摩经的讯息》
 
 > **原文标题**：Wh 372. The Message of the Velāma Sutta
 
 **作者**：Susan Elbaum Jootla　**年份**：1990
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jootla_1990_message-of-velama-sutta.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jootla_1990_message-of-velama-sutta.pdf)
 
 ## 全文（机器翻译）
 

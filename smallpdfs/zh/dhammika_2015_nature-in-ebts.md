@@ -1,10 +1,10 @@
-# Ebts中的自然
+﻿# Ebts中的自然
 
 > **原文标题**：Nature In Ebts
 
 **作者**：shravasti dhammika　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2015_nature-in-ebts.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2015_nature-in-ebts.pdf)
 
 ## 全文（机器翻译）
 

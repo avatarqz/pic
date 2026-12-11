@@ -1,10 +1,10 @@
-# Bmc
+﻿# Bmc
 
 > **原文标题**：Bmc
 
 **作者**：Thanissaro Bhikkhu　**年份**：2001
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/geoff_2001_bmc.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/geoff_2001_bmc.pdf)
 
 ## 全文（机器翻译）
 

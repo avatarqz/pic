@@ -1,10 +1,10 @@
-# WH 370/371。四念处内观：通过正念获得智慧
+﻿# WH 370/371。四念处内观：通过正念获得智慧
 
 > **原文标题**：Wh 370/371. SATIPAṬṬHANA VIPASSANĀ: Insight through Mindfulness
 
 **作者**：Ven. Mahasi Sayadaw　**年份**：1957
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mahasi_1957_satipatthana-vipassana.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mahasi_1957_satipatthana-vipassana.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 尼达纳卡塔
+﻿# 尼达纳卡塔
 
 > **原文标题**：Nidanakatha
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nidanakatha.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nidanakatha.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 姜彭·南卡宗
+﻿# 姜彭·南卡宗
 
 > **原文标题**：Jangphen Namkha Dzong
 
 **作者**：Milarepa　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/milarepa_2018_kyangpen-namkha-dzong.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/milarepa_2018_kyangpen-namkha-dzong.pdf)
 
 ## 全文（机器翻译）
 

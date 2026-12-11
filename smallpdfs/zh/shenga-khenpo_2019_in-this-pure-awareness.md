@@ -1,10 +1,10 @@
-# 在这种纯粹的觉知中
+﻿# 在这种纯粹的觉知中
 
 > **原文标题**：In This Pure Awareness
 
 **作者**：Shenga Khenpo　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/shenga-khenpo_2019_in-this-pure-awareness.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/shenga-khenpo_2019_in-this-pure-awareness.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 认知法：学习指南
+﻿# 认知法：学习指南
 
 > **原文标题**：Recognizing the Dhamma: A Study Guide
 
 **作者**：Thanissaro Bhikkhu　**年份**：2013　**出版者**：Metta Forest Monastery
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/geoff_2013_recognizing-the-dhamma.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/geoff_2013_recognizing-the-dhamma.epub)
 
 
 ## 前文（机器翻译）

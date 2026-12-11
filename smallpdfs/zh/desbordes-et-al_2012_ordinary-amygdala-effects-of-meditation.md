@@ -1,10 +1,10 @@
-# 正念专注与慈悲冥想训练对普通非冥想状态下杏仁核对情绪刺激反应的影响
+﻿# 正念专注与慈悲冥想训练对普通非冥想状态下杏仁核对情绪刺激反应的影响
 
 > **原文标题**：Effects of mindful-attention and compassion meditation training on amygdala response to emotional stimuli in an ordinary, non-meditative state
 
 **作者**：Desbordes Et Al　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/desbordes-et-al_2012_ordinary-amygdala-effects-of-meditation.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/desbordes-et-al_2012_ordinary-amygdala-effects-of-meditation.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# Da16 比较
+﻿# Da16 比较
 
 > **原文标题**：Da16 Comparison
 
 **作者**：Disimone C　**年份**：2016
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/disimone-c_2016_da16-comparison.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/disimone-c_2016_da16-comparison.pdf)
 
 ## 全文（机器翻译）
 

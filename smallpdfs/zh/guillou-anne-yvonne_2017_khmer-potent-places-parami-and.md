@@ -1,10 +1,10 @@
-# 高棉的圣地：功德与佛教及君主制在柬埔寨的本土化
+﻿# 高棉的圣地：功德与佛教及君主制在柬埔寨的本土化
 
 > **原文标题**：Khmer Potent Places. Pāramī and the Localisation of Buddhism and Monarchy in Cambodia
 
 **作者**：Anne Yvonne Guillou　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/guillou-anne-yvonne_2017_khmer-potent-places-parami-and.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/guillou-anne-yvonne_2017_khmer-potent-places-parami-and.pdf)
 
 ## 全文（机器翻译）
 

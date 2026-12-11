@@ -1,10 +1,10 @@
-# 雅卡
+﻿# 雅卡
 
 > **原文标题**：Yakkha
 
 **作者**：Wijesekera　**年份**：1943
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wijesekera_1943_yakkha.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wijesekera_1943_yakkha.pdf)
 
 ## 全文（机器翻译）
 

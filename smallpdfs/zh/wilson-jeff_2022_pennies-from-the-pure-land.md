@@ -1,10 +1,10 @@
-# 净土来的便士：修行佛法、闲聚与为亚洲以外最古老的佛教寺庙筹款
+﻿# 净土来的便士：修行佛法、闲聚与为亚洲以外最古老的佛教寺庙筹款
 
 > **原文标题**：Pennies from the Pure Land: Practicing the Dharma, Hanging Out, and Raising Funds for the Oldest Buddhist Temple Outside Asia
 
 **作者**：Wilson Jeff　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wilson-jeff_2022_pennies-from-the-pure-land.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wilson-jeff_2022_pennies-from-the-pure-land.pdf)
 
 ## 全文（机器翻译）
 

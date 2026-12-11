@@ -1,10 +1,10 @@
-# 行善积德或金融诈骗
+﻿# 行善积德或金融诈骗
 
 > **原文标题**：Merit Making Or Financial Fraud
 
 **作者**：imac-freddy　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/liu-chuilan_2018_merit-making-or-financial-fraud.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/liu-chuilan_2018_merit-making-or-financial-fraud.pdf)
 
 ## 全文（机器翻译）
 

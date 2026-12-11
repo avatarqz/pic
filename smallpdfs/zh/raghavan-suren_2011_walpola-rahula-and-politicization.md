@@ -1,10 +1,10 @@
-# 沃尔波拉·拉胡拉与政治化
+﻿# 沃尔波拉·拉胡拉与政治化
 
 > **原文标题**：Walpola Rahula And Politicization
 
 **作者**：Oxford Centre for Buddhist Studies　**年份**：2011
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/raghavan-suren_2011_walpola-rahula-and-politicization.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/raghavan-suren_2011_walpola-rahula-and-politicization.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 布局 1
+﻿# 布局 1
 
 > **原文标题**：Layout 1
 
 **作者**：Ichimura S　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ichimura-s_2018_da3.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ichimura-s_2018_da3.pdf)
 
 ## 全文（机器翻译）
 

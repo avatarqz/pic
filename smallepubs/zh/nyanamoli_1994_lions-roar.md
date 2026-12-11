@@ -1,10 +1,10 @@
-# 《狮子吼：来自中部经典的佛陀两篇讲法》
+﻿# 《狮子吼：来自中部经典的佛陀两篇讲法》
 
 > **原文标题**：The Lion’s Roar: Two Discourses of the Buddha from the Majjhima Nikāya
 
 **作者**：Bhikkhu Ñāṇamoli　**年份**：1994　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/nyanamoli_1994_lions-roar.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/nyanamoli_1994_lions-roar.epub)
 
 
 ## 前文（机器翻译）

@@ -1,10 +1,10 @@
-# 阿毗达磨传承赞
+﻿# 阿毗达磨传承赞
 
 > **原文标题**：Abhidharma Lineage Praise
 
 **作者**：Rongton　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rongton_2020_abhidharma-praise.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rongton_2020_abhidharma-praise.pdf)
 
 ## 全文（机器翻译）
 

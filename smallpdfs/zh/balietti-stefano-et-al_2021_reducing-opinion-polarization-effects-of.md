@@ -1,10 +1,10 @@
-# 减少意见极化：接触持不同政治观点的相似人的影响
+﻿# 减少意见极化：接触持不同政治观点的相似人的影响
 
 > **原文标题**：Reducing opinion polarization: Effects of exposure to similar people with differing political views
 
 **作者**：Balietti Stefano Et Al　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/balietti-stefano-et-al_2021_reducing-opinion-polarization-effects-of.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/balietti-stefano-et-al_2021_reducing-opinion-polarization-effects-of.pdf)
 
 ## 全文（机器翻译）
 

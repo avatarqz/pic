@@ -1,10 +1,10 @@
-# 阿育王居士
+﻿# 阿育王居士
 
 > **原文标题**：Ashoka Upasaka
 
 **作者**：Gombrich　**年份**：1994
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gombrich_1994_ashoka-upasaka.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gombrich_1994_ashoka-upasaka.pdf)
 
 ## 全文（机器翻译）
 

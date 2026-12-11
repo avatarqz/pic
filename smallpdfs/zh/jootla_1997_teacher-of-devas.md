@@ -1,10 +1,10 @@
-# Wh 414/415/416。天神的教师
+﻿# Wh 414/415/416。天神的教师
 
 > **原文标题**：Wh 414/415/416. Teacher of the Devas
 
 **作者**：Susan Elbaum Jootla　**年份**：1997
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jootla_1997_teacher-of-devas.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jootla_1997_teacher-of-devas.pdf)
 
 ## 全文（机器翻译）
 

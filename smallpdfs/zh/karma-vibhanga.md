@@ -1,10 +1,10 @@
-# 业果分析
+﻿# 业果分析
 
 > **原文标题**：Karma-vibhaṅga. the Analaysis of Deeds
 
 **作者**：Anandajoti Bhikkhu
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/karma-vibhanga.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/karma-vibhanga.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 无我与涅槃：无我与解脱
+﻿# 无我与涅槃：无我与解脱
 
 > **原文标题**：Anattā and Nibbāna: Egolessness and Deliverance
 
 **作者**：Nyanaponika Thera　**年份**：1959
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanaponika_1959_anatta-nibbana.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanaponika_1959_anatta-nibbana.pdf)
 
 ## 全文（机器翻译）
 

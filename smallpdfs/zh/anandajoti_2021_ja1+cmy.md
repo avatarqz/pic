@@ -1,10 +1,10 @@
-# 本生经注
+﻿# 本生经注
 
 > **原文标题**：Jātaka-aṭṭhakathā
 
 **作者**：Anandajoti　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/anandajoti_2021_ja1%2Bcmy.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/anandajoti_2021_ja1+cmy.pdf)
 
 ## 全文（机器翻译）
 

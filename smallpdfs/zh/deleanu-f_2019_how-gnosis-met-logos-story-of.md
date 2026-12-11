@@ -1,10 +1,10 @@
-# 研究纪要 第23号（横排：Florin Deleanu）
+﻿# 研究纪要 第23号（横排：Florin Deleanu）
 
 > **原文标题**：研究紀要 第２３号（横組：Florin Deleanu）
 
 **作者**：三陽社　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/deleanu-f_2019_how-gnosis-met-logos-story-of.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/deleanu-f_2019_how-gnosis-met-logos-story-of.pdf)
 
 ## 全文（机器翻译）
 

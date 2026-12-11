@@ -1,10 +1,10 @@
-# 作为人的艺术：文化人类学教材
+﻿# 作为人的艺术：文化人类学教材
 
 > **原文标题**：The Art of Being Human: A Textbook for Cultural Anthropology
 
 **作者**：Michael Wesch　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/wesch-m_2018_art-of-being-human.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/wesch-m_2018_art-of-being-human.pdf)
 
 ## 全文（机器翻译）
 

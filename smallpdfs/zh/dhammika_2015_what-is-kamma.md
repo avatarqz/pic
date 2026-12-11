@@ -1,10 +1,10 @@
-# 什么是业
+﻿# 什么是业
 
 > **原文标题**：What Is Kamma
 
 **作者**：Dhammika　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2015_what-is-kamma.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2015_what-is-kamma.pdf)
 
 ## 全文（机器翻译）
 

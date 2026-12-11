@@ -1,10 +1,10 @@
-# 泰国佛教文学中的摩莱尊者传说
+﻿# 泰国佛教文学中的摩莱尊者传说
 
 > **原文标题**：Phra Malai Legend Thai Buddhist Literature
 
 **作者**：Brereton Bonnie Pacala　**年份**：1992
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/brereton-bonnie-pacala_1992_phra-malai-legend-thai-buddhist-literature.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/brereton-bonnie-pacala_1992_phra-malai-legend-thai-buddhist-literature.pdf)
 
 ## 全文（机器翻译）
 

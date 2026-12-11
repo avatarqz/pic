@@ -1,10 +1,10 @@
-# 象征性手势和口语由一个共同的神经系统处理
+﻿# 象征性手势和口语由一个共同的神经系统处理
 
 > **原文标题**：Symbolic gestures and spoken language are processed by a common neural system
 
 **作者**：Xu Jian Et Al　**年份**：2009
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/xu-jian-et-al_2009_symbolic-gestures-and-spoken-language.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/xu-jian-et-al_2009_symbolic-gestures-and-spoken-language.pdf)
 
 ## 全文（机器翻译）
 

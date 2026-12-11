@@ -1,10 +1,10 @@
-# An.005.167
+﻿# An.005.167
 
 > **原文标题**：An.005.167
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/an.005.167.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/an.005.167.pdf)
 
 ## 全文（机器翻译）
 

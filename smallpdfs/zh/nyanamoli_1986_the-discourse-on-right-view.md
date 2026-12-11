@@ -1,10 +1,10 @@
-# Wh 377/378/379。《正见论述：正见经及其注解》
+﻿# Wh 377/378/379。《正见论述：正见经及其注解》
 
 > **原文标题**：Wh 377/378/379. The Discourse on Right View: The Sammādiṭṭhi Sutta and its Commentary
 
 **作者**：Bhikkhu Ñāṇamoli　**年份**：1986
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanamoli_1986_the-discourse-on-right-view.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanamoli_1986_the-discourse-on-right-view.pdf)
 
 ## 全文（机器翻译）
 

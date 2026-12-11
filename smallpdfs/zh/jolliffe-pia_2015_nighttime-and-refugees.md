@@ -1,10 +1,10 @@
-# OP-JRSJ150024 1..18
+﻿# OP-JRSJ150024 1..18
 
 > **原文标题**：OP-JRSJ150024 1..18
 
 **作者**：Jolliffe Pia　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/jolliffe-pia_2015_nighttime-and-refugees.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/jolliffe-pia_2015_nighttime-and-refugees.pdf)
 
 ## 全文（机器翻译）
 

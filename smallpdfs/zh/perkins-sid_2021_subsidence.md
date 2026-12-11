@@ -1,10 +1,10 @@
-# 沉降通常由人类活动引起，是全球性问题
+﻿# 沉降通常由人类活动引起，是全球性问题
 
 > **原文标题**：Often driven by human activity, subsidence is a problem worldwide
 
 **作者**：Perkins Sid　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/perkins-sid_2021_subsidence.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/perkins-sid_2021_subsidence.pdf)
 
 ## 全文（机器翻译）
 

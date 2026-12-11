@@ -1,10 +1,10 @@
-# 修习三昧的地点
+﻿# 修习三昧的地点
 
 > **原文标题**：Locations for Cultivating Samādhi
 
 **作者**：Rabjam　**年份**：2000
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rabjam_2000_locations-for-samadhi.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rabjam_2000_locations-for-samadhi.pdf)
 
 ## 全文（机器翻译）
 

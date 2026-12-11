@@ -1,10 +1,10 @@
-# WH 110. 《国守经》：中部第82经
+﻿# WH 110. 《国守经》：中部第82经
 
 > **原文标题**：Wh 110. Raṭṭhapāla Sutta: Majjhima Nikāya No. 82
 
 **作者**：Ñāṇamoli Thera　**年份**：1967
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanamoli_1967_ratthapala-sutta.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanamoli_1967_ratthapala-sutta.pdf)
 
 ## 全文（机器翻译）
 

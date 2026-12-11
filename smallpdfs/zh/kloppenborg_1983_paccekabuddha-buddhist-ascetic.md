@@ -1,10 +1,10 @@
-# Wh 305/306/307。巴科迦佛：一位佛教苦行者
+﻿# Wh 305/306/307。巴科迦佛：一位佛教苦行者
 
 > **原文标题**：Wh 305/306/307. The Paccekabuddha: A Buddhist Ascetic
 
 **作者**：Ria Kloppenborg　**年份**：1983
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kloppenborg_1983_paccekabuddha-buddhist-ascetic.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kloppenborg_1983_paccekabuddha-buddhist-ascetic.pdf)
 
 ## 全文（机器翻译）
 

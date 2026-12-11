@@ -1,10 +1,10 @@
-# 策展神圣的佛教展览
+﻿# 策展神圣的佛教展览
 
 > **原文标题**：Curating Sacred Exhibiting Buddhism
 
 **作者**：Tythacott Louise　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/tythacott-louise_2017_curating-sacred-exhibiting-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/tythacott-louise_2017_curating-sacred-exhibiting-buddhism.pdf)
 
 ## 全文（机器翻译）
 

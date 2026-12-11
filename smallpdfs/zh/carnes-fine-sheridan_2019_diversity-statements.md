@@ -1,10 +1,10 @@
-# 多样性声明的承诺与陷阱：谨慎行事
+﻿# 多样性声明的承诺与陷阱：谨慎行事
 
 > **原文标题**：Promises and Pitfalls of Diversity Statements: Proceed with Caution
 
 **作者**：Molly Carnes, Eve Fine, Jennifer Sheridan　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/carnes-fine-sheridan_2019_diversity-statements.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/carnes-fine-sheridan_2019_diversity-statements.pdf)
 
 ## 全文（机器翻译）
 

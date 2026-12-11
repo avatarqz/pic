@@ -1,10 +1,10 @@
-# Wh 198。高贵的追寻：阿里耶探索经
+﻿# Wh 198。高贵的追寻：阿里耶探索经
 
 > **原文标题**：Wh 198. The Noble Quest: Ariyapariyesana Sutta
 
 **作者**：I. B. Horner　**年份**：1974
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/horner_1974_noble-quest.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/horner_1974_noble-quest.pdf)
 
 ## 全文（机器翻译）
 

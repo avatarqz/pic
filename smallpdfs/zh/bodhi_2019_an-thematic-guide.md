@@ -1,10 +1,10 @@
-# 主题指南
+﻿# 主题指南
 
 > **原文标题**：An Thematic Guide
 
 **作者**：Bodhi　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_2019_an-thematic-guide.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_2019_an-thematic-guide.pdf)
 
 ## 全文（机器翻译）
 

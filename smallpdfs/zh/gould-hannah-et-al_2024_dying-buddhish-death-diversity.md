@@ -1,10 +1,10 @@
-# ‘佛性’的死亡：澳大利亚及其以外的死亡、多样性与世界观复杂性
+﻿# ‘佛性’的死亡：澳大利亚及其以外的死亡、多样性与世界观复杂性
 
 > **原文标题**：Dying ‘Buddhish’: Death, Diversity, and Worldview Complexity in and Beyond Australia
 
 **作者**：Gould Hannah Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gould-hannah-et-al_2024_dying-buddhish-death-diversity.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gould-hannah-et-al_2024_dying-buddhish-death-diversity.pdf)
 
 ## 全文（机器翻译）
 

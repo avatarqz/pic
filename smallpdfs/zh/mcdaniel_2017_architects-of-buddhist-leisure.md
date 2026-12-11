@@ -1,10 +1,10 @@
-# 佛教休闲的建筑师：亚洲博物馆、纪念碑与游乐园中的社会脱离型佛教
+﻿# 佛教休闲的建筑师：亚洲博物馆、纪念碑与游乐园中的社会脱离型佛教
 
 > **原文标题**：Architects of Buddhist Leisure: Socially Disengaged Buddhism in Asia's Museums, Monuments, and Amusement Parks
 
 **作者**：Justin McDaniel　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mcdaniel_2017_architects-of-buddhist-leisure.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mcdaniel_2017_architects-of-buddhist-leisure.pdf)
 
 ## 全文（机器翻译）
 

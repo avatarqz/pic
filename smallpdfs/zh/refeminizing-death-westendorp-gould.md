@@ -1,10 +1,10 @@
-# 重新女性化死亡：人类世中的性别、灵性与死亡关怀
+﻿# 重新女性化死亡：人类世中的性别、灵性与死亡关怀
 
 > **原文标题**：Re-Feminizing Death: Gender, Spirituality and Death Care in the Anthropocene
 
 **作者**：Mariske Westendorp and Hannah Gould
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/refeminizing-death-westendorp-gould.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/refeminizing-death-westendorp-gould.pdf)
 
 ## 全文（机器翻译）
 

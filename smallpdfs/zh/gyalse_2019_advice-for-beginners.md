@@ -1,10 +1,10 @@
-# 初学者冥想障碍
+﻿# 初学者冥想障碍
 
 > **原文标题**：Beginners’ Obstacles to Meditation
 
 **作者**：Gyalse　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gyalse_2019_advice-for-beginners.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gyalse_2019_advice-for-beginners.pdf)
 
 ## 全文（机器翻译）
 

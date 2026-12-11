@@ -1,10 +1,10 @@
-# 佛陀对女性的看法是什么
+﻿# 佛陀对女性的看法是什么
 
 > **原文标题**：What Did The Buddha Think Of Women
 
 **作者**：Cintita　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/cintita_2012_what-did-the-buddha-think-of-women.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/cintita_2012_what-did-the-buddha-think-of-women.pdf)
 
 ## 全文（机器翻译）
 

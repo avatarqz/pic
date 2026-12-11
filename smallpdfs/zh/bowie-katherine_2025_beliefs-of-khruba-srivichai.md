@@ -1,10 +1,10 @@
-# 克鲁巴·斯里维猜的信仰
+﻿# 克鲁巴·斯里维猜的信仰
 
 > **原文标题**：Beliefs Of Khruba Srivichai
 
 **作者**：Bowie Katherine　**年份**：2025
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bowie-katherine_2025_beliefs-of-khruba-srivichai.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bowie-katherine_2025_beliefs-of-khruba-srivichai.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 泰国无名英雄
+﻿# 泰国无名英雄
 
 > **原文标题**：Thai Unsung Heroes
 
 **作者**：Treerutkuarkul　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/treerutkuarkul_2008_thai-unsung-heroes.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/treerutkuarkul_2008_thai-unsung-heroes.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 关于大手印与自性圆满的备忘录
+﻿# 关于大手印与自性圆满的备忘录
 
 > **原文标题**：Memorandum on Mahāmudrā and Dzogchen
 
 **作者**：Gyatso Chokyi Dongak　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gyatso-chokyi-dongak_2014_memorandum-mahamudra-dzogchen.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gyatso-chokyi-dongak_2014_memorandum-mahamudra-dzogchen.pdf)
 
 ## 全文（机器翻译）
 

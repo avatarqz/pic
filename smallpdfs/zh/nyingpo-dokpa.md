@@ -1,10 +1,10 @@
-# 心经（附加内容）
+﻿# 心经（附加内容）
 
 > **原文标题**：Heart Sūtra (with Extras)
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyingpo-dokpa.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyingpo-dokpa.pdf)
 
 ## 全文（机器翻译）
 

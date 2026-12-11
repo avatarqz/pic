@@ -1,10 +1,10 @@
-# 第2章：吠檀多与佛教：比较研究
+﻿# 第2章：吠檀多与佛教：比较研究
 
 > **原文标题**：Wh 2. Vedānta and Buddhism: A Comparative Study
 
 **作者**：Helmuth von Glasenapp　**年份**：1950
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/glasenapp_1950_vedanta-and-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/glasenapp_1950_vedanta-and-buddhism.pdf)
 
 ## 全文（机器翻译）
 

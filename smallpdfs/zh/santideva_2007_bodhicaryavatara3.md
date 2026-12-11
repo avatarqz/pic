@@ -1,10 +1,10 @@
-# 《入菩萨行论》第三章
+﻿# 《入菩萨行论》第三章
 
 > **原文标题**：Bodhicaryāvatāra—Chapter 3
 
 **作者**：Santideva　**年份**：2007
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/santideva_2007_bodhicaryavatara3.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/santideva_2007_bodhicaryavatara3.pdf)
 
 ## 全文（机器翻译）
 

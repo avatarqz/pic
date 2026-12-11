@@ -1,10 +1,10 @@
-# Wh 48/49。《关于蛇比喻的讲述》（阿拉迦杜帕玛经）
+﻿# Wh 48/49。《关于蛇比喻的讲述》（阿拉迦杜帕玛经）
 
 > **原文标题**：Wh 48/49. The Discourse on the Snake Simile (Alagaddūpama Sutta)
 
 **作者**：Nyanaponika Thera　**年份**：1963
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanaponika_1963_discourse-on-the-snake-simile.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanaponika_1963_discourse-on-the-snake-simile.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 本生经注
+﻿# 本生经注
 
 > **原文标题**：Ja 2 The Story about a Sandy Place
 
 **作者**：Anandajoti Bhikkhu　**年份**：2022　**出版者**：ancient-buddhist-texts.net
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/anandajoti_2022_ja2%252Bcmy.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/anandajoti_2022_ja2%2Bcmy.epub)
 
 
 ## 前文（机器翻译）

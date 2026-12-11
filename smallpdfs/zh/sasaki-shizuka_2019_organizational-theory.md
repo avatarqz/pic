@@ -1,10 +1,10 @@
-# 组织理论
+﻿# 组织理论
 
 > **原文标题**：Organizational Theory
 
 **作者**：Sasaki Shizuka　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sasaki-shizuka_2019_organizational-theory.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sasaki-shizuka_2019_organizational-theory.pdf)
 
 ## 全文（机器翻译）
 

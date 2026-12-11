@@ -1,10 +1,10 @@
-# Wh014。人人的伦理学：佛陀的四篇论述
+﻿# Wh014。人人的伦理学：佛陀的四篇论述
 
 > **原文标题**：Wh014. Everyman's Ethics: Four Discourses of the Buddha
 
 **作者**：Narada Thera　**年份**：1959
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/narada_1959_everymans-ethics.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/narada_1959_everymans-ethics.pdf)
 
 ## 全文（机器翻译）
 

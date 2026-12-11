@@ -1,10 +1,10 @@
-# 古代斯里兰卡
+﻿# 古代斯里兰卡
 
 > **原文标题**：Ancient Sri Lanka
 
 **作者**：Banu Priya　**年份**：2009
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2009_ancient-sri-lanka.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2009_ancient-sri-lanka.pdf)
 
 ## 全文（机器翻译）
 

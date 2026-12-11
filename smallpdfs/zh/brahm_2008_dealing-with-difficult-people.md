@@ -1,10 +1,10 @@
-# 阿姜·布拉姆
+﻿# 阿姜·布拉姆
 
 > **原文标题**：Ajahn Brahm
 
 **作者**：Ola　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/brahm_2008_dealing-with-difficult-people.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/brahm_2008_dealing-with-difficult-people.pdf)
 
 ## 全文（机器翻译）
 

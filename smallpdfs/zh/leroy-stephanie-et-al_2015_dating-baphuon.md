@@ -1,10 +1,10 @@
-# 柬埔寨吴哥巴戎寺山的建设和改建首次直接测年
+﻿# 柬埔寨吴哥巴戎寺山的建设和改建首次直接测年
 
 > **原文标题**：First Direct Dating for the Construction and Modification of the Baphuon Temple Mountain in Angkor, Cambodia
 
 **作者**：Stéphanie Leroy, Mitch Hendrickson, Emmanuelle Delqué-Kolic, Enrique Vega, Philippe Dillmann　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/leroy-stephanie-et-al_2015_dating-baphuon.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/leroy-stephanie-et-al_2015_dating-baphuon.pdf)
 
 ## 全文（机器翻译）
 

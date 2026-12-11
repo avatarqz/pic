@@ -1,10 +1,10 @@
-# 冥想引发的光体验现象学：传统佛教与神经生物学视角
+﻿# 冥想引发的光体验现象学：传统佛教与神经生物学视角
 
 > **原文标题**：A phenomenology of meditation-induced light experiences: traditional Buddhist and neurobiological perspectives
 
 **作者**：Willoughby B. Britton　**年份**：2014
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/lindahl-et-al_2014_meditation-light-experiences.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/lindahl-et-al_2014_meditation-light-experiences.pdf)
 
 ## 全文（机器翻译）
 

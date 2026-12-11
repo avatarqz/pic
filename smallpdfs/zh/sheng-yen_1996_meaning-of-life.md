@@ -1,10 +1,10 @@
-# 生命的意义
+﻿# 生命的意义
 
 > **原文标题**：Meaning Of Life
 
 **作者**：Sheng Yen　**年份**：1996
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sheng-yen_1996_meaning-of-life.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sheng-yen_1996_meaning-of-life.pdf)
 
 ## 全文（机器翻译）
 

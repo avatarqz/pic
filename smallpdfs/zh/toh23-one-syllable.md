@@ -1,10 +1,10 @@
-# 一音般若波罗蜜多
+﻿# 一音般若波罗蜜多
 
 > **原文标题**：One-Syllable Prajñāpāramitā
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/toh23-one-syllable.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/toh23-one-syllable.pdf)
 
 ## 全文（机器翻译）
 

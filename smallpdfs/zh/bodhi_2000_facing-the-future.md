@@ -1,10 +1,10 @@
-# WH 438/439/440。面向未来：关于佛教社会意义的四篇论文
+﻿# WH 438/439/440。面向未来：关于佛教社会意义的四篇论文
 
 > **原文标题**：Wh 438/439/440. Facing the Future: Four Essays on the Social Relevance of Buddhism
 
 **作者**：Bhikkhu Bodhi　**年份**：2000
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bodhi_2000_facing-the-future.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bodhi_2000_facing-the-future.pdf)
 
 ## 全文（机器翻译）
 

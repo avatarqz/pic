@@ -1,10 +1,10 @@
-# 行走冥想故事
+﻿# 行走冥想故事
 
 > **原文标题**：Walking Meditation Story
 
 **作者**：Karunaratna Suvimalee　**年份**：1988
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/karunaratna-suvimalee_1988_walking-meditation-story.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/karunaratna-suvimalee_1988_walking-meditation-story.pdf)
 
 ## 全文（机器翻译）
 

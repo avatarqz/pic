@@ -1,10 +1,10 @@
-# 中文礼仪
+﻿# 中文礼仪
 
 > **原文标题**：Chinese Liturgy
 
 **作者**：Stc　**年份**：1993
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/stc_1993_chinese-liturgy.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/stc_1993_chinese-liturgy.pdf)
 
 ## 全文（机器翻译）
 

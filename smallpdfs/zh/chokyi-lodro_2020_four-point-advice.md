@@ -1,10 +1,10 @@
-# 四点建议
+﻿# 四点建议
 
 > **原文标题**：Four-Point Advice
 
 **作者**：Chokyi Lodro　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2020_four-point-advice.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2020_four-point-advice.pdf)
 
 ## 全文（机器翻译）
 

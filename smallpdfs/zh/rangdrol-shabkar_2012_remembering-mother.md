@@ -1,10 +1,10 @@
-# 回忆我的母亲时
+﻿# 回忆我的母亲时
 
 > **原文标题**：When Remembering My Mother
 
 **作者**：Rangdrol Shabkar　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rangdrol-shabkar_2012_remembering-mother.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rangdrol-shabkar_2012_remembering-mother.pdf)
 
 ## 全文（机器翻译）
 

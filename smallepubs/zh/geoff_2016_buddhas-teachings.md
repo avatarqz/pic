@@ -1,10 +1,10 @@
-# 佛陀的教义：入门
+﻿# 佛陀的教义：入门
 
 > **原文标题**：The Buddha’s Teachings: An Introduction
 
 **作者**：Ṭhānissaro Bhikkhu　**年份**：2016　**出版者**：Metta Forest Monastery
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/geoff_2016_buddhas-teachings.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/geoff_2016_buddhas-teachings.epub)
 
 
 ## 前文（机器翻译）

@@ -1,10 +1,10 @@
-# 短期正念干预对高年级学生情绪调节能力和正念水平的影响
+﻿# 短期正念干预对高年级学生情绪调节能力和正念水平的影响
 
 > **原文标题**：Effects of a brief mindfulness-based intervention on emotional regulation and levels of mindfulness in senior students
 
 **作者**：Roberto Chiodelli　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chiodelli-et-al_2018_effects-of-mindfulness-intervention.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chiodelli-et-al_2018_effects-of-mindfulness-intervention.pdf)
 
 ## 全文（机器翻译）
 

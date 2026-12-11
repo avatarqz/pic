@@ -1,10 +1,10 @@
-# 阿查里亚·马哈·布瓦在伦敦
+﻿# 阿查里亚·马哈·布瓦在伦敦
 
 > **原文标题**：Acariya Maha Boowa in London
 
 **作者**：Ajaan Maha Boowa Nyanasampanno
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mahaboowa-in-london.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mahaboowa-in-london.pdf)
 
 ## 全文（机器翻译）
 

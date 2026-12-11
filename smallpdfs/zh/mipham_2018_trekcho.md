@@ -1,10 +1,10 @@
-# Trekchö 的要点
+﻿# Trekchö 的要点
 
 > **原文标题**：Key Points of Trekchö
 
 **作者**：Mipham　**年份**：2018
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mipham_2018_trekcho.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mipham_2018_trekcho.pdf)
 
 ## 全文（机器翻译）
 

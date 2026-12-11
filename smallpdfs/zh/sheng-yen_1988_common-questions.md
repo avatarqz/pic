@@ -1,10 +1,10 @@
-# 佛教修行中的常见问题
+﻿# 佛教修行中的常见问题
 
 > **原文标题**：Common Questions in the Practice of Buddhism
 
 **作者**：Master Sheng Yen　**年份**：1988
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/sheng-yen_1988_common-questions.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/sheng-yen_1988_common-questions.pdf)
 
 ## 全文（机器翻译）
 

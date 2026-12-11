@@ -1,10 +1,10 @@
-# BL007：自己的利益——以及他人的（Unicode）
+﻿# BL007：自己的利益——以及他人的（Unicode）
 
 > **原文标题**：BL007: One’s Own Good—And An­other’s (Unicode)
 
 **作者**：David Maurice　**年份**：1961
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/maurice-david_1961_ones-own-good.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/maurice-david_1961_ones-own-good.pdf)
 
 ## 全文（机器翻译）
 

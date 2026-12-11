@@ -1,10 +1,10 @@
-# 世界人权宣言
+﻿# 世界人权宣言
 
 > **原文标题**：Udhr
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/udhr.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/udhr.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 龙、鸟与云天神
+﻿# 龙、鸟与云天神
 
 > **原文标题**：Dragons Birds And Cloud Devas
 
 **作者**：Munkeat　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/munkeat_2020_dragons-birds-and-cloud-devas.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/munkeat_2020_dragons-birds-and-cloud-devas.pdf)
 
 ## 全文（机器翻译）
 

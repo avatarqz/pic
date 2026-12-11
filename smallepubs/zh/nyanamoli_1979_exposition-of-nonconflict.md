@@ -1,10 +1,10 @@
-# 《无争论讲解》（阿拉纳毗梵伽经 MN 139）
+﻿# 《无争论讲解》（阿拉纳毗梵伽经 MN 139）
 
 > **原文标题**：The Exposition of Non-Conflict (Araṇavibhaṅga Sutta MN 139)
 
 **作者**：Bhikkhu Ñāṇamoli　**年份**：1979　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/nyanamoli_1979_exposition-of-nonconflict.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/nyanamoli_1979_exposition-of-nonconflict.epub)
 
 
 ## 前文（机器翻译）

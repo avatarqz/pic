@@ -1,10 +1,10 @@
-# 森林中的国王：佛陀对伐舍那王的教诲
+﻿# 森林中的国王：佛陀对伐舍那王的教诲
 
 > **原文标题**：The King in the Forest: Teachings of the Buddha to King Pasenadi Kosala
 
 **作者**：ReadingFaithfully.org
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/king-in-the-forest.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/king-in-the-forest.epub)
 
 ## 全文（机器翻译）
 

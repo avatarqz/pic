@@ -1,10 +1,10 @@
-# 脱去旧皮：关于僧侣生活及其延伸的思考 - 那烂陀学院
+﻿# 脱去旧皮：关于僧侣生活及其延伸的思考 - 那烂陀学院
 
 > **原文标题**：Shedding Skins: Reflections on Monastic Life and Beyond - Nalanda Institute
 
 **作者**：Tussa Scott　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/tussa-scott_2019_shedding-skins.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/tussa-scott_2019_shedding-skins.pdf)
 
 ## 全文（机器翻译）
 

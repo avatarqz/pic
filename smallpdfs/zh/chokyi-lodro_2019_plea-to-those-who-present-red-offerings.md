@@ -1,10 +1,10 @@
-# 反对“红色祭品”
+﻿# 反对“红色祭品”
 
 > **原文标题**：Against ‘Red Offerings’
 
 **作者**：Chokyi Lodro　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2019_plea-to-those-who-present-red-offerings.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2019_plea-to-those-who-present-red-offerings.pdf)
 
 ## 全文（机器翻译）
 

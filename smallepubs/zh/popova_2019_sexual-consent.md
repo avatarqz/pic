@@ -1,10 +1,10 @@
-# 性同意
+﻿# 性同意
 
 > **原文标题**：Sexual Consent
 
 **作者**：Milena Popova　**年份**：2019　**出版者**：The MIT Press
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/popova_2019_sexual-consent.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/popova_2019_sexual-consent.epub)
 
 
 ## 前文（机器翻译）

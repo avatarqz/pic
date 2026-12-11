@@ -1,10 +1,10 @@
-# 佛教生活 佛教道路
+﻿# 佛教生活 佛教道路
 
 > **原文标题**：Buddhist Life Buddhist Path
 
 **作者**：Cintita　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/cintita_2015_buddhist-life-buddhist-path.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/cintita_2015_buddhist-life-buddhist-path.pdf)
 
 ## 全文（机器翻译）
 

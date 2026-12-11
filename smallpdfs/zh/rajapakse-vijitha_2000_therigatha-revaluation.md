@@ -1,10 +1,10 @@
-# WH 436。《比丘尼歌集》再评
+﻿# WH 436。《比丘尼歌集》再评
 
 > **原文标题**：Wh 436. The Therīgāthā A Revaluation
 
 **作者**：Vijitha Rajapakse　**年份**：2000
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rajapakse-vijitha_2000_therigatha-revaluation.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rajapakse-vijitha_2000_therigatha-revaluation.pdf)
 
 ## 全文（机器翻译）
 

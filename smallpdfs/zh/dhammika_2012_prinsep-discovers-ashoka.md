@@ -1,10 +1,10 @@
-# 普林赛普发现阿育王
+﻿# 普林赛普发现阿育王
 
 > **原文标题**：Prinsep Discovers Ashoka
 
 **作者**：Banu Priya　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/dhammika_2012_prinsep-discovers-ashoka.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/dhammika_2012_prinsep-discovers-ashoka.pdf)
 
 ## 全文（机器翻译）
 

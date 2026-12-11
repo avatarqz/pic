@@ -1,10 +1,10 @@
-# 未言范式：在领域隐喻中的漫步
+﻿# 未言范式：在领域隐喻中的漫步
 
 > **原文标题**：Unspoken Paradigms: Meanderings through the Metaphors of a Field
 
 **作者**：Gómez, Luis O.　**年份**：1995
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/gomez-luis-o_1995_unspoken-paradigms-meanderings.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/gomez-luis-o_1995_unspoken-paradigms-meanderings.pdf)
 
 ## 全文（机器翻译）
 

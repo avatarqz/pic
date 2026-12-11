@@ -1,10 +1,10 @@
-# Ja Cmy
+﻿# Ja Cmy
 
 > **原文标题**：Ja+Cmy
 
 **作者**：Anandajoti　**年份**：2023
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/anandajoti_2023_ja%2Bcmy.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/anandajoti_2023_ja+cmy.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 开启法门
+﻿# 开启法门
 
 > **原文标题**：Opening the Door of Dharma
 
 **作者**：Chokyi Lodro　**年份**：2020
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2020_opening-door-of-dharma.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2020_opening-door-of-dharma.pdf)
 
 ## 全文（机器翻译）
 

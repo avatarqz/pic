@@ -1,10 +1,10 @@
-# 实用缘起法 – Sirimangalo.Org
+﻿# 实用缘起法 – Sirimangalo.Org
 
 > **原文标题**：Practical Dependent Origination – Sirimangalo.Org
 
 **作者**：Yuttadhammo　**年份**：2012
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/yuttadhammo_2012_practical-origination.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/yuttadhammo_2012_practical-origination.pdf)
 
 ## 全文（机器翻译）
 

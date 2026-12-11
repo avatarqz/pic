@@ -1,10 +1,10 @@
-# Wh 297/297。世界的真正福祉：Lõväḍa Saṅgarāva
+﻿# Wh 297/297。世界的真正福祉：Lõväḍa Saṅgarāva
 
 > **原文标题**：Wh 297/297. The World’s True Welfare: The Lõväḍa Saṅgarāva
 
 **作者**：Venerable Vīdāgama Maitreya, F. M. Rajakaruna (trans.), Introduction by　**年份**：1982
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/maitreya-vidagama_1982_worlds-true-welfare.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/maitreya-vidagama_1982_worlds-true-welfare.pdf)
 
 ## 全文（机器翻译）
 

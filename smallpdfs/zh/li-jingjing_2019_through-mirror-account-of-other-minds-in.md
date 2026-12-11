@@ -1,10 +1,10 @@
-# 透过镜子：中华瑜伽行派佛教中他心的记述
+﻿# 透过镜子：中华瑜伽行派佛教中他心的记述
 
 > **原文标题**：Through the Mirror: The Account of Other Minds in Chinese Yogācāra Buddhism
 
 **作者**：Jingjing Li　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/li-jingjing_2019_through-mirror-account-of-other-minds-in.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/li-jingjing_2019_through-mirror-account-of-other-minds-in.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 同质性、选择与隔离模型中的选择
+﻿# 同质性、选择与隔离模型中的选择
 
 > **原文标题**：Homophily, selection, and choice in segregation models
 
 **作者**：Bing Xu Et Al　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/bing-xu-et-al_2024_homophily-selection-and-choice-in.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/bing-xu-et-al_2024_homophily-selection-and-choice-in.pdf)
 
 ## 全文（机器翻译）
 

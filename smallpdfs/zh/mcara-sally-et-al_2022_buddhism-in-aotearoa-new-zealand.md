@@ -1,10 +1,10 @@
-# 新西兰奥特亚罗瓦的佛教：多种来源与多样形式
+﻿# 新西兰奥特亚罗瓦的佛教：多种来源与多样形式
 
 > **原文标题**：Buddhism in Aotearoa New Zealand: Multiple Sources and Diverse Forms
 
 **作者**：Mcara Sally Et Al　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/mcara-sally-et-al_2022_buddhism-in-aotearoa-new-zealand.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/mcara-sally-et-al_2022_buddhism-in-aotearoa-new-zealand.pdf)
 
 ## 全文（机器翻译）
 

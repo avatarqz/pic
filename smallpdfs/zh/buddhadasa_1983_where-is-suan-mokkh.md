@@ -1,10 +1,10 @@
-# 苏安莫克在哪里
+﻿# 苏安莫克在哪里
 
 > **原文标题**：Where Is Suan Mokkh
 
 **作者**：Buddhadasa　**年份**：1983
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/buddhadasa_1983_where-is-suan-mokkh.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/buddhadasa_1983_where-is-suan-mokkh.pdf)
 
 ## 全文（机器翻译）
 

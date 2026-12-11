@@ -1,10 +1,10 @@
-# 在正念研究中寻找科学意义：来自范围综述的见解
+﻿# 在正念研究中寻找科学意义：来自范围综述的见解
 
 > **原文标题**：The search for scientific meaning in mindfulness research: Insights from a scoping review
 
 **作者**：Nhat Tram Phan-Le, Linda Brennan, Lukas Parker　**年份**：2022
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/phan-le-nhat-tram-et-al_2022_search-for-scientific-meaning-in.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/phan-le-nhat-tram-et-al_2022_search-for-scientific-meaning-in.pdf)
 
 ## 全文（机器翻译）
 

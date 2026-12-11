@@ -1,10 +1,10 @@
-# 如何赚钱和花钱
+﻿# 如何赚钱和花钱
 
 > **原文标题**：How To Make And Spend Money
 
 **作者**：Granoff Phyllis　**年份**：2019
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/granoff-phyllis_2019_how-to-make-and-spend-money.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/granoff-phyllis_2019_how-to-make-and-spend-money.pdf)
 
 ## 全文（机器翻译）
 

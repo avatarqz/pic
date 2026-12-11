@@ -1,10 +1,10 @@
-# 《天神与天子相应篇》的巴利文与中文版本
+﻿# 《天神与天子相应篇》的巴利文与中文版本
 
 > **原文标题**：Pali And Chinese Versions Of The Devata And Devaputta Samyuttas
 
 **作者**：Oxford Centre for Buddhist Studies　**年份**：2011
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/choong-mk_2011_pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/choong-mk_2011_pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas.pdf)
 
 ## 全文（机器翻译）
 

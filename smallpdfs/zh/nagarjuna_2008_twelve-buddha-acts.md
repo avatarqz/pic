@@ -1,10 +1,10 @@
-# 赞佛
+﻿# 赞佛
 
 > **原文标题**：Praise of the Buddha
 
 **作者**：Nagarjuna　**年份**：2008
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nagarjuna_2008_twelve-buddha-acts.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nagarjuna_2008_twelve-buddha-acts.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 基础冥想方法
+﻿# 基础冥想方法
 
 > **原文标题**：Basic Meditation Method
 
 **作者**：User　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/brahm_2017_basic-meditation-method.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/brahm_2017_basic-meditation-method.pdf)
 
 ## 全文（机器翻译）
 

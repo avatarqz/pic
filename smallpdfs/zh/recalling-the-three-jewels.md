@@ -1,10 +1,10 @@
-# 忆三宝大经
+﻿# 忆三宝大经
 
 > **原文标题**：Noble Sūtra of Recalling the Three Jewels
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/recalling-the-three-jewels.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/recalling-the-three-jewels.pdf)
 
 ## 全文（机器翻译）
 

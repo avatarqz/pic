@@ -1,10 +1,10 @@
-# 佛陀微笑：巴利经典中的幽默
+﻿# 佛陀微笑：巴利经典中的幽默
 
 > **原文标题**：The Buddha Smiles: Humor in the Pali Canon
 
 **作者**：Ṭhānissaro Bhikkhu　**年份**：2015
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/geoff_2015_buddha-smiles.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/geoff_2015_buddha-smiles.pdf)
 
 ## 全文（机器翻译）
 

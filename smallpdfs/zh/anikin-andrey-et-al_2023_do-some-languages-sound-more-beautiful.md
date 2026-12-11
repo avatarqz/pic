@@ -1,10 +1,10 @@
-# 有些语言听起来比其他语言更优美吗？
+﻿# 有些语言听起来比其他语言更优美吗？
 
 > **原文标题**：Do some languages sound more beautiful than others?
 
 **作者**：Anikin Andrey Et Al　**年份**：2023
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/anikin-andrey-et-al_2023_do-some-languages-sound-more-beautiful.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/anikin-andrey-et-al_2023_do-some-languages-sound-more-beautiful.pdf)
 
 ## 全文（机器翻译）
 

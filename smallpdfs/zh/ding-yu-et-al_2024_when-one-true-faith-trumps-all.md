@@ -1,10 +1,10 @@
-# 当唯一真正的信仰高于一切：宗教多样性低、宗教不宽容与科学否认
+﻿# 当唯一真正的信仰高于一切：宗教多样性低、宗教不宽容与科学否认
 
 > **原文标题**：When the one true faith trumps all: Low religious diversity, religious intolerance, and science denial
 
 **作者**：Yu Ding　**年份**：2024
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/ding-yu-et-al_2024_when-one-true-faith-trumps-all.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/ding-yu-et-al_2024_when-one-true-faith-trumps-all.pdf)
 
 ## 全文（机器翻译）
 

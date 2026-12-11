@@ -1,10 +1,10 @@
-# 喜马拉雅佛教中的前佛教元素：神谕制度
+﻿# 喜马拉雅佛教中的前佛教元素：神谕制度
 
 > **原文标题**：Pre-Buddhist Elements in Himalayan Buddhism: The Institution of Oracles
 
 **作者**：Tewari, Ramesh Chandra　**年份**：1987
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/tewari-ramesh-chandra_1987_pre-buddhist-elements-in-himalayan-buddhism.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/tewari-ramesh-chandra_1987_pre-buddhist-elements-in-himalayan-buddhism.pdf)
 
 ## 全文（机器翻译）
 

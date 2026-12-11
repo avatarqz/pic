@@ -1,4 +1,4 @@
----
+﻿---
 title: dhammavuddho_1988_monks-precepts
 tags:
   - mediumfiles

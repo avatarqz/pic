@@ -1,10 +1,10 @@
-# 悲伤之歌
+﻿# 悲伤之歌
 
 > **原文标题**：A Song of Sadness
 
 **作者**：Chokyi Lodro　**年份**：2021
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/chokyi-lodro_2021_great-stake-to-the-heart.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/chokyi-lodro_2021_great-stake-to-the-heart.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,4 +1,4 @@
----
+﻿---
 title: Jewels From the Treasury Vasubandhus Verses on the Treasury of Abhidharma and Its Commentary Youthful Play by the Ninth Karmapa Wangchuk Dorje by Vasubandhu, Ninth Karmapa Wangchuk Dorje, David Karma
 tags:
   - mediumfiles

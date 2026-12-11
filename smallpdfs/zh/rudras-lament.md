@@ -1,10 +1,10 @@
-# 鲁德拉的哀歌
+﻿# 鲁德拉的哀歌
 
 > **原文标题**：Rudra's Lament
 
 **作者**：（未知）
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/rudras-lament.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/rudras-lament.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 佛陀教了什么
+﻿# 佛陀教了什么
 
 > **原文标题**：What Did The Buddha Teach
 
 **作者**：Yan　**年份**：1994
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/yan_1994_what-did-the-buddha-teach.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/yan_1994_what-did-the-buddha-teach.pdf)
 
 ## 全文（机器翻译）
 

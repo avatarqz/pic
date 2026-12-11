@@ -1,10 +1,10 @@
-# 自我报告捕捉了由连续梯度连接的27种不同情绪类别
+﻿# 自我报告捕捉了由连续梯度连接的27种不同情绪类别
 
 > **原文标题**：Self-report captures 27 distinct categories of emotion bridged by continuous gradients
 
 **作者**：Cowen Alan Et Al　**年份**：2017
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/cowen-alan-et-al_2017_distinct-categories-of-emotion.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/cowen-alan-et-al_2017_distinct-categories-of-emotion.pdf)
 
 ## 全文（机器翻译）
 

@@ -1,10 +1,10 @@
-# 皈依：佛、法、僧入门
+﻿# 皈依：佛、法、僧入门
 
 > **原文标题**：Refuge: An Introduction to the Buddha, Dhamma & Sangha
 
 **作者**：Thanissaro Bhikkhu　**年份**：1996　**出版者**：Metta Forest Monastery
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/geoff_1996_refuge.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/geoff_1996_refuge.epub)
 
 
 ## 前文（机器翻译）

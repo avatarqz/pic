@@ -1,10 +1,10 @@
-# 斯里兰卡的佛教仪式与庆典
+﻿# 斯里兰卡的佛教仪式与庆典
 
 > **原文标题**：Buddhist Ceremonies & Rituals of Sri Lanka
 
 **作者**：A.G.S. Kariyawasam　**年份**：1995
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/kariyawasam-a-g-s_1995_buddhist-ceremonies-and-rituals-sri-lanka.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/kariyawasam-a-g-s_1995_buddhist-ceremonies-and-rituals-sri-lanka.pdf)
 
 ## 全文（机器翻译）
 

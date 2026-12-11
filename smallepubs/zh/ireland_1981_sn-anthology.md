@@ -1,10 +1,10 @@
-# 相应部选集——第一部分
+﻿# 相应部选集——第一部分
 
 > **原文标题**：Saṃyutta Nikāya, An Anthology — Part I
 
 **作者**：John D. Ireland　**年份**：1981　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/ireland_1981_sn-anthology.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/ireland_1981_sn-anthology.epub)
 
 
 ## 前文（机器翻译）

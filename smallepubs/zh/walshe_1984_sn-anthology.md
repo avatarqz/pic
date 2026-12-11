@@ -1,10 +1,10 @@
-# 相应部选集，第3部分
+﻿# 相应部选集，第3部分
 
 > **原文标题**：Saṃyutta Nikāya -- An Anthology Part III
 
 **作者**：M. O’C. Walshe　**年份**：1984　**出版者**：Buddhist Publication Society
 
-> **原文 EPUB**：[点击查看 / 下载 EPUB](https://raw.githubusercontent.com/buddhist-uni/smallepubs/main/walshe_1984_sn-anthology.epub)
+> **原文 EPUB**：[点击查看 / 下载 EPUB](/smallepubs/walshe_1984_sn-anthology.epub)
 
 
 ## 前文（机器翻译）

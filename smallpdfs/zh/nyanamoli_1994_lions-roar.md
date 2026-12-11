@@ -1,10 +1,10 @@
-# Wh 390/391。《狮子吼：来自中部经典的佛陀两篇讲法》
+﻿# Wh 390/391。《狮子吼：来自中部经典的佛陀两篇讲法》
 
 > **原文标题**：Wh 390/391. The Lion’s Roar: Two Discourses of the Buddha from the Majjhima Nikāya
 
 **作者**：Bhikkhu Ñāṇamoli　**年份**：1994
 
-> **原文 PDF**：[点击查看 / 下载 PDF](https://raw.githubusercontent.com/buddhist-uni/smallpdfs/main/nyanamoli_1994_lions-roar.pdf)
+> **原文 PDF**：[点击查看 / 下载 PDF](/smallpdfs/nyanamoli_1994_lions-roar.pdf)
 
 ## 全文（机器翻译）
 
