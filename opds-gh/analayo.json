@@ -1,0 +1,1616 @@
+{
+  "metadata": {
+    "title": "Anālayo 研究资料库",
+    "id": "urn:uuid:6b9cd6cd-2452-5017-bed4-5b0cb4bd87f4",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/analayo.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "02 MN 001 Mulapariyaya Sutta Commentary, Discourse on Root of existence - Bhikkhu Bodhi, BPS a (OCRed) (109p)",
+        "id": "urn:uuid:1786819d-51bc-5ba4-9dba-ecc4d1c25d9e",
+        "modified": "2026-11-27T02:27:42Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20001%20Mulapariyaya%20Sutta%20Commentary%2C%20Discourse%20on%20Root%20of%20existence%20-%20Bhikkhu%20Bodhi%2C%20BPS%20a%20%28OCRed%29%20%28109p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20001%20Mulapariyaya%20Sutta%20Commentary%2C%20Discourse%20on%20Root%20of%20existence%20-%20Bhikkhu%20Bodhi%2C%20BPS%20a%20%28OCRed%29%20%28109p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20001%20Mulapariyaya%20Sutta%20Commentary%2C%20Discourse%20on%20Root%20of%20existence%20-%20Bhikkhu%20Bodhi%2C%20BPS%20a%20%28OCRed%29%20%28109p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 001,002,003 Papañcasūdanī, Commentary to the Majjhima Nikāya (suttas 1,2,3) - N.A. Jayawikrama, Toshiichi Endo, HongKong-2022 (212p)",
+        "id": "urn:uuid:deaa0a25-12f1-596e-95f0-40807b8609f9",
+        "modified": "2026-11-27T02:27:43Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20001%2C002%2C003%20Papa%C3%B1cas%C5%ABdan%C4%AB%2C%20Commentary%20to%20the%20Majjhima%20Nik%C4%81ya%20%28suttas%201%2C2%2C3%29%20-%20N.A.%20Jayawikrama%2C%20Toshiichi%20Endo%2C%20HongKong-2022%20%28212p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20001%2C002%2C003%20Papa%C3%B1cas%C5%ABdan%C4%AB%2C%20Commentary%20to%20the%20Majjhima%20Nik%C4%81ya%20%28suttas%201%2C2%2C3%29%20-%20N.A.%20Jayawikrama%2C%20Toshiichi%20Endo%2C%20HongKong-2022%20%28212p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20001%2C002%2C003%20Papa%C3%B1cas%C5%ABdan%C4%AB%2C%20Commentary%20to%20the%20Majjhima%20Nik%C4%81ya%20%28suttas%201%2C2%2C3%29%20-%20N.A.%20Jayawikrama%2C%20Toshiichi%20Endo%2C%20HongKong-2022%20%28212p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 004 The Bhayabheravasuttavannana of the Majjhima Nikaya, An annotated translation and study - Sree D.R. Sraman for PhD University Hong Kong, 2018 (323p)",
+        "id": "urn:uuid:b9d01f20-5e36-5b89-a912-10f19bc75caf",
+        "modified": "2026-11-27T02:27:40Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 004 The Bhayabheravasuttavannana of the Majjhima Nikaya, An annotated translation and study - Sree D.R. Sraman for PhD University Hong Kong, 2018 (323p) (1)",
+        "id": "urn:uuid:14b023b6-b05d-583f-9663-f1a1775e6f5e",
+        "modified": "2026-11-27T02:27:46Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29%20%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29%20%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20004%20The%20Bhayabheravasuttavannana%20of%20the%20Majjhima%20Nikaya%2C%20An%20annotated%20translation%20and%20study%20-%20Sree%20D.R.%20Sraman%20for%20PhD%20University%20Hong%20Kong%2C%202018%20%28323p%29%20%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 009 Sammaditthi Sutta with Commentary - Bh. Nyanamoli, Bh. Bodhi (Wheels 377-9) (37p)",
+        "id": "urn:uuid:dea08130-4184-53c9-ab3a-245ff64b7fc5",
+        "modified": "2026-11-27T02:27:47Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20009%20Sammaditthi%20Sutta%20with%20Commentary%20-%20Bh.%20Nyanamoli%2C%20Bh.%20Bodhi%20%28Wheels%20377-9%29%20%2837p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20009%20Sammaditthi%20Sutta%20with%20Commentary%20-%20Bh.%20Nyanamoli%2C%20Bh.%20Bodhi%20%28Wheels%20377-9%29%20%2837p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20009%20Sammaditthi%20Sutta%20with%20Commentary%20-%20Bh.%20Nyanamoli%2C%20Bh.%20Bodhi%20%28Wheels%20377-9%29%20%2837p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 010A,B Satipatthana Sutta with Commentaries and Sub-Commentaries - Soma Thera (179p)",
+        "id": "urn:uuid:e53e9f50-d21c-566a-a88d-419c660641eb",
+        "modified": "2026-11-27T02:27:37Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 010A,B Satipatthana Sutta with Commentaries and Sub-Commentaries - Soma Thera (179p) (1)",
+        "id": "urn:uuid:7ddda205-fb75-5dea-b96b-8bfe36834619",
+        "modified": "2026-11-27T02:27:48Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29%20%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29%20%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20010A%2CB%20Satipatthana%20Sutta%20with%20Commentaries%20and%20Sub-Commentaries%20-%20Soma%20Thera%20%28179p%29%20%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 020 Vitakkasanthana Sutta Commentary, The Removal of Distracting Thoughts - Soma Thera (17p)",
+        "id": "urn:uuid:d5d52907-c751-53e5-ae1b-5b480f5c641b",
+        "modified": "2026-11-27T02:27:43Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20020%20Vitakkasanthana%20Sutta%20Commentary%2C%20The%20Removal%20of%20Distracting%20Thoughts%20-%20Soma%20Thera%20%2817p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20020%20Vitakkasanthana%20Sutta%20Commentary%2C%20The%20Removal%20of%20Distracting%20Thoughts%20-%20Soma%20Thera%20%2817p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20020%20Vitakkasanthana%20Sutta%20Commentary%2C%20The%20Removal%20of%20Distracting%20Thoughts%20-%20Soma%20Thera%20%2817p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 033 Mahagopalaka Sutta Commentary (from Majjhima Nikaya Anthology, The Five Nikayas - An Anthology) Myanmar Pali-EN Translation 1978) (25p)",
+        "id": "urn:uuid:75676fe0-338a-5deb-abf8-8b7d63626e88",
+        "modified": "2026-11-27T02:27:35Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20033%20Mahagopalaka%20Sutta%20Commentary%20%28from%20Majjhima%20Nikaya%20Anthology%2C%20The%20Five%20Nikayas%20-%20An%20Anthology%29%20Myanmar%20Pali-EN%20Translation%201978%29%20%2825p%29.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 100 Saṅgārava Sutta Commentary - Ashin Sarana",
+        "id": "urn:uuid:fab3c67c-b809-5aba-aa88-ac4431e97fe5",
+        "modified": "2026-11-27T02:27:36Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 100 Saṅgārava Sutta Commentary - Ashin Sarana (1)",
+        "id": "urn:uuid:dc6132d1-44b3-57d0-b395-e3778249f3bf",
+        "modified": "2026-11-27T02:27:48Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana%20%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana%20%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20100%20Sa%E1%B9%85g%C4%81rava%20Sutta%20Commentary%20-%20Ashin%20Sarana%20%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 122 Mahasunnata Sutta Commentary, The Greater Discourse on Voidness - Nanamoli Thera, wheel 087 BPS-1982(1965) (47p)",
+        "id": "urn:uuid:e3c61954-2b5f-590c-be97-c8fc9fbde030",
+        "modified": "2026-11-27T02:27:35Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "02 MN 122 Mahasunnata Sutta Commentary, The Greater Discourse on Voidness - Nanamoli Thera, wheel 087 BPS-1982(1965) (47p) (1)",
+        "id": "urn:uuid:7c9696e5-2331-5e6f-a08c-7277b5455b4f",
+        "modified": "2026-11-27T02:27:32Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29%20%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29%20%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/02%20MN%20122%20Mahasunnata%20Sutta%20Commentary%2C%20The%20Greater%20Discourse%20on%20Voidness%20-%20Nanamoli%20Thera%2C%20wheel%20087%20BPS-1982%281965%29%20%2847p%29%20%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "A Comparative Study of the Majjhima-nikāya(1)",
+        "id": "urn:uuid:02ce8fb1-e425-5d37-a929-bb79229c9636",
+        "modified": "2026-11-27T02:27:30Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "A Comparative Study of the Majjhima-nikāya(2)",
+        "id": "urn:uuid:545a9d6f-41a4-52b4-9a51-b525784b7191",
+        "modified": "2026-11-27T02:27:31Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%282%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%282%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/A%20Comparative%20Study%20of%20the%20Majjhima-nik%C4%81ya%282%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "A Meditator’s Life of the Buddha, Based on the Early Discourses",
+        "id": "urn:uuid:4aef2041-7611-5c0e-92a2-0afea38b2bc4",
+        "modified": "2026-11-27T02:28:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/A%20Meditator%E2%80%99s%20Life%20of%20the%20Buddha%2C%20Based%20on%20the%20Early%20Discourses.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/A%20Meditator%E2%80%99s%20Life%20of%20the%20Buddha%2C%20Based%20on%20the%20Early%20Discourses.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/A%20Meditator%E2%80%99s%20Life%20of%20the%20Buddha%2C%20Based%20on%20the%20Early%20Discourses",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Abiding in Emptiness a guide for meditative practice",
+        "id": "urn:uuid:bf32c3ba-24c0-5c76-baa9-1cd458b5c58a",
+        "modified": "2026-11-27T02:28:20Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Abiding%20in%20Emptiness%20a%20guide%20for%20meditative%20practice.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Abiding%20in%20Emptiness%20a%20guide%20for%20meditative%20practice.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Abiding%20in%20Emptiness%20a%20guide%20for%20meditative%20practice",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Buddhapada and the Bodhisattva Path",
+        "id": "urn:uuid:c9913596-2b70-5a78-9a78-50fbca32b207",
+        "modified": "2026-11-27T02:28:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Buddhapada%20and%20the%20Bodhisattva%20Path.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Buddhapada%20and%20the%20Bodhisattva%20Path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Buddhapada%20and%20the%20Bodhisattva%20Path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Compassion and Emptiness in Early Buddhist Meditation",
+        "id": "urn:uuid:7bfe4836-c0e3-530f-80aa-2c647034653e",
+        "modified": "2026-11-27T02:27:55Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Compassion and Emptiness in Early Buddhist Meditation（早期佛教禅修中的慈悲与空性） ",
+        "id": "urn:uuid:353579cb-39a6-58d3-a43d-b822ee54c600",
+        "modified": "2026-11-27T02:28:22Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E7%A6%85%E4%BF%AE%E4%B8%AD%E7%9A%84%E6%85%88%E6%82%B2%E4%B8%8E%E7%A9%BA%E6%80%A7%EF%BC%89%20.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E7%A6%85%E4%BF%AE%E4%B8%AD%E7%9A%84%E6%85%88%E6%82%B2%E4%B8%8E%E7%A9%BA%E6%80%A7%EF%BC%89%20.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Compassion%20and%20Emptiness%20in%20Early%20Buddhist%20Meditation%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E7%A6%85%E4%BF%AE%E4%B8%AD%E7%9A%84%E6%85%88%E6%82%B2%E4%B8%8E%E7%A9%BA%E6%80%A7%EF%BC%89%20",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "developments in buddhist meditation traditions",
+        "id": "urn:uuid:71fce2ce-96c7-5a40-b212-38fe125722f9",
+        "modified": "2026-11-27T02:28:11Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/developments%20in%20buddhist%20meditation%20traditions.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/developments%20in%20buddhist%20meditation%20traditions.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/developments%20in%20buddhist%20meditation%20traditions",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Dīrgha-āgama Studies",
+        "id": "urn:uuid:b0bd108f-72bc-5cdf-a539-5feeebd47b95",
+        "modified": "2026-11-27T02:28:10Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/D%C4%ABrgha-%C4%81gama%20Studies.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/D%C4%ABrgha-%C4%81gama%20Studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/D%C4%ABrgha-%C4%81gama%20Studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Early Buddhist Meditation Studies",
+        "id": "urn:uuid:ce11a07a-8bda-5817-8180-2f5b628ed959",
+        "modified": "2026-11-27T02:27:58Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Early%20Buddhist%20Meditation%20Studies.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Early%20Buddhist%20Meditation%20Studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Early%20Buddhist%20Meditation%20Studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Early Buddhist Oral Tradition Textual Formation and Transmission",
+        "id": "urn:uuid:b73e1e92-0c98-5377-beb2-2f51af221204",
+        "modified": "2026-11-27T02:28:18Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Early%20Buddhist%20Oral%20Tradition%20Textual%20Formation%20and%20Transmission.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Early%20Buddhist%20Oral%20Tradition%20Textual%20Formation%20and%20Transmission.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Early%20Buddhist%20Oral%20Tradition%20Textual%20Formation%20and%20Transmission",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Ekottarika-āgama Studies",
+        "id": "urn:uuid:7c9a8d07-df99-52cd-b93c-fc157237e630",
+        "modified": "2026-11-27T02:28:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Ekottarika-%C4%81gama%20Studies.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Ekottarika-%C4%81gama%20Studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Ekottarika-%C4%81gama%20Studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "From Craving to Liberation—Excursions into the thought-World of the Pāli Discourses (1)",
+        "id": "urn:uuid:4bf65b16-9cdc-5701-bfc6-c034d8808d59",
+        "modified": "2026-11-27T02:28:10Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/From%20Craving%20to%20Liberation%E2%80%94Excursions%20into%20the%20thought-World%20of%20the%20P%C4%81li%20Discourses%20%281%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/From%20Craving%20to%20Liberation%E2%80%94Excursions%20into%20the%20thought-World%20of%20the%20P%C4%81li%20Discourses%20%281%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/From%20Craving%20to%20Liberation%E2%80%94Excursions%20into%20the%20thought-World%20of%20the%20P%C4%81li%20Discourses%20%281%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "From Grasping to Emptiness –Excursions into the Thought-world of the Pāli Discourses (2) ",
+        "id": "urn:uuid:78f4d537-a593-54e7-89df-f4ddffb7fdc5",
+        "modified": "2026-11-27T02:28:11Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/From%20Grasping%20to%20Emptiness%20%E2%80%93Excursions%20into%20the%20Thought-world%20of%20the%20P%C4%81li%20Discourses%20%282%29%20.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/From%20Grasping%20to%20Emptiness%20%E2%80%93Excursions%20into%20the%20Thought-world%20of%20the%20P%C4%81li%20Discourses%20%282%29%20.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/From%20Grasping%20to%20Emptiness%20%E2%80%93Excursions%20into%20the%20Thought-world%20of%20the%20P%C4%81li%20Discourses%20%282%29%20",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Introducing Mindfulness Buddhist Background and Practical Exercises（介绍正念：佛教背景及实践操作）",
+        "id": "urn:uuid:74e2c6d8-ccd4-5ceb-9ac4-7e18c24fd09d",
+        "modified": "2026-11-27T02:27:52Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Introducing%20Mindfulness%20Buddhist%20Background%20and%20Practical%20Exercises%EF%BC%88%E4%BB%8B%E7%BB%8D%E6%AD%A3%E5%BF%B5%EF%BC%9A%E4%BD%9B%E6%95%99%E8%83%8C%E6%99%AF%E5%8F%8A%E5%AE%9E%E8%B7%B5%E6%93%8D%E4%BD%9C%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Introducing%20Mindfulness%20Buddhist%20Background%20and%20Practical%20Exercises%EF%BC%88%E4%BB%8B%E7%BB%8D%E6%AD%A3%E5%BF%B5%EF%BC%9A%E4%BD%9B%E6%95%99%E8%83%8C%E6%99%AF%E5%8F%8A%E5%AE%9E%E8%B7%B5%E6%93%8D%E4%BD%9C%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Introducing%20Mindfulness%20Buddhist%20Background%20and%20Practical%20Exercises%EF%BC%88%E4%BB%8B%E7%BB%8D%E6%AD%A3%E5%BF%B5%EF%BC%9A%E4%BD%9B%E6%95%99%E8%83%8C%E6%99%AF%E5%8F%8A%E5%AE%9E%E8%B7%B5%E6%93%8D%E4%BD%9C%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Madhyama-āgama Studies",
+        "id": "urn:uuid:0bd5744b-f3c4-5708-905d-8b0805ba6107",
+        "modified": "2026-11-27T02:28:23Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Madhyama-%C4%81gama%20Studies.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Madhyama-%C4%81gama%20Studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Madhyama-%C4%81gama%20Studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mindfully facing disease and death",
+        "id": "urn:uuid:88c08d55-3927-5d81-9655-3572898d3e83",
+        "modified": "2026-11-27T02:28:09Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/mindfully%20facing%20disease%20and%20death.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/mindfully%20facing%20disease%20and%20death.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/mindfully%20facing%20disease%20and%20death",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Mindfulness in Early Buddhism Characteristics and Functions（早期佛教中的正念）",
+        "id": "urn:uuid:4a5c1f9c-4fb9-5d3f-9269-acadef64d9bb",
+        "modified": "2026-11-27T02:27:52Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Mindfulness%20in%20Early%20Buddhism%20Characteristics%20and%20Functions%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%BF%B5%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Mindfulness%20in%20Early%20Buddhism%20Characteristics%20and%20Functions%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%BF%B5%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Mindfulness%20in%20Early%20Buddhism%20Characteristics%20and%20Functions%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%BF%B5%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Mindfulness of Breathing",
+        "id": "urn:uuid:b648ee3c-c180-5fef-a3d5-bfb00477dc6a",
+        "modified": "2026-11-27T02:28:21Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Mindfulness%20of%20Breathing.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Mindfulness%20of%20Breathing.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Mindfulness%20of%20Breathing",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Mindfulness of Breathing（正念呼吸） ",
+        "id": "urn:uuid:1c7f494b-ef82-5f96-a51b-071efc0b67de",
+        "modified": "2026-11-27T02:27:53Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Mindfulness%20of%20Breathing%EF%BC%88%E6%AD%A3%E5%BF%B5%E5%91%BC%E5%90%B8%EF%BC%89%20.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Mindfulness%20of%20Breathing%EF%BC%88%E6%AD%A3%E5%BF%B5%E5%91%BC%E5%90%B8%EF%BC%89%20.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Mindfulness%20of%20Breathing%EF%BC%88%E6%AD%A3%E5%BF%B5%E5%91%BC%E5%90%B8%EF%BC%89%20",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Monitoring and Acceptance  Key6aab61f4-1e02-4365-90f5-8681615e3923",
+        "id": "urn:uuid:f68f7071-d59d-5b2f-8938-6e9fd260f672",
+        "modified": "2026-11-27T02:27:16Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Monitoring_and_Acceptance__Key6aab61f4-1e02-4365-90f5-8681615e3923.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Monitoring_and_Acceptance__Key6aab61f4-1e02-4365-90f5-8681615e3923.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Monitoring_and_Acceptance__Key6aab61f4-1e02-4365-90f5-8681615e3923",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Perspectives on Satipatthana（关于正念的观点） ",
+        "id": "urn:uuid:7b133dec-8542-5bdf-96b9-a28e241b692a",
+        "modified": "2026-11-27T02:27:56Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Perspectives%20on%20Satipatthana%EF%BC%88%E5%85%B3%E4%BA%8E%E6%AD%A3%E5%BF%B5%E7%9A%84%E8%A7%82%E7%82%B9%EF%BC%89%20.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Perspectives%20on%20Satipatthana%EF%BC%88%E5%85%B3%E4%BA%8E%E6%AD%A3%E5%BF%B5%E7%9A%84%E8%A7%82%E7%82%B9%EF%BC%89%20.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Perspectives%20on%20Satipatthana%EF%BC%88%E5%85%B3%E4%BA%8E%E6%AD%A3%E5%BF%B5%E7%9A%84%E8%A7%82%E7%82%B9%EF%BC%89%20",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Rebirth in Early Buddhism and Current Research（早期佛教及当代研究中的重生）",
+        "id": "urn:uuid:21a657bf-e678-58b9-a875-f160910da340",
+        "modified": "2026-11-27T02:27:55Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Rebirth%20in%20Early%20Buddhism%20and%20Current%20Research%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E5%8F%8A%E5%BD%93%E4%BB%A3%E7%A0%94%E7%A9%B6%E4%B8%AD%E7%9A%84%E9%87%8D%E7%94%9F%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Rebirth%20in%20Early%20Buddhism%20and%20Current%20Research%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E5%8F%8A%E5%BD%93%E4%BB%A3%E7%A0%94%E7%A9%B6%E4%B8%AD%E7%9A%84%E9%87%8D%E7%94%9F%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Rebirth%20in%20Early%20Buddhism%20and%20Current%20Research%EF%BC%88%E6%97%A9%E6%9C%9F%E4%BD%9B%E6%95%99%E5%8F%8A%E5%BD%93%E4%BB%A3%E7%A0%94%E7%A9%B6%E4%B8%AD%E7%9A%84%E9%87%8D%E7%94%9F%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "SATIPATTHĀNA",
+        "id": "urn:uuid:48f1f5bb-0ecb-51e2-af1c-cff9f34d288d",
+        "modified": "2026-11-27T02:27:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/SATIPATTH%C4%80NA.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/SATIPATTH%C4%80NA.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/SATIPATTH%C4%80NA",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Satipatthāna  The Direct Path dc4542ab-4506-40d8-8d97-f66b621c4c51",
+        "id": "urn:uuid:9c5118a4-c7c3-5a98-bec1-cddfe9dcb3d8",
+        "modified": "2026-11-27T02:27:19Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Satipatth%C4%81na__The_Direct_Path_dc4542ab-4506-40d8-8d97-f66b621c4c51.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Satipatth%C4%81na__The_Direct_Path_dc4542ab-4506-40d8-8d97-f66b621c4c51.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Satipatth%C4%81na__The_Direct_Path_dc4542ab-4506-40d8-8d97-f66b621c4c51",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Satipaṭṭhāna Meditation A Practice Guide",
+        "id": "urn:uuid:6b8bb443-1334-508e-a143-26be0c2c5b97",
+        "modified": "2026-11-27T02:28:16Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20Meditation%20A%20Practice%20Guide.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20Meditation%20A%20Practice%20Guide.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20Meditation%20A%20Practice%20Guide",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Satipaṭṭhāna The Direct Path to Realization",
+        "id": "urn:uuid:65b15322-fa2c-557b-8e14-0939b6dfaa43",
+        "modified": "2026-11-27T02:27:57Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20The%20Direct%20Path%20to%20Realization.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20The%20Direct%20Path%20to%20Realization.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Satipa%E1%B9%AD%E1%B9%ADh%C4%81na%20The%20Direct%20Path%20to%20Realization",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Saṃyukta-āgama Studies",
+        "id": "urn:uuid:6ee2469a-f809-55db-8fb2-02c63d0b0d7c",
+        "modified": "2026-11-27T02:28:01Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Sa%E1%B9%83yukta-%C4%81gama%20Studies.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Sa%E1%B9%83yukta-%C4%81gama%20Studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Sa%E1%B9%83yukta-%C4%81gama%20Studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Studies in Āgama and Vinaya Literature",
+        "id": "urn:uuid:71711cff-bf3d-5327-9703-781977bbb2a9",
+        "modified": "2026-11-27T02:28:17Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Studies%20in%20%C4%80gama%20and%20Vinaya%20Literature.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Studies%20in%20%C4%80gama%20and%20Vinaya%20Literature.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Studies%20in%20%C4%80gama%20and%20Vinaya%20Literature",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Superiority Conceit in Buddhist Traditions（ 從歷史視角觀察佛教傳統裡的傲慢）（已看过第二章）",
+        "id": "urn:uuid:e198ee67-7503-5386-ae2d-572e9a493b67",
+        "modified": "2026-11-27T02:28:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/Superiority%20Conceit%20in%20Buddhist%20Traditions%EF%BC%88%20%E5%BE%9E%E6%AD%B7%E5%8F%B2%E8%A6%96%E8%A7%92%E8%A7%80%E5%AF%9F%E4%BD%9B%E6%95%99%E5%82%B3%E7%B5%B1%E8%A3%A1%E7%9A%84%E5%82%B2%E6%85%A2%EF%BC%89%EF%BC%88%E5%B7%B2%E7%9C%8B%E8%BF%87%E7%AC%AC%E4%BA%8C%E7%AB%A0%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/Superiority%20Conceit%20in%20Buddhist%20Traditions%EF%BC%88%20%E5%BE%9E%E6%AD%B7%E5%8F%B2%E8%A6%96%E8%A7%92%E8%A7%80%E5%AF%9F%E4%BD%9B%E6%95%99%E5%82%B3%E7%B5%B1%E8%A3%A1%E7%9A%84%E5%82%B2%E6%85%A2%EF%BC%89%EF%BC%88%E5%B7%B2%E7%9C%8B%E8%BF%87%E7%AC%AC%E4%BA%8C%E7%AB%A0%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/Superiority%20Conceit%20in%20Buddhist%20Traditions%EF%BC%88%20%E5%BE%9E%E6%AD%B7%E5%8F%B2%E8%A6%96%E8%A7%92%E8%A7%80%E5%AF%9F%E4%BD%9B%E6%95%99%E5%82%B3%E7%B5%B1%E8%A3%A1%E7%9A%84%E5%82%B2%E6%85%A2%EF%BC%89%EF%BC%88%E5%B7%B2%E7%9C%8B%E8%BF%87%E7%AC%AC%E4%BA%8C%E7%AB%A0%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Dawn of Abhidharma（阿毗达磨的黎明）",
+        "id": "urn:uuid:6094dbbd-e8de-51c8-97e7-91f04192d2fb",
+        "modified": "2026-11-27T02:27:56Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%20Dawn%20of%20Abhidharma%EF%BC%88%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E7%9A%84%E9%BB%8E%E6%98%8E%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%20Dawn%20of%20Abhidharma%EF%BC%88%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E7%9A%84%E9%BB%8E%E6%98%8E%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%20Dawn%20of%20Abhidharma%EF%BC%88%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E7%9A%84%E9%BB%8E%E6%98%8E%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Genesis of the Bodhisattva Ideal（菩萨理想的起源）",
+        "id": "urn:uuid:227a6b70-7829-51b1-b3ab-8c3e86397c41",
+        "modified": "2026-11-27T02:27:51Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%20Genesis%20of%20the%20Bodhisattva%20Ideal%EF%BC%88%E8%8F%A9%E8%90%A8%E7%90%86%E6%83%B3%E7%9A%84%E8%B5%B7%E6%BA%90%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%20Genesis%20of%20the%20Bodhisattva%20Ideal%EF%BC%88%E8%8F%A9%E8%90%A8%E7%90%86%E6%83%B3%E7%9A%84%E8%B5%B7%E6%BA%90%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%20Genesis%20of%20the%20Bodhisattva%20Ideal%EF%BC%88%E8%8F%A9%E8%90%A8%E7%90%86%E6%83%B3%E7%9A%84%E8%B5%B7%E6%BA%90%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Scripture on the Monk Nāgasena",
+        "id": "urn:uuid:27e06f13-1cd6-58c4-a00d-f2b6b12f58eb",
+        "modified": "2026-11-27T02:28:15Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%20Scripture%20on%20the%20Monk%20N%C4%81gasena.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%20Scripture%20on%20the%20Monk%20N%C4%81gasena.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%20Scripture%20on%20the%20Monk%20N%C4%81gasena",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Signless and the Deathless On the Realization of Nirvana",
+        "id": "urn:uuid:97691594-31a5-540e-882d-be1f670562fc",
+        "modified": "2026-11-27T02:28:19Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%20Signless%20and%20the%20Deathless%20On%20the%20Realization%20of%20Nirvana.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%20Signless%20and%20the%20Deathless%20On%20the%20Realization%20of%20Nirvana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%20Signless%20and%20the%20Deathless%20On%20the%20Realization%20of%20Nirvana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Centrality of Mindfulness-5cbecbd3-db6c-4443-868a-6c891dbac232",
+        "id": "urn:uuid:3be750b6-27d7-5aa2-94f6-594285190130",
+        "modified": "2026-11-27T02:27:15Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The_Centrality_of_Mindfulness-5cbecbd3-db6c-4443-868a-6c891dbac232.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The_Centrality_of_Mindfulness-5cbecbd3-db6c-4443-868a-6c891dbac232.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The_Centrality_of_Mindfulness-5cbecbd3-db6c-4443-868a-6c891dbac232",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Dynamics of Theravāda Ins977bfc9b-e8d1-4960-b8c9-3793290fc0b9",
+        "id": "urn:uuid:91a2702d-2144-57eb-b239-66102a157154",
+        "modified": "2026-11-27T02:27:15Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The_Dynamics_of_Therava%CC%84da_Ins977bfc9b-e8d1-4960-b8c9-3793290fc0b9.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The_Dynamics_of_Therava%CC%84da_Ins977bfc9b-e8d1-4960-b8c9-3793290fc0b9.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The_Dynamics_of_Therava%CC%84da_Ins977bfc9b-e8d1-4960-b8c9-3793290fc0b9",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Madhyama Āgama（1）",
+        "id": "urn:uuid:f4267728-e665-5061-b5d9-b3472b55f023",
+        "modified": "2026-11-27T02:28:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%C2%A0Madhyama%20%C4%80gama%EF%BC%881%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%881%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%881%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Madhyama Āgama（2）",
+        "id": "urn:uuid:2d8e69d4-ef8a-521c-9837-0ccd1a4daacd",
+        "modified": "2026-11-27T02:28:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%C2%A0Madhyama%20%C4%80gama%EF%BC%882%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%882%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%882%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Madhyama Āgama（3）",
+        "id": "urn:uuid:6b936887-7fba-5c1e-aa13-8c1a535af227",
+        "modified": "2026-11-27T02:28:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%C2%A0Madhyama%20%C4%80gama%EF%BC%883%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%883%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%883%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "The Madhyama Āgama（4）",
+        "id": "urn:uuid:9d0d1b40-83f1-5b31-895c-0a2eb6ef9a1d",
+        "modified": "2026-11-27T02:28:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/The%C2%A0Madhyama%20%C4%80gama%EF%BC%884%EF%BC%89.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%884%EF%BC%89.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/analayo/zh/The%C2%A0Madhyama%20%C4%80gama%EF%BC%884%EF%BC%89",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "《解脫道論》與《清淨道論》FBS vol4-2",
+        "id": "urn:uuid:d859c5e5-d3eb-5e12-9c09-b1ba44c1a2e6",
+        "modified": "2026-11-27T02:27:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E3%80%8A%E8%A7%A3%E8%84%AB%E9%81%93%E8%AB%96%E3%80%8B%E8%88%87%E3%80%8A%E6%B8%85%E6%B7%A8%E9%81%93%E8%AB%96%E3%80%8BFBS_vol4-2.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "南传大藏经解题 （日）高楠顺次郎，（日）平川彰著 贵阳：贵州大学出版社 ",
+        "id": "urn:uuid:a2d30aaf-1c0a-5da6-8341-5f032fb73864",
+        "modified": "2026-11-27T02:27:50Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E5%8D%97%E4%BC%A0%E5%A4%A7%E8%97%8F%E7%BB%8F%E8%A7%A3%E9%A2%98%20%EF%BC%88%E6%97%A5%EF%BC%89%E9%AB%98%E6%A5%A0%E9%A1%BA%E6%AC%A1%E9%83%8E%EF%BC%8C%EF%BC%88%E6%97%A5%EF%BC%89%E5%B9%B3%E5%B7%9D%E5%BD%B0%E8%91%97%20%E8%B4%B5%E9%98%B3%EF%BC%9A%E8%B4%B5%E5%B7%9E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE%20.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "從對讀觀點看佛典中的「本生經",
+        "id": "urn:uuid:e80765c4-42bd-59f6-b9d6-2f3a8c7b9859",
+        "modified": "2026-11-27T02:27:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E5%BE%9E%E5%B0%8D%EF%A5%9A%E8%A7%80%E9%BB%9E%E7%9C%8B%E4%BD%9B%E5%85%B8%E4%B8%AD%E7%9A%84%E3%80%8C%E6%9C%AC%E7%94%9F%E7%B6%93.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "无著比丘（Bhikkhu Anālayo）中译著作及文章名单",
+        "id": "urn:uuid:05599fb8-1aa7-52c8-87b6-27febf8dd82c",
+        "modified": "2026-11-27T02:28:20Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E6%97%A0%E8%91%97%E6%AF%94%E4%B8%98%EF%BC%88Bhikkhu%20An%C4%81layo%EF%BC%89%E4%B8%AD%E8%AF%91%E8%91%97%E4%BD%9C%E5%8F%8A%E6%96%87%E7%AB%A0%E5%90%8D%E5%8D%95.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "汉译巴利三藏 经藏 中部 上 (段晴，范晶晶译；王健，李晓楠，傅英东校对)",
+        "id": "urn:uuid:5fde3ae1-ed1c-5b84-8f5e-a4f23c7b719c",
+        "modified": "2026-11-27T02:27:28Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E6%B1%89%E8%AF%91%E5%B7%B4%E5%88%A9%E4%B8%89%E8%97%8F%20%E7%BB%8F%E8%97%8F%20%E4%B8%AD%E9%83%A8%20%E4%B8%8A%20%28%E6%AE%B5%E6%99%B4%EF%BC%8C%E8%8C%83%E6%99%B6%E6%99%B6%E8%AF%91%EF%BC%9B%E7%8E%8B%E5%81%A5%EF%BC%8C%E6%9D%8E%E6%99%93%E6%A5%A0%EF%BC%8C%E5%82%85%E8%8B%B1%E4%B8%9C%E6%A0%A1%E5%AF%B9%29.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "汉译巴利三藏 经藏 中部 下 (段晴，范晶晶译；王健，李晓楠，傅英东校对)",
+        "id": "urn:uuid:6dfa0423-1789-50c6-8837-7eb5791d4102",
+        "modified": "2026-11-27T02:27:27Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E6%B1%89%E8%AF%91%E5%B7%B4%E5%88%A9%E4%B8%89%E8%97%8F%20%E7%BB%8F%E8%97%8F%20%E4%B8%AD%E9%83%A8%20%E4%B8%8B%20%28%E6%AE%B5%E6%99%B4%EF%BC%8C%E8%8C%83%E6%99%B6%E6%99%B6%E8%AF%91%EF%BC%9B%E7%8E%8B%E5%81%A5%EF%BC%8C%E6%9D%8E%E6%99%93%E6%A5%A0%EF%BC%8C%E5%82%85%E8%8B%B1%E4%B8%9C%E6%A0%A1%E5%AF%B9%29.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "香光書鄉《一切漏經注：巴漢校譯與導論》2015 0214",
+        "id": "urn:uuid:4d8b4a2c-edcd-5207-9b48-206a0dc54a7c",
+        "modified": "2026-11-27T02:27:18Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/analayo/%E9%A6%99%E5%85%89%E6%9B%B8%E9%84%89%E3%80%8A%E4%B8%80%E5%88%87%E6%BC%8F%E7%B6%93%E6%B3%A8%EF%BC%9A%E5%B7%B4%E6%BC%A2%E6%A0%A1%E8%AD%AF%E8%88%87%E5%B0%8E%E8%AB%96%E3%80%8B2015_0214.pdf",
+          "type": "application/pdf"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

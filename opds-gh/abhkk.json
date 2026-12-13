@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "AbhK 阿毗达磨",
+    "id": "urn:uuid:9da14f3b-ae68-5f7e-954f-1697a644ce3c",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/abhkk.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "abhkagam",
+        "id": "urn:uuid:ba740d7f-52b0-5ada-a441-ff458015d71e",
+        "modified": "2026-11-16T11:49:44Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/abhkagam.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "agamaa",
+        "id": "urn:uuid:34b19f11-cf55-5bd4-b0ee-de6dde77e7c0",
+        "modified": "2026-11-16T11:49:44Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/agamaa.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "agamas",
+        "id": "urn:uuid:846d4985-4542-5384-8c77-78e86221f89f",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/agamas.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "agamdm",
+        "id": "urn:uuid:e12a9c8c-8dc8-57b5-97bd-04dc667c1a3f",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/agamdm.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka1",
+        "id": "urn:uuid:f3a56fa8-2831-5105-8c8d-7342b48b5931",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka1.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka21",
+        "id": "urn:uuid:cc18c226-b7f6-500b-a4aa-0f2addf21cbb",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka21.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka22",
+        "id": "urn:uuid:d8a3b6c4-c5bd-5f0c-a818-4d0858b534ca",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka22.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka23",
+        "id": "urn:uuid:a1bed6fa-2a5c-55dd-a057-4d558eae3a96",
+        "modified": "2026-11-16T11:49:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka23.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka24",
+        "id": "urn:uuid:b147714e-6910-5d69-a9e2-f0c57548e560",
+        "modified": "2026-11-16T11:49:46Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka24.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Tipitaka3",
+        "id": "urn:uuid:d8acf4d6-b6b5-5b54-8c38-cabca66ad880",
+        "modified": "2026-11-16T11:49:46Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/Tipitaka3.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "俱舍论AbhKComp",
+        "id": "urn:uuid:ad1b3388-f674-55c2-92a6-2d2eef424ae6",
+        "modified": "2026-11-16T11:51:50Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/AbhK/%E4%BF%B1%E8%88%8D%E8%AE%BAAbhKComp.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

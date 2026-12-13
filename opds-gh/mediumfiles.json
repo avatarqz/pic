@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "title": "mediumfiles 书籍",
+    "id": "urn:uuid:74664d44-81fb-5942-9dff-524abc4dfda3",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/mediumfiles.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "amaro 2021 copper-isle-miles",
+        "id": "urn:uuid:d51e9b8e-327c-58ec-a603-f0e801ef37b9",
+        "modified": "2026-11-15T12:06:05Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/amaro_2021_copper-isle-miles.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/amaro_2021_copper-isle-miles.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/amaro_2021_copper-isle-miles",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "barkan 2011 understanding-and-changing-the-social-world",
+        "id": "urn:uuid:7dba231c-1cda-5bed-8279-1d01f9069753",
+        "modified": "2026-11-15T12:06:05Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/barkan_2011_understanding-and-changing-the-social-world.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/barkan_2011_understanding-and-changing-the-social-world.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/barkan_2011_understanding-and-changing-the-social-world",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammavuddho 1988 monks-precepts",
+        "id": "urn:uuid:d173041a-3947-59a9-8c06-a784c2d61fe5",
+        "modified": "2026-11-15T12:06:05Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/dhammavuddho_1988_monks-precepts.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/dhammavuddho_1988_monks-precepts.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/dhammavuddho_1988_monks-precepts",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Indian Buddhist Theories Of Person Vasubandhus  Refutation of the Theory of a Self (Routledgecurzon Critical Studies in Buddhism)  (俱舍论破我品)",
+        "id": "urn:uuid:83a87b82-e322-58c2-9592-f4392859a7af",
+        "modified": "2026-11-17T12:38:57Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/Indian%20Buddhist%20Theories%20Of%20Person%20Vasubandhus%20%20Refutation%20of%20the%20Theory%20of%20a%20Self%20%28Routledgecurzon%20Critical%20Studies%20in%20Buddhism%29%20%20%28%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%A0%B4%E6%88%91%E5%93%81%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/Indian%20Buddhist%20Theories%20Of%20Person%20Vasubandhus%20%20Refutation%20of%20the%20Theory%20of%20a%20Self%20%28Routledgecurzon%20Critical%20Studies%20in%20Buddhism%29%20%20%28%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%A0%B4%E6%88%91%E5%93%81%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/Indian%20Buddhist%20Theories%20Of%20Person%20Vasubandhus%20%20Refutation%20of%20the%20Theory%20of%20a%20Self%20%28Routledgecurzon%20Critical%20Studies%20in%20Buddhism%29%20%20%28%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%A0%B4%E6%88%91%E5%93%81%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "intro-to-abhidhamma",
+        "id": "urn:uuid:49d38283-79f7-56d0-9959-ba45c851adeb",
+        "modified": "2026-11-15T12:06:05Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/intro-to-abhidhamma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/intro-to-abhidhamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/intro-to-abhidhamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Jewels From the Treasury Vasubandhus Verses on the Treasury of Abhidharma and Its Commentary Youthful Play by the Ninth Karmapa Wangchuk Dorje by Vasubandhu, Ninth Karmapa Wangchuk Dorje, David Karma",
+        "id": "urn:uuid:93d2a950-999f-5d33-9507-9c9032cca761",
+        "modified": "2026-11-17T12:38:57Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/Jewels%20From%20the%20Treasury%20Vasubandhus%20Verses%20on%20the%20Treasury%20of%20Abhidharma%20and%20Its%20Commentary%20Youthful%20Play%20by%20the%20Ninth%20Karmapa%20Wangchuk%20Dorje%20by%20Vasubandhu%2C%20Ninth%20Karmapa%20Wangchuk%20Dorje%2C%20David%20Karma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/Jewels%20From%20the%20Treasury%20Vasubandhus%20Verses%20on%20the%20Treasury%20of%20Abhidharma%20and%20Its%20Commentary%20Youthful%20Play%20by%20the%20Ninth%20Karmapa%20Wangchuk%20Dorje%20by%20Vasubandhu%2C%20Ninth%20Karmapa%20Wangchuk%20Dorje%2C%20David%20Karma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/Jewels%20From%20the%20Treasury%20Vasubandhus%20Verses%20on%20the%20Treasury%20of%20Abhidharma%20and%20Its%20Commentary%20Youthful%20Play%20by%20the%20Ninth%20Karmapa%20Wangchuk%20Dorje%20by%20Vasubandhu%2C%20Ninth%20Karmapa%20Wangchuk%20Dorje%2C%20David%20Karma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "kelly-jessica 2017 biology-of-aging",
+        "id": "urn:uuid:80c36053-f10b-5b0e-9456-e739939e15ba",
+        "modified": "2026-11-15T12:06:06Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/kelly-jessica_2017_biology-of-aging.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/kelly-jessica_2017_biology-of-aging.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/kelly-jessica_2017_biology-of-aging",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "levy 2014 psychology",
+        "id": "urn:uuid:badc6066-02f9-55a0-84bc-77e751a9d0ae",
+        "modified": "2026-11-15T12:06:06Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/levy_2014_psychology.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/levy_2014_psychology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/levy_2014_psychology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "lucic-karen 2015 embodying-compassion-in-buddhist-art",
+        "id": "urn:uuid:719134fc-edec-52fa-923b-efc058d7d3b7",
+        "modified": "2026-11-15T12:06:06Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/lucic-karen_2015_embodying-compassion-in-buddhist-art.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/lucic-karen_2015_embodying-compassion-in-buddhist-art.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/lucic-karen_2015_embodying-compassion-in-buddhist-art",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Ornament of Abhidharma A Commentary on Vasubandhus Abhidharma(Chim Jampalyang, Ian James Coghlan) (阿毗达磨庄严论——世亲俱舍论的注释)",
+        "id": "urn:uuid:179f5886-26b8-58c2-9b9e-f49a78bb18be",
+        "modified": "2026-11-17T12:38:57Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/Ornament%20of%20Abhidharma%20A%20Commentary%20on%20Vasubandhus%20Abhidharma%28Chim%20Jampalyang%2C%20Ian%20James%20Coghlan%29%20%28%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E5%BA%84%E4%B8%A5%E8%AE%BA%E2%80%94%E2%80%94%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%9A%84%E6%B3%A8%E9%87%8A%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/Ornament%20of%20Abhidharma%20A%20Commentary%20on%20Vasubandhus%20Abhidharma%28Chim%20Jampalyang%2C%20Ian%20James%20Coghlan%29%20%28%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E5%BA%84%E4%B8%A5%E8%AE%BA%E2%80%94%E2%80%94%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%9A%84%E6%B3%A8%E9%87%8A%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/Ornament%20of%20Abhidharma%20A%20Commentary%20on%20Vasubandhus%20Abhidharma%28Chim%20Jampalyang%2C%20Ian%20James%20Coghlan%29%20%28%E9%98%BF%E6%AF%97%E8%BE%BE%E7%A3%A8%E5%BA%84%E4%B8%A5%E8%AE%BA%E2%80%94%E2%80%94%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E7%9A%84%E6%B3%A8%E9%87%8A%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Vasubandhus Abhidharmakosa and the Commentaries preserved in the Tanjur (Marek Mejor) (世亲俱舍论及保存在丹珠尔中的注释)",
+        "id": "urn:uuid:17cd3fd3-b553-524f-95a2-c77f182d8581",
+        "modified": "2026-11-17T12:38:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/Vasubandhus%20Abhidharmakosa%20and%20the%20Commentaries%20preserved%20in%20the%20Tanjur%20%28Marek%20Mejor%29%20%28%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E5%8F%8A%E4%BF%9D%E5%AD%98%E5%9C%A8%E4%B8%B9%E7%8F%A0%E5%B0%94%E4%B8%AD%E7%9A%84%E6%B3%A8%E9%87%8A%29.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/Vasubandhus%20Abhidharmakosa%20and%20the%20Commentaries%20preserved%20in%20the%20Tanjur%20%28Marek%20Mejor%29%20%28%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E5%8F%8A%E4%BF%9D%E5%AD%98%E5%9C%A8%E4%B8%B9%E7%8F%A0%E5%B0%94%E4%B8%AD%E7%9A%84%E6%B3%A8%E9%87%8A%29.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/Vasubandhus%20Abhidharmakosa%20and%20the%20Commentaries%20preserved%20in%20the%20Tanjur%20%28Marek%20Mejor%29%20%28%E4%B8%96%E4%BA%B2%E4%BF%B1%E8%88%8D%E8%AE%BA%E5%8F%8A%E4%BF%9D%E5%AD%98%E5%9C%A8%E4%B8%B9%E7%8F%A0%E5%B0%94%E4%B8%AD%E7%9A%84%E6%B3%A8%E9%87%8A%29",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wen-fong 1975 summer-mountain-timeless-landscape",
+        "id": "urn:uuid:c29ed628-3d60-5035-99d7-6fb857ec808e",
+        "modified": "2026-11-15T12:06:06Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/wen-fong_1975_summer-mountain-timeless-landscape.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/wen-fong_1975_summer-mountain-timeless-landscape.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/wen-fong_1975_summer-mountain-timeless-landscape",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "俱舍研究材料—Study materials",
+        "id": "urn:uuid:e9317aa8-9ff4-5f78-b5f1-5be46c325265",
+        "modified": "2026-11-17T12:38:45Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/%E4%BF%B1%E8%88%8D%E7%A0%94%E7%A9%B6%E6%9D%90%E6%96%99%E2%80%94Study%20materials.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/mediumfiles/zh/%E4%BF%B1%E8%88%8D%E7%A0%94%E7%A9%B6%E6%9D%90%E6%96%99%E2%80%94Study%20materials.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/mediumfiles/zh/%E4%BF%B1%E8%88%8D%E7%A0%94%E7%A9%B6%E6%9D%90%E6%96%99%E2%80%94Study%20materials",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

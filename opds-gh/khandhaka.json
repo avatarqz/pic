@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "title": "khandhaka 犍度",
+    "id": "urn:uuid:ef425be8-72b7-5b51-bb95-683560cba895",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/khandhaka.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "1.1",
+        "id": "urn:uuid:b51ec28f-f5bf-5a9e-be9f-8f10aef24968",
+        "modified": "2026-11-16T12:21:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.1.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.10",
+        "id": "urn:uuid:4d8898e8-d3aa-54de-b777-b79e59eed8b3",
+        "modified": "2026-11-16T12:21:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.10.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.11",
+        "id": "urn:uuid:dec1657b-017a-5aa9-af29-ebe1e9cde73c",
+        "modified": "2026-11-16T12:21:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.11.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.12",
+        "id": "urn:uuid:e18c5abf-11fd-5804-9c07-81fa4c8e4731",
+        "modified": "2026-11-16T12:21:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.12.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.13",
+        "id": "urn:uuid:014e683b-a71b-56f2-ae02-5bfe942838dd",
+        "modified": "2026-11-16T12:21:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.13.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.14",
+        "id": "urn:uuid:9e6b73a8-4d86-5ad8-a3e4-a5389b6ad582",
+        "modified": "2026-11-16T12:21:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.14.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.14.1",
+        "id": "urn:uuid:a12d73cf-0e77-537a-b6c9-861e9a716c74",
+        "modified": "2026-11-16T12:21:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.14.1.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.2",
+        "id": "urn:uuid:b12710d8-29ec-5309-b2d4-f8a9d0a7129b",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.2.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.3",
+        "id": "urn:uuid:c06d6d3a-1141-5868-863e-761fdaaf458a",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.3.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.4",
+        "id": "urn:uuid:2d916742-c9e9-567e-b948-a59bcafb769f",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.4.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.5",
+        "id": "urn:uuid:844b5bf0-3c9d-5fe5-bff8-f1f407443c22",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.5.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.6",
+        "id": "urn:uuid:65320a30-e65c-570e-bb69-4221e5182f95",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.6.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.7",
+        "id": "urn:uuid:7fb2dd10-14a0-50d3-9b24-702519fa1a7e",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.7.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.8",
+        "id": "urn:uuid:e437730f-c84e-5ae6-8dae-919575105b40",
+        "modified": "2026-11-16T12:21:14Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.8.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "1.9",
+        "id": "urn:uuid:8f731f38-d8db-539d-986c-ddaa15d15fcc",
+        "modified": "2026-11-16T12:21:15Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/ebooks/khandhaka/1.9.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

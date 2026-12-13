@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "title": "pic-site 电子书 total",
+    "id": "urn:uuid:bc13651b-eee8-533e-9b1a-2bad8d68d694",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://192.168.4.32:8081/opds/catalog.json",
+      "type": "application/opds+json"
+    },
+    {
+      "rel": "start",
+      "href": "http://192.168.4.32:8081/opds/catalog.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "navigation": [
+    {
+      "title": "电子书库（根目录）（94）",
+      "href": "http://192.168.4.32:8081/opds/ebooks.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "论文译文 Articles（75）",
+      "href": "http://192.168.4.32:8081/opds/articles.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "水野弘元论文集（24）",
+      "href": "http://192.168.4.32:8081/opds/mizuno.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "梵文与佛学文献（47）",
+      "href": "http://192.168.4.32:8081/opds/sanskrit.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "AbhK 阿毗达磨（11）",
+      "href": "http://192.168.4.32:8081/opds/abhkk.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "Books 专著（9）",
+      "href": "http://192.168.4.32:8081/opds/books.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "khandhaka 犍度（15）",
+      "href": "http://192.168.4.32:8081/opds/khandhaka.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "vibhasa 毗婆沙（17）",
+      "href": "http://192.168.4.32:8081/opds/vibhasa.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "smallpdfs 论文（629）",
+      "href": "http://192.168.4.32:8081/opds/smallpdfs.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "smallepubs 电子书（147）",
+      "href": "http://192.168.4.32:8081/opds/smallepubs.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "mediumfiles 书籍（13）",
+      "href": "http://192.168.4.32:8081/opds/mediumfiles.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "Anālayo 研究资料库（60）",
+      "href": "http://192.168.4.32:8081/opds/analayo.json",
+      "type": "application/opds+json"
+    }
+  ]
+}

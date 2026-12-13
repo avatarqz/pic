@@ -1,0 +1,4132 @@
+{
+  "metadata": {
+    "title": "smallepubs 电子书",
+    "id": "urn:uuid:342bf8ac-1d07-5ba2-9792-17ffdd9013ef",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/smallepubs.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "allen-chris 2020 balance-of-personality",
+        "id": "urn:uuid:6758a6f1-b5e0-53b8-a13b-e381ee85d5e7",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/allen-chris_2020_balance-of-personality.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/allen-chris_2020_balance-of-personality.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/allen-chris_2020_balance-of-personality",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "amaro 2003 small-boat-great-mountain",
+        "id": "urn:uuid:ced2a143-fd1b-5737-9230-0cfa40a45757",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/amaro_2003_small-boat-great-mountain.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/amaro_2003_small-boat-great-mountain.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/amaro_2003_small-boat-great-mountain",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2008 exalted-utterances",
+        "id": "urn:uuid:d6e246ce-c775-5737-8ef4-9ff738095c1b",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2008_exalted-utterances.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2008_exalted-utterances.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2008_exalted-utterances",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2011 abhidhammamatika",
+        "id": "urn:uuid:d44d752a-0807-5349-a5f6-877a54886948",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2011_abhidhammamatika.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2011_abhidhammamatika.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2011_abhidhammamatika",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2014 gotamisuttani",
+        "id": "urn:uuid:842be6c3-e910-590e-9b84-1b58d064bebe",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2014_gotamisuttani.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2014_gotamisuttani.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2014_gotamisuttani",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2016 thai-chanting",
+        "id": "urn:uuid:bb951b8e-d8ed-51a5-8712-546c43e031f4",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2016_thai-chanting.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2016_thai-chanting.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2016_thai-chanting",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2021 ja1+cmy",
+        "id": "urn:uuid:dc2346e5-76f5-5925-8d55-04f839832811",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2021_ja1%2Bcmy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2021_ja1%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2021_ja1%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2022 ja2+cmy",
+        "id": "urn:uuid:09c41a3f-fd05-5cc5-920c-b78465f04476",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2022_ja2%2Bcmy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2022_ja2%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2022_ja2%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2022 ja3+cmy",
+        "id": "urn:uuid:1c990be3-e30d-5767-82cc-ac12f893b756",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2022_ja3%2Bcmy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2022_ja3%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2022_ja3%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2023 ja+cmy",
+        "id": "urn:uuid:d984aa71-daea-5520-adcb-d6d08a932d9c",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/anandajoti_2023_ja%2Bcmy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/anandajoti_2023_ja%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/anandajoti_2023_ja%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ashby-elizabeth 1965 our-reaction-to-dukkha",
+        "id": "urn:uuid:dce9c7a0-de59-5d3c-913d-801b182efd2b",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ashby-elizabeth_1965_our-reaction-to-dukkha.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ashby-elizabeth_1965_our-reaction-to-dukkha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ashby-elizabeth_1965_our-reaction-to-dukkha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bischoff-roger 1995 buddhism-in-myanmar",
+        "id": "urn:uuid:07c330f9-0ee4-5cd2-9955-4da5f5bd2796",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bischoff-roger_1995_buddhism-in-myanmar.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bischoff-roger_1995_buddhism-in-myanmar.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bischoff-roger_1995_buddhism-in-myanmar",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi-et-al 1990 dana",
+        "id": "urn:uuid:db22d4a0-c38c-5e2c-800b-8986e0c6f107",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi-et-al_1990_dana.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi-et-al_1990_dana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi-et-al_1990_dana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1978 nourishing-the-roots",
+        "id": "urn:uuid:1a8ec1a3-3a65-5047-9f9f-336d2726c5bb",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_1978_nourishing-the-roots.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_1978_nourishing-the-roots.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_1978_nourishing-the-roots",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1980 transcendantal-arising",
+        "id": "urn:uuid:94ce8900-7920-55af-b007-d140dd2b56a9",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_1980_transcendantal-arising.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_1980_transcendantal-arising.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_1980_transcendantal-arising",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1981 going-for-refuge-taking-precepts",
+        "id": "urn:uuid:f1b2b8d5-a138-5de1-972b-143a7d7056f2",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_1981_going-for-refuge-taking-precepts.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_1981_going-for-refuge-taking-precepts.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_1981_going-for-refuge-taking-precepts",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1984 noble-eightfold-path",
+        "id": "urn:uuid:84ae4225-a60c-5f70-bd14-c4b23a519718",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_1984_noble-eightfold-path.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_1984_noble-eightfold-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_1984_noble-eightfold-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1999 buddha-and-his-dhamma",
+        "id": "urn:uuid:4ff0f4ac-56aa-5084-acc2-8c10cbb66fa5",
+        "modified": "2026-11-15T12:05:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_1999_buddha-and-his-dhamma.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_1999_buddha-and-his-dhamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_1999_buddha-and-his-dhamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 2000 facing-the-future",
+        "id": "urn:uuid:1b644acd-d68d-520b-8839-e633a8f807f2",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bodhi_2000_facing-the-future.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bodhi_2000_facing-the-future.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bodhi_2000_facing-the-future",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bogoda-r 1994 simple-guide-to-life",
+        "id": "urn:uuid:413ab942-ed95-5787-980f-3ace1e8de06a",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/bogoda-r_1994_simple-guide-to-life.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/bogoda-r_1994_simple-guide-to-life.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/bogoda-r_1994_simple-guide-to-life",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhadasa 1969 no-religion",
+        "id": "urn:uuid:235b7c85-85a2-5621-b1d8-dca3548f50b5",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/buddhadasa_1969_no-religion.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/buddhadasa_1969_no-religion.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/buddhadasa_1969_no-religion",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhadasa 1983 where-is-suan-mokkh",
+        "id": "urn:uuid:61a7e72b-d349-5d98-b18d-978c69407dbe",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/buddhadasa_1983_where-is-suan-mokkh.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/buddhadasa_1983_where-is-suan-mokkh.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/buddhadasa_1983_where-is-suan-mokkh",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhaghosa 1956 vsm",
+        "id": "urn:uuid:a0b51b86-d745-50e0-81bd-0894db80e759",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/buddhaghosa_1956_vsm.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/buddhaghosa_1956_vsm.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/buddhaghosa_1956_vsm",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddharakkhita 1959 dhammapada",
+        "id": "urn:uuid:5cf16f13-eeb4-503d-82f0-f153723f3f43",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/buddharakkhita_1959_dhammapada.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/buddharakkhita_1959_dhammapada.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/buddharakkhita_1959_dhammapada",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhism-and-science",
+        "id": "urn:uuid:39515255-8341-54b3-904b-b478f806bd4c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/buddhism-and-science.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/buddhism-and-science.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/buddhism-and-science",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "caturarakkha",
+        "id": "urn:uuid:6c683c39-b3d7-5842-a7e3-7d615ae78d16",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/caturarakkha.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/caturarakkha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/caturarakkha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chah 1980 taste-of-freedom",
+        "id": "urn:uuid:b232f774-aa99-55a9-accb-a3d3554d9225",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/chah_1980_taste-of-freedom.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/chah_1980_taste-of-freedom.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/chah_1980_taste-of-freedom",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cintita 2015 buddhist-life-buddhist-path",
+        "id": "urn:uuid:f849ecb6-3cb2-5cc6-8803-40ea563268b9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/cintita_2015_buddhist-life-buddhist-path.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/cintita_2015_buddhist-life-buddhist-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/cintita_2015_buddhist-life-buddhist-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "conrad 1899 heart-of-darkness",
+        "id": "urn:uuid:b108df68-68f4-53ce-9aaa-3d148e54abbf",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/conrad_1899_heart-of-darkness.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/conrad_1899_heart-of-darkness.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/conrad_1899_heart-of-darkness",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "desilva 1976 psychology-of-emotions",
+        "id": "urn:uuid:913cd9c4-d131-5a4a-b1f3-863be8c26eef",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/desilva_1976_psychology-of-emotions.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/desilva_1976_psychology-of-emotions.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/desilva_1976_psychology-of-emotions",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2022 footprints-in-the-dust",
+        "id": "urn:uuid:5a0a3123-4c2d-5662-8676-ea43032e57b5",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/dhammika_2022_footprints-in-the-dust.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/dhammika_2022_footprints-in-the-dust.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/dhammika_2022_footprints-in-the-dust",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dipamkara-atisha 2017 lamp-for-path-to-enlightenment",
+        "id": "urn:uuid:c8839889-0331-5716-98e5-6bda65409c75",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/dipamkara-atisha_2017_lamp-for-path-to-enlightenment.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/dipamkara-atisha_2017_lamp-for-path-to-enlightenment.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/dipamkara-atisha_2017_lamp-for-path-to-enlightenment",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dn22",
+        "id": "urn:uuid:cb919eb7-b8e7-5439-8dc5-cd2cb3974168",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/dn22.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/dn22.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/dn22",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ecocrisis-perspectives",
+        "id": "urn:uuid:4854543c-b378-5b97-bc57-455d557135b7",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ecocrisis-perspectives.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ecocrisis-perspectives.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ecocrisis-perspectives",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fa-hsien",
+        "id": "urn:uuid:6b06449a-f523-5465-911c-b8409d0e108c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/fa-hsien.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/fa-hsien.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/fa-hsien",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fuang 1993 awareness-itself",
+        "id": "urn:uuid:86d1ebf6-5519-5757-901d-8e8168d808c4",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/fuang_1993_awareness-itself.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/fuang_1993_awareness-itself.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/fuang_1993_awareness-itself",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "gasiorek-aune 2018 message-processing",
+        "id": "urn:uuid:bd716ff4-d10b-56ea-a6d5-975ee6829ae8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/gasiorek-aune_2018_message-processing.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/gasiorek-aune_2018_message-processing.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/gasiorek-aune_2018_message-processing",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 1993 mind-like-fire-unbound",
+        "id": "urn:uuid:e8276686-7b28-5a52-8b53-5a801122f058",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_1993_mind-like-fire-unbound.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_1993_mind-like-fire-unbound.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_1993_mind-like-fire-unbound",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 1996 refuge",
+        "id": "urn:uuid:83dec65f-8a3a-54ca-b61b-3c40e292e447",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_1996_refuge.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_1996_refuge.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_1996_refuge",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 1999 noble-strategy",
+        "id": "urn:uuid:af7bf94b-1ef7-5b67-ab22-da3532aa65ee",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_1999_noble-strategy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_1999_noble-strategy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_1999_noble-strategy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2001 bmc",
+        "id": "urn:uuid:c61df837-3fef-551d-bb49-520e10a12188",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2001_bmc.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2001_bmc.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2001_bmc",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2003 handful-of-leaves",
+        "id": "urn:uuid:49c6fa29-1e85-5065-bea4-d8eebe8a7c4d",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2003_handful-of-leaves.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2003_handful-of-leaves.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2003_handful-of-leaves",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2013 recognizing-the-dhamma",
+        "id": "urn:uuid:23ff5f72-1fd7-549a-a4c7-238911ac8d51",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2013_recognizing-the-dhamma.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2013_recognizing-the-dhamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2013_recognizing-the-dhamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2015 buddha-smiles",
+        "id": "urn:uuid:f6915b20-4bec-5744-b68a-4beca2e5e08a",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2015_buddha-smiles.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2015_buddha-smiles.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2015_buddha-smiles",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2015 buddhist-romanticism",
+        "id": "urn:uuid:4421f35f-7337-51ea-8f2f-11febd9c6d51",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2015_buddhist-romanticism.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2015_buddhist-romanticism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2015_buddhist-romanticism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "geoff 2016 buddhas-teachings",
+        "id": "urn:uuid:deac906a-01ce-5aa7-bcec-75961fcff314",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/geoff_2016_buddhas-teachings.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/geoff_2016_buddhas-teachings.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/geoff_2016_buddhas-teachings",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "glasenapp 1950 vedanta-and-buddhism",
+        "id": "urn:uuid:f02817a2-d65f-5e23-9ff5-e767de7053cb",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/glasenapp_1950_vedanta-and-buddhism.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/glasenapp_1950_vedanta-and-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/glasenapp_1950_vedanta-and-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "gunaratna 1963 satipatthana",
+        "id": "urn:uuid:abd2dfd7-ba04-5930-90f6-b444e2a26377",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/gunaratna_1963_satipatthana.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/gunaratna_1963_satipatthana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/gunaratna_1963_satipatthana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "gunaratna 1969 message-of-the-saints",
+        "id": "urn:uuid:b34712a3-ee25-5e38-9ad6-37594abc0d89",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/gunaratna_1969_message-of-the-saints.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/gunaratna_1969_message-of-the-saints.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/gunaratna_1969_message-of-the-saints",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "gunaratna 1971 rebirth-explained",
+        "id": "urn:uuid:1095a8e8-0bfd-5374-99ae-3ea05ea97318",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/gunaratna_1971_rebirth-explained.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/gunaratna_1971_rebirth-explained.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/gunaratna_1971_rebirth-explained",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "gyamtso-yeshe 2013 four-noble-truths",
+        "id": "urn:uuid:e605971d-7687-5cc1-853d-54cc98961961",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/gyamtso-yeshe_2013_four-noble-truths.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/gyamtso-yeshe_2013_four-noble-truths.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/gyamtso-yeshe_2013_four-noble-truths",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "hard-mikael 2023 microhistories-of-technology",
+        "id": "urn:uuid:471f870f-d6e7-5011-8a42-858a9f00ee46",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/hard-mikael_2023_microhistories-of-technology.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/hard-mikael_2023_microhistories-of-technology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/hard-mikael_2023_microhistories-of-technology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "hecker 1982 buddhist-women",
+        "id": "urn:uuid:2dbf8f31-5849-52b9-9b67-a4eb38e2cb0c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/hecker_1982_buddhist-women.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/hecker_1982_buddhist-women.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/hecker_1982_buddhist-women",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "horner 1961 women-in-early-buddhism",
+        "id": "urn:uuid:fd5e3cce-7290-5a69-8f3d-d254d35db01c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/horner_1961_women-in-early-buddhism.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/horner_1961_women-in-early-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/horner_1961_women-in-early-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "horner 1974 noble-quest",
+        "id": "urn:uuid:bfcbe575-94e5-5365-ad58-de6345bfab04",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/horner_1974_noble-quest.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/horner_1974_noble-quest.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/horner_1974_noble-quest",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ireland 1981 sn-anthology",
+        "id": "urn:uuid:1aff90dd-9719-5b8e-9ebe-3c6c027a2e9b",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ireland_1981_sn-anthology.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ireland_1981_sn-anthology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ireland_1981_sn-anthology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ireland 1991 buddhas-sayings",
+        "id": "urn:uuid:ed1669a3-9367-59f3-b5d4-b6b6b2c0ee32",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ireland_1991_buddhas-sayings.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ireland_1991_buddhas-sayings.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ireland_1991_buddhas-sayings",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jataka-gatha-vannana",
+        "id": "urn:uuid:72d721a9-6f0e-5ea7-9d82-2e9a14a62f74",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jataka-gatha-vannana.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jataka-gatha-vannana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jataka-gatha-vannana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jayasaro 2010 on-love",
+        "id": "urn:uuid:5d38e0c7-8563-53d3-939e-5ab75185e22f",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jayasaro_2010_on-love.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jayasaro_2010_on-love.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jayasaro_2010_on-love",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jayasaro 2013 without-and-within",
+        "id": "urn:uuid:13c7cb0a-498f-5e37-a87b-07dd0f761886",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jayasaro_2013_without-and-within.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jayasaro_2013_without-and-within.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jayasaro_2013_without-and-within",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jayasaro 2017 stillness-flowing",
+        "id": "urn:uuid:df8c12e5-3068-5ec6-9a55-e93e21865245",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jayasaro_2017_stillness-flowing.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jayasaro_2017_stillness-flowing.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jayasaro_2017_stillness-flowing",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jayatilleke 1969 relevance-of-buddhist-philosophy",
+        "id": "urn:uuid:c7d68416-5de3-545e-a9e7-a7267fa5d8c2",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jayatilleke_1969_relevance-of-buddhist-philosophy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jayatilleke_1969_relevance-of-buddhist-philosophy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jayatilleke_1969_relevance-of-buddhist-philosophy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jones-ken 1981 buddhism-and-social-action",
+        "id": "urn:uuid:e80377af-502e-5dff-830a-2f3586d24336",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jones-ken_1981_buddhism-and-social-action.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jones-ken_1981_buddhism-and-social-action.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jones-ken_1981_buddhism-and-social-action",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jootla 1984 inspiration-from-enlightened-nuns",
+        "id": "urn:uuid:cddd2a94-c0fe-5737-bb55-46bf28bbefc8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jootla_1984_inspiration-from-enlightened-nuns.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jootla_1984_inspiration-from-enlightened-nuns.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jootla_1984_inspiration-from-enlightened-nuns",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jootla 1990 message-of-velama-sutta",
+        "id": "urn:uuid:27acb2c8-d2f2-59fc-bb2a-5b3ceee81b62",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jootla_1990_message-of-velama-sutta.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jootla_1990_message-of-velama-sutta.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jootla_1990_message-of-velama-sutta",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "jootla 1997 teacher-of-devas",
+        "id": "urn:uuid:38fa941f-e2ae-5048-890a-a872e1e3d6f8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/jootla_1997_teacher-of-devas.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/jootla_1997_teacher-of-devas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/jootla_1997_teacher-of-devas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "kariyawasam-a-g-s 1995 buddhist-ceremonies-and-rituals-sri-lanka",
+        "id": "urn:uuid:c1e9cf9b-833d-5445-adb2-2f2033d590da",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/kariyawasam-a-g-s_1995_buddhist-ceremonies-and-rituals-sri-lanka.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/kariyawasam-a-g-s_1995_buddhist-ceremonies-and-rituals-sri-lanka.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/kariyawasam-a-g-s_1995_buddhist-ceremonies-and-rituals-sri-lanka",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karma-vibhanga",
+        "id": "urn:uuid:5514ec22-8107-5057-9312-d0f304fd1ea9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karma-vibhanga.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karma-vibhanga.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karma-vibhanga",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karmapa 2020 finding-genuine-practice",
+        "id": "urn:uuid:89f7fe3f-f733-5a5b-b35e-669bce98223d",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karmapa_2020_finding-genuine-practice.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karmapa_2020_finding-genuine-practice.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karmapa_2020_finding-genuine-practice",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karthar 2002 taking-refuge",
+        "id": "urn:uuid:f2ed579a-b3b7-59d4-b020-b4da042c6c91",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karthar_2002_taking-refuge.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karthar_2002_taking-refuge.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karthar_2002_taking-refuge",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karuna-kusalasaya 1965 buddhism-in-thailand",
+        "id": "urn:uuid:25e269f0-b265-5502-a796-2f32d1cec0c2",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karuna-kusalasaya_1965_buddhism-in-thailand.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karuna-kusalasaya_1965_buddhism-in-thailand.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karuna-kusalasaya_1965_buddhism-in-thailand",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karunaratna-suvimalee 1988 walking-meditation-story",
+        "id": "urn:uuid:49635b77-507d-521c-8d15-1fedc2596fed",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karunaratna-suvimalee_1988_walking-meditation-story.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karunaratna-suvimalee_1988_walking-meditation-story.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karunaratna-suvimalee_1988_walking-meditation-story",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "karunaratne 1969 buddhist-wheel-symbol",
+        "id": "urn:uuid:5c967a9d-1879-5499-a0c1-a522d1c88d3c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/karunaratne_1969_buddhist-wheel-symbol.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/karunaratne_1969_buddhist-wheel-symbol.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/karunaratne_1969_buddhist-wheel-symbol",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "key-alexander 2018 language-between-gods-and-poets",
+        "id": "urn:uuid:ee6a229f-82a5-53d8-98c5-ab2c1b53a2a1",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/key-alexander_2018_language-between-gods-and-poets.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/key-alexander_2018_language-between-gods-and-poets.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/key-alexander_2018_language-between-gods-and-poets",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "khantipalo 1967 buddhas-last-bequest",
+        "id": "urn:uuid:4aa62a65-391d-5d5a-b41b-df443a9b82f7",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/khantipalo_1967_buddhas-last-bequest.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/khantipalo_1967_buddhas-last-bequest.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/khantipalo_1967_buddhas-last-bequest",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "khantipalo 1974 lay-buddhist-practice",
+        "id": "urn:uuid:dfd8eadd-c122-5020-bb29-0e5752839c45",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/khantipalo_1974_lay-buddhist-practice.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/khantipalo_1974_lay-buddhist-practice.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/khantipalo_1974_lay-buddhist-practice",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "king-in-the-forest",
+        "id": "urn:uuid:6f596b2b-3b99-52d7-8765-4dc710bdb83c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/king-in-the-forest.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/king-in-the-forest.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/king-in-the-forest",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "kipling-rudyard 1901 kim",
+        "id": "urn:uuid:ea6d46fc-118a-5938-937b-cf200a70b99c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/kipling-rudyard_1901_kim.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/kipling-rudyard_1901_kim.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/kipling-rudyard_1901_kim",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "kloppenborg 1983 paccekabuddha-buddhist-ascetic",
+        "id": "urn:uuid:c7aee341-67d3-5e60-8bfd-a31b0e3c0627",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/kloppenborg_1983_paccekabuddha-buddhist-ascetic.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/kloppenborg_1983_paccekabuddha-buddhist-ascetic.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/kloppenborg_1983_paccekabuddha-buddhist-ascetic",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "kroll-paul 2021 poetry-of-meng-haoran",
+        "id": "urn:uuid:3d88c7b3-242e-5f01-ae51-db1603e9bfb4",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/kroll-paul_2021_poetry-of-meng-haoran.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/kroll-paul_2021_poetry-of-meng-haoran.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/kroll-paul_2021_poetry-of-meng-haoran",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ledi 1961 manual-of-insight",
+        "id": "urn:uuid:db0b8c9b-16bc-5e76-8f4f-ce96be49f134",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ledi_1961_manual-of-insight.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ledi_1961_manual-of-insight.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ledi_1961_manual-of-insight",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahaboowa-in-london",
+        "id": "urn:uuid:efcec5a4-e226-537f-a60e-bae4f2150f1a",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahaboowa-in-london.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahaboowa-in-london.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahaboowa-in-london",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahabua 1989 life-of-inner-quality",
+        "id": "urn:uuid:84679a55-a865-5088-ab88-5d4eccb1d115",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahabua_1989_life-of-inner-quality.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahabua_1989_life-of-inner-quality.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahabua_1989_life-of-inner-quality",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahabua 2003 wisdom-develops-samadhi",
+        "id": "urn:uuid:ace76a2d-f007-534d-8d34-e27b7d213c9b",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahabua_2003_wisdom-develops-samadhi.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahabua_2003_wisdom-develops-samadhi.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahabua_2003_wisdom-develops-samadhi",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahabua 2005 arahattamagga-arahattaphala",
+        "id": "urn:uuid:a429403c-6bb5-5196-a245-576ad6f144c3",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahabua_2005_arahattamagga-arahattaphala.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahabua_2005_arahattamagga-arahattaphala.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahabua_2005_arahattamagga-arahattaphala",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahasi 1957 satipatthana-vipassana",
+        "id": "urn:uuid:0c425ec3-5764-5724-ac6b-7c8b6e6266f8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahasi_1957_satipatthana-vipassana.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahasi_1957_satipatthana-vipassana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahasi_1957_satipatthana-vipassana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahasi 1980 purpose-of-meditation",
+        "id": "urn:uuid:45daf7a2-effc-5c8f-8d73-58ee12628413",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahasi_1980_purpose-of-meditation.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahasi_1980_purpose-of-meditation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahasi_1980_purpose-of-meditation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mahasi 1995 world-buddhist-missionary-tour",
+        "id": "urn:uuid:13abb95b-35f9-57df-9195-b1b5123d8bd3",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mahasi_1995_world-buddhist-missionary-tour.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mahasi_1995_world-buddhist-missionary-tour.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mahasi_1995_world-buddhist-missionary-tour",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "maitreya-vidagama 1982 worlds-true-welfare",
+        "id": "urn:uuid:31a8313a-3ef5-5ee1-bf04-aae4107f3562",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/maitreya-vidagama_1982_worlds-true-welfare.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/maitreya-vidagama_1982_worlds-true-welfare.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/maitreya-vidagama_1982_worlds-true-welfare",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "maurice-david 1961 ones-own-good",
+        "id": "urn:uuid:945e472c-1b53-52d7-bbf5-9d84304dec1b",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/maurice-david_1961_ones-own-good.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/maurice-david_1961_ones-own-good.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/maurice-david_1961_ones-own-good",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mclean-john 2017 early-world-civilizations",
+        "id": "urn:uuid:9d610a60-26e8-51f6-8c1d-1058348599cd",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mclean-john_2017_early-world-civilizations.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mclean-john_2017_early-world-civilizations.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mclean-john_2017_early-world-civilizations",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "milarepa 1980 sixty-songs-of-milarepa",
+        "id": "urn:uuid:8718cc80-82ad-573a-82b1-e300dc9b8de2",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/milarepa_1980_sixty-songs-of-milarepa.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/milarepa_1980_sixty-songs-of-milarepa.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/milarepa_1980_sixty-songs-of-milarepa",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "mills-laurence 1968 practical-advice-for-meditators",
+        "id": "urn:uuid:0783a57a-a444-5eb4-bf12-d656c2cfa591",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/mills-laurence_1968_practical-advice-for-meditators.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/mills-laurence_1968_practical-advice-for-meditators.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/mills-laurence_1968_practical-advice-for-meditators",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "narada 1959 everymans-ethics",
+        "id": "urn:uuid:19c2a25e-0846-5968-b154-eebc9fa9ec9c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/narada_1959_everymans-ethics.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/narada_1959_everymans-ethics.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/narada_1959_everymans-ethics",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nidanakatha",
+        "id": "urn:uuid:91bb57c8-0363-5e58-805a-f2d544b27eb1",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nidanakatha.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nidanakatha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nidanakatha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli-bodhi 2018 mn-selections",
+        "id": "urn:uuid:2b48ce74-2fd5-5959-ae31-bff61f6242d9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli-bodhi_2018_mn-selections.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli-bodhi_2018_mn-selections.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli-bodhi_2018_mn-selections",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1963 pathways-of-buddhist-thought-four-essays",
+        "id": "urn:uuid:189b09b4-deac-5502-ad97-6189f06493d3",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1963_pathways-of-buddhist-thought-four-essays.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1963_pathways-of-buddhist-thought-four-essays.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1963_pathways-of-buddhist-thought-four-essays",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1967 ratthapala-sutta",
+        "id": "urn:uuid:8e518fd6-df2f-5c1d-933f-e33f58f75f14",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1967_ratthapala-sutta.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1967_ratthapala-sutta.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1967_ratthapala-sutta",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1977 buddhas-words-on-kamma",
+        "id": "urn:uuid:5b73e121-cc23-5ebd-949a-6151bb42dee9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1977_buddhas-words-on-kamma.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1977_buddhas-words-on-kamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1977_buddhas-words-on-kamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1979 exposition-of-nonconflict",
+        "id": "urn:uuid:01ac8c48-6529-5abd-95f4-ae678b26c912",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1979_exposition-of-nonconflict.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1979_exposition-of-nonconflict.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1979_exposition-of-nonconflict",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1986 the-discourse-on-right-view",
+        "id": "urn:uuid:4ff263bd-003a-5971-b4bb-81944dccb2c8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1986_the-discourse-on-right-view.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1986_the-discourse-on-right-view.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1986_the-discourse-on-right-view",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1994 lions-roar",
+        "id": "urn:uuid:8a3de544-8990-5168-a35c-28025b173882",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1994_lions-roar.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1994_lions-roar.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1994_lions-roar",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanamoli 1999 in-his-own-words",
+        "id": "urn:uuid:0a368e37-c904-50ab-bd59-f9f38aa57b58",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanamoli_1999_in-his-own-words.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanamoli_1999_in-his-own-words.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanamoli_1999_in-his-own-words",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanananda 1983 sn-anthology",
+        "id": "urn:uuid:1218f386-c02e-5580-9f31-9e7d2a4b70aa",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanananda_1983_sn-anthology.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanananda_1983_sn-anthology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanananda_1983_sn-anthology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1949 abhidharma-studies",
+        "id": "urn:uuid:3321e9d3-f58c-5266-9d58-1fa801bb279e",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1949_abhidharma-studies.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1949_abhidharma-studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1949_abhidharma-studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1959 anatta-nibbana",
+        "id": "urn:uuid:f65a4fb2-d796-56ed-aac2-ecf9e2b07a70",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1959_anatta-nibbana.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1959_anatta-nibbana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1959_anatta-nibbana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1963 cloth-and-effacement-suttas",
+        "id": "urn:uuid:3720876a-1a25-5f30-ba58-5c0f0fe3cdb3",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1963_cloth-and-effacement-suttas.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1963_cloth-and-effacement-suttas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1963_cloth-and-effacement-suttas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1963 discourse-on-the-snake-simile",
+        "id": "urn:uuid:44a3f1b5-d584-5b17-8d6e-3178b2d85613",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1963_discourse-on-the-snake-simile.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1963_discourse-on-the-snake-simile.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1963_discourse-on-the-snake-simile",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1975 kamma-and-its-fruit",
+        "id": "urn:uuid:10c2f958-c661-5bfb-8672-6499e31b4483",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1975_kamma-and-its-fruit.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1975_kamma-and-its-fruit.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1975_kamma-and-its-fruit",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "nyanaponika 1977 worn-out-skin",
+        "id": "urn:uuid:d1152b87-d273-5abf-9a54-6bba1aa11618",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/nyanaponika_1977_worn-out-skin.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/nyanaponika_1977_worn-out-skin.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/nyanaponika_1977_worn-out-skin",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ottama-ashin 1998 message-in-samsara",
+        "id": "urn:uuid:252a137e-21a2-5f88-9555-b28616aa5144",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ottama-ashin_1998_message-in-samsara.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ottama-ashin_1998_message-in-samsara.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ottama-ashin_1998_message-in-samsara",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "pasanno-amaro 2009 island",
+        "id": "urn:uuid:ee24e9b8-4681-5464-92bd-2490ad996c2f",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/pasanno-amaro_2009_island.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/pasanno-amaro_2009_island.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/pasanno-amaro_2009_island",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "pasanno 2007 dhamma-compass",
+        "id": "urn:uuid:59806a78-12a7-530d-baa1-de3eca2a6ff0",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/pasanno_2007_dhamma-compass.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/pasanno_2007_dhamma-compass.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/pasanno_2007_dhamma-compass",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "patthana.paccayuddesaniddesa",
+        "id": "urn:uuid:83e08ab1-d237-5a7e-83c4-1adbb8cb4005",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/patthana.paccayuddesaniddesa.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/patthana.paccayuddesaniddesa.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/patthana.paccayuddesaniddesa",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ped",
+        "id": "urn:uuid:a06cf286-d66b-5810-950e-a4c3f2d2c694",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/ped.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/ped.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/ped",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "pli-tv",
+        "id": "urn:uuid:93e52f1d-e070-53e2-a2e8-56f914249f72",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/pli-tv.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/pli-tv.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/pli-tv",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "poepsel-mark 2017 media-society-culture-you",
+        "id": "urn:uuid:6c6b7b5d-7cd4-5106-a279-ceb8c6ee8c43",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/poepsel-mark_2017_media-society-culture-you.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/poepsel-mark_2017_media-society-culture-you.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/poepsel-mark_2017_media-society-culture-you",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "popova 2019 sexual-consent",
+        "id": "urn:uuid:c36a8fad-6f48-5989-bdc3-96196cbf7323",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/popova_2019_sexual-consent.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/popova_2019_sexual-consent.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/popova_2019_sexual-consent",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "rajapakse-vijitha 2000 therigatha-revaluation",
+        "id": "urn:uuid:0334c6c5-edd3-5737-bdf7-9771fdb53811",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/rajapakse-vijitha_2000_therigatha-revaluation.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/rajapakse-vijitha_2000_therigatha-revaluation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/rajapakse-vijitha_2000_therigatha-revaluation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sheng-yen 1996 meaning-of-life",
+        "id": "urn:uuid:f4e4ac7b-0e68-5a7c-bf43-12dbb36b78b6",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sheng-yen_1996_meaning-of-life.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sheng-yen_1996_meaning-of-life.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sheng-yen_1996_meaning-of-life",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sheng-yen 2005 chan-practice-and-faith",
+        "id": "urn:uuid:61900461-eda2-5750-b8f5-4a3f8cb95893",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sheng-yen_2005_chan-practice-and-faith.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sheng-yen_2005_chan-practice-and-faith.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sheng-yen_2005_chan-practice-and-faith",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sheng-yen 2007 why-take-refuge",
+        "id": "urn:uuid:c2f06f6f-2524-5d4d-894f-a1fd526c780a",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sheng-yen_2007_why-take-refuge.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sheng-yen_2007_why-take-refuge.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sheng-yen_2007_why-take-refuge",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sheng-yen 2009 buddha-mind-universe-and-awakening",
+        "id": "urn:uuid:64b266e3-27cc-556a-8c24-9454ed461201",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sheng-yen_2009_buddha-mind-universe-and-awakening.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sheng-yen_2009_buddha-mind-universe-and-awakening.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sheng-yen_2009_buddha-mind-universe-and-awakening",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "shengyen 2005 bodhisattva-precepts",
+        "id": "urn:uuid:e7a2371b-8708-5472-8728-1dd03ff30eda",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/shengyen_2005_bodhisattva-precepts.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/shengyen_2005_bodhisattva-precepts.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/shengyen_2005_bodhisattva-precepts",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "soma-thera 1959 kalama-sutta-free-inquiry",
+        "id": "urn:uuid:0523e486-2ca1-5a27-9631-88eca8878c3e",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/soma-thera_1959_kalama-sutta-free-inquiry.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/soma-thera_1959_kalama-sutta-free-inquiry.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/soma-thera_1959_kalama-sutta-free-inquiry",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "soma 2022 verses-of-the-elder-bhikkhunis",
+        "id": "urn:uuid:2fcb85ae-6263-56f2-ba48-06e454b8132c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/soma_2022_verses-of-the-elder-bhikkhunis.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/soma_2022_verses-of-the-elder-bhikkhunis.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/soma_2022_verses-of-the-elder-bhikkhunis",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "steyerl-hito 2017 duty-free-art",
+        "id": "urn:uuid:eb893856-e86a-5059-a1de-7536e9c2879d",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/steyerl-hito_2017_duty-free-art.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/steyerl-hito_2017_duty-free-art.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/steyerl-hito_2017_duty-free-art",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "story-francis 1964 place-of-animals-in-buddhism",
+        "id": "urn:uuid:e98a6c20-83d5-5108-8442-e7d6a414bb22",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/story-francis_1964_place-of-animals-in-buddhism.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/story-francis_1964_place-of-animals-in-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/story-francis_1964_place-of-animals-in-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sucitto 2014 samadhi-is-pure-enjoyment",
+        "id": "urn:uuid:78aca62a-5188-55fe-b147-61ee512a06c9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sucitto_2014_samadhi-is-pure-enjoyment.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sucitto_2014_samadhi-is-pure-enjoyment.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sucitto_2014_samadhi-is-pure-enjoyment",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sujato 2007 sects-and-sectarianism",
+        "id": "urn:uuid:50581403-38c2-5c46-80b7-436091a22022",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sujato_2007_sects-and-sectarianism.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sujato_2007_sects-and-sectarianism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sujato_2007_sects-and-sectarianism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "sumedho 1994 the-four-noble-truths",
+        "id": "urn:uuid:76423609-6c95-54db-8e89-94766bf57f5a",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/sumedho_1994_the-four-noble-truths.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/sumedho_1994_the-four-noble-truths.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/sumedho_1994_the-four-noble-truths",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "t0945",
+        "id": "urn:uuid:905e0b43-8bc1-583c-b5ae-f1f67fd23bc6",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/t0945.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/t0945.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/t0945",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "texthack 2018 media-studies",
+        "id": "urn:uuid:f0353ed5-c339-5797-9d7d-436373da3f01",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/texthack_2018_media-studies.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/texthack_2018_media-studies.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/texthack_2018_media-studies",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "tha-ap392+cmy",
+        "id": "urn:uuid:8d8ee4f2-4911-59c6-9bce-787e96ad0160",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/tha-ap392%2Bcmy.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/tha-ap392%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/tha-ap392%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "the-buddhist-layman",
+        "id": "urn:uuid:bed65844-4408-5a41-9e93-894e2b76fafa",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/the-buddhist-layman.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/the-buddhist-layman.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/the-buddhist-layman",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "tnh 1975 miracle-of-mindfulness",
+        "id": "urn:uuid:e7018a39-1fdc-5ea4-9d9b-ca6193e8eac5",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/tnh_1975_miracle-of-mindfulness.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/tnh_1975_miracle-of-mindfulness.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/tnh_1975_miracle-of-mindfulness",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "toh94",
+        "id": "urn:uuid:dcee8172-d528-5fde-8bcb-709bb75f9446",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/toh94.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/toh94.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/toh94",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "totman-conrad 1985 japans-modern-forests",
+        "id": "urn:uuid:6072af8a-548f-5a50-aca3-8b93b6ee98f8",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/totman-conrad_1985_japans-modern-forests.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/totman-conrad_1985_japans-modern-forests.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/totman-conrad_1985_japans-modern-forests",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "u-chan-htoon 1962 buddhism-and-the-age-of-science",
+        "id": "urn:uuid:1b8b882e-5d96-502f-82fb-8c4c5f7a2e4c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/u-chan-htoon_1962_buddhism-and-the-age-of-science.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/u-chan-htoon_1962_buddhism-and-the-age-of-science.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/u-chan-htoon_1962_buddhism-and-the-age-of-science",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "vajira-story 1964 last-days",
+        "id": "urn:uuid:454c93db-bfc6-5934-8e32-b9c79e65f1fa",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/vajira-story_1964_last-days.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/vajira-story_1964_last-days.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/vajira-story_1964_last-days",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "vb06",
+        "id": "urn:uuid:1ff4a9e8-0e81-5837-92e6-e443f408b476",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/vb06.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/vb06.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/vb06",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "vb07",
+        "id": "urn:uuid:5394d0cc-bb4c-52ee-86b6-76cced8a318f",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/vb07.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/vb07.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/vb07",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "walshe 1975 buddhism-and-sex",
+        "id": "urn:uuid:d4112c42-e75b-5902-8da1-21b05c4ba9a9",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/walshe_1975_buddhism-and-sex.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/walshe_1975_buddhism-and-sex.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/walshe_1975_buddhism-and-sex",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "walshe 1984 sn-anthology",
+        "id": "urn:uuid:db76fc74-146a-5363-8b96-9ffe20dab784",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/walshe_1984_sn-anthology.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/walshe_1984_sn-anthology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/walshe_1984_sn-anthology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wesch-m 2018 art-of-being-human",
+        "id": "urn:uuid:4be49be9-3834-5105-8f35-fb155975031c",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/wesch-m_2018_art-of-being-human.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/wesch-m_2018_art-of-being-human.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/wesch-m_2018_art-of-being-human",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2009 how-to-meditate",
+        "id": "urn:uuid:aed0c4cc-a187-5310-a3e6-58182ae6b115",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/yuttadhammo_2009_how-to-meditate.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/yuttadhammo_2009_how-to-meditate.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/yuttadhammo_2009_how-to-meditate",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2016 htm2",
+        "id": "urn:uuid:1ab03fed-911a-57d9-a63c-7c2211372157",
+        "modified": "2026-11-15T12:05:13Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/yuttadhammo_2016_htm2.epub",
+          "type": "application/epub+zip"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallepubs/zh/yuttadhammo_2016_htm2.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallepubs/zh/yuttadhammo_2016_htm2",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

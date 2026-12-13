@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "title": "Books 专著",
+    "id": "urn:uuid:49b0a0a3-8e58-5dae-9d62-759e738cf4eb",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://192.168.4.32:8081/opds/books.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "Anālayo - Meditator Life of the Buddha (2017)",
+        "id": "urn:uuid:161772ba-3cdb-5d39-9eb1-7fb0faac5809",
+        "modified": "2026-11-16T12:21:09Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/An%C4%81layo%20-%20Meditator%20Life%20of%20the%20Buddha%20%282017%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Bronkhorst - Greater Magadha (2007)",
+        "id": "urn:uuid:9c700b9e-b169-5115-aa91-61942d90dfaa",
+        "modified": "2026-11-16T12:21:09Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Bronkhorst%20-%20Greater%20Magadha%20%282007%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Dhammananda - What Buddhists Believe (2002)",
+        "id": "urn:uuid:63c5da39-f01d-5101-a5e0-8ed4354ac397",
+        "modified": "2026-11-16T12:21:10Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Dhammananda%20-%20What%20Buddhists%20Believe%20%282002%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Frauwallner - The Earliest Vinaya (1956)",
+        "id": "urn:uuid:a719eafa-1161-5ed2-9cb7-4150218cd205",
+        "modified": "2026-11-16T12:21:10Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Frauwallner%20-%20The%20Earliest%20Vinaya%20%281956%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Gombrich - How Buddhism Began (2006)",
+        "id": "urn:uuid:81fa4d6f-0561-5288-a616-ccc4b6af4adb",
+        "modified": "2026-11-16T12:21:10Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Gombrich%20-%20How%20Buddhism%20Began%20%282006%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Gombrich - Theravāda Buddhism (2006)",
+        "id": "urn:uuid:7445841c-df13-5d23-867c-fe8c20a4fda0",
+        "modified": "2026-11-16T12:21:11Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Gombrich%20-%20Therav%C4%81da%20Buddhism%20%282006%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Gombrich - What the Buddha Thought (2009)",
+        "id": "urn:uuid:d38f81c0-e7e4-5de9-95ce-2c497639ea65",
+        "modified": "2026-11-16T12:21:11Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Gombrich%20-%20What%20the%20Buddha%20Thought%20%282009%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Norman - A philological approach to Buddhism (1997)",
+        "id": "urn:uuid:6b796cdb-8ce9-5520-9cfb-03aa89b111f2",
+        "modified": "2026-11-16T12:21:11Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Norman%20-%20A%20philological%20approach%20to%20Buddhism%20%281997%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "Norman - Pali Literature (1983)",
+        "id": "urn:uuid:1a07d078-312e-5dde-b8d1-4c5496beb9d8",
+        "modified": "2026-11-16T12:21:12Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/ebooks/Books/Norman%20-%20Pali%20Literature%20%281983%29.md",
+          "type": "text/markdown"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

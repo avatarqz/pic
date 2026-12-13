@@ -1,0 +1,833 @@
+{
+  "metadata": {
+    "title": "smallpdfs 论文",
+    "id": "urn:uuid:61b2b4e3-e401-5a44-b734-c6aa0c719929",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://192.168.4.32:8081/opds/smallpdfs-4.json",
+      "type": "application/opds+json"
+    },
+    {
+      "rel": "prev",
+      "href": "http://192.168.4.32:8081/opds/smallpdfs-3.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "wenz 1983 ecology-morality",
+        "id": "urn:uuid:c4a20409-df3e-57d0-addd-36cbfa1e82a7",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wenz_1983_ecology-morality.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wenz_1983_ecology-morality.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wenz_1983_ecology-morality",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wesch-m 2018 art-of-being-human",
+        "id": "urn:uuid:30127444-f404-57d4-a93e-c9b3a0cc8889",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wesch-m_2018_art-of-being-human.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wesch-m_2018_art-of-being-human.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wesch-m_2018_art-of-being-human",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wijesekera 1943 yakkha",
+        "id": "urn:uuid:a521ca58-c90c-54c7-ae0f-60d730960010",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wijesekera_1943_yakkha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wijesekera_1943_yakkha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wijesekera_1943_yakkha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wijesekera 1960 peace",
+        "id": "urn:uuid:6d0cbb69-af76-5aac-ad30-df70b2c0cca8",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wijesekera_1960_peace.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wijesekera_1960_peace.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wijesekera_1960_peace",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wilderson-frank 2011 vengeance-of-vertigo",
+        "id": "urn:uuid:4933db37-2e11-521f-8fcf-ade0de8f37cc",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wilderson-frank_2011_vengeance-of-vertigo.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wilderson-frank_2011_vengeance-of-vertigo.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wilderson-frank_2011_vengeance-of-vertigo",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "williams-duncan-ryuken 2008 at-ease-in-btw",
+        "id": "urn:uuid:2900c9c2-45e5-5d98-bc33-faa8e3bba57e",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/williams-duncan-ryuken_2008_at-ease-in-btw.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/williams-duncan-ryuken_2008_at-ease-in-btw.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/williams-duncan-ryuken_2008_at-ease-in-btw",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wilson-et-al 2014 challenges-of-the-disengaged-mind",
+        "id": "urn:uuid:c6bd00d1-68a8-525c-8f23-bffa5a1c35df",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wilson-et-al_2014_challenges-of-the-disengaged-mind.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wilson-et-al_2014_challenges-of-the-disengaged-mind.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wilson-et-al_2014_challenges-of-the-disengaged-mind",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wilson-jeff 2012 all-beings-equally-embraced-by-amida",
+        "id": "urn:uuid:3c050cd8-0d4c-57f1-9989-f7be70f6534c",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wilson-jeff_2012_all-beings-equally-embraced-by-amida.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wilson-jeff_2012_all-beings-equally-embraced-by-amida.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wilson-jeff_2012_all-beings-equally-embraced-by-amida",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wilson-jeff 2022 pennies-from-the-pure-land",
+        "id": "urn:uuid:ca11df6f-0e7f-5dd6-b499-f98733852176",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wilson-jeff_2022_pennies-from-the-pure-land.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wilson-jeff_2022_pennies-from-the-pure-land.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wilson-jeff_2022_pennies-from-the-pure-land",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wohltjen-sophie-et-al 2021 eye-contact-marks-rise-and-fall-of",
+        "id": "urn:uuid:79379b49-acc6-5b47-aa6d-8df3cf60c6a9",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wohltjen-sophie-et-al_2021_eye-contact-marks-rise-and-fall-of.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wohltjen-sophie-et-al_2021_eye-contact-marks-rise-and-fall-of.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wohltjen-sophie-et-al_2021_eye-contact-marks-rise-and-fall-of",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wong-dorothy-c 2002 making-of-saint-images-of-xuanzang-in",
+        "id": "urn:uuid:3b4eb1de-db81-54fb-96f4-c88ace1c1900",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wong-dorothy-c_2002_making-of-saint-images-of-xuanzang-in.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wong-dorothy-c_2002_making-of-saint-images-of-xuanzang-in.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wong-dorothy-c_2002_making-of-saint-images-of-xuanzang-in",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wong-dorothy 2020 light-emitting-image-of-magadha-in-tang",
+        "id": "urn:uuid:abaeac4d-7c7e-58ca-94b3-0dcb877a4698",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wong-dorothy_2020_light-emitting-image-of-magadha-in-tang.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wong-dorothy_2020_light-emitting-image-of-magadha-in-tang.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wong-dorothy_2020_light-emitting-image-of-magadha-in-tang",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wongpakaran-nahathai-et-al 2022 moderating-role-of-observing-five",
+        "id": "urn:uuid:5ebbb02d-5be2-5ab7-ae63-d3c6bfb9aad5",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wongpakaran-nahathai-et-al_2022_moderating-role-of-observing-five.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wongpakaran-nahathai-et-al_2022_moderating-role-of-observing-five.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wongpakaran-nahathai-et-al_2022_moderating-role-of-observing-five",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "woodhouse-et-al 2015 religious-relationships-with-the-environment",
+        "id": "urn:uuid:9432341a-1458-51c2-8cdd-04a1f57fc920",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/woodhouse-et-al_2015_religious-relationships-with-the-environment.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/woodhouse-et-al_2015_religious-relationships-with-the-environment.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/woodhouse-et-al_2015_religious-relationships-with-the-environment",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "wynne 2020 vinaya-transformations",
+        "id": "urn:uuid:373413b2-2048-5f81-aa46-cee0abc92d58",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/wynne_2020_vinaya-transformations.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/wynne_2020_vinaya-transformations.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/wynne_2020_vinaya-transformations",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "xu-chi-et-al 2020 future-of-human-climate-niche",
+        "id": "urn:uuid:81336525-3151-5b00-87f6-dedc3277bb11",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/xu-chi-et-al_2020_future-of-human-climate-niche.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/xu-chi-et-al_2020_future-of-human-climate-niche.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/xu-chi-et-al_2020_future-of-human-climate-niche",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "xu-jian-et-al 2009 symbolic-gestures-and-spoken-language",
+        "id": "urn:uuid:a52d78c3-600b-55ed-973b-9bac88a99f45",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/xu-jian-et-al_2009_symbolic-gestures-and-spoken-language.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/xu-jian-et-al_2009_symbolic-gestures-and-spoken-language.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/xu-jian-et-al_2009_symbolic-gestures-and-spoken-language",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yan 1994 what-did-the-buddha-teach",
+        "id": "urn:uuid:1fdb246a-a5c1-5206-8e9e-70f31bc45084",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yan_1994_what-did-the-buddha-teach.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yan_1994_what-did-the-buddha-teach.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yan_1994_what-did-the-buddha-teach",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yashuv-talia-et-al 2024 12000-year-old-spindle-whorls",
+        "id": "urn:uuid:7edf1b03-cb3a-5c89-9483-b6657391e2eb",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yashuv-talia-et-al_2024_12000-year-old-spindle-whorls.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yashuv-talia-et-al_2024_12000-year-old-spindle-whorls.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yashuv-talia-et-al_2024_12000-year-old-spindle-whorls",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2009 how-to-meditate",
+        "id": "urn:uuid:622d9a7c-feaa-5b5c-825e-cc17e3e1f1c2",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yuttadhammo_2009_how-to-meditate.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yuttadhammo_2009_how-to-meditate.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yuttadhammo_2009_how-to-meditate",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2012 practical-origination",
+        "id": "urn:uuid:ca379e4d-628e-5def-9828-5f6e22b7cb99",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yuttadhammo_2012_practical-origination.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yuttadhammo_2012_practical-origination.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yuttadhammo_2012_practical-origination",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2013 frequently-asked-meditation-questions",
+        "id": "urn:uuid:75343a0d-2a30-5d6d-b1eb-1a0e9171eaaf",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yuttadhammo_2013_frequently-asked-meditation-questions.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yuttadhammo_2013_frequently-asked-meditation-questions.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yuttadhammo_2013_frequently-asked-meditation-questions",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "yuttadhammo 2016 htm2",
+        "id": "urn:uuid:6a971c55-ed72-5eb6-afd0-68159d96dc9b",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/yuttadhammo_2016_htm2.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/yuttadhammo_2016_htm2.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/yuttadhammo_2016_htm2",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zangpo-tokme 2006 practices-of-all-bodhisattvas",
+        "id": "urn:uuid:4b78bb83-6918-5b68-a4f9-5c1a1286a80e",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zangpo-tokme_2006_practices-of-all-bodhisattvas.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zangpo-tokme_2006_practices-of-all-bodhisattvas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zangpo-tokme_2006_practices-of-all-bodhisattvas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zenkar 2008 bodhicaryavatara-overview",
+        "id": "urn:uuid:f891e785-5fd0-54b8-b484-9dad2c47dab7",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zenkar_2008_bodhicaryavatara-overview.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zenkar_2008_bodhicaryavatara-overview.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zenkar_2008_bodhicaryavatara-overview",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zhai-yilun 2025 nature-of-chan-ethics",
+        "id": "urn:uuid:c5207ce7-b066-56f9-8d6f-f43fc90f4594",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zhai-yilun_2025_nature-of-chan-ethics.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zhai-yilun_2025_nature-of-chan-ethics.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zhai-yilun_2025_nature-of-chan-ethics",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zhang-jia-ru-zhang-jia-ru 2024 wild-fox-chan",
+        "id": "urn:uuid:34a1dfca-03d3-5ac4-8c6c-dabc2ae571ad",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zhang-jia-ru-zhang-jia-ru_2024_wild-fox-chan.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zhang-jia-ru-zhang-jia-ru_2024_wild-fox-chan.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zhang-jia-ru-zhang-jia-ru_2024_wild-fox-chan",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zhang 2020 twelve-and-a-half-crippled-verses",
+        "id": "urn:uuid:a4de3ebc-40bc-5fb7-a6e7-9b7327c5e658",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zhang_2020_twelve-and-a-half-crippled-verses.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zhang_2020_twelve-and-a-half-crippled-verses.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zhang_2020_twelve-and-a-half-crippled-verses",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "zwilling 1978 vyasa-kasisundari",
+        "id": "urn:uuid:0e27bbd0-2c39-5366-ad69-e26a71b8a6cc",
+        "modified": "2026-11-15T02:00:07Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zwilling_1978_vyasa-kasisundari.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "http://192.168.4.32:8081/smallpdfs/zh/zwilling_1978_vyasa-kasisundari.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "http://192.168.4.32:8081/#/smallpdfs/zh/zwilling_1978_vyasa-kasisundari",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

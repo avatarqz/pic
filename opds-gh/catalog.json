@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "title": "pic-site 电子书 total",
+    "id": "urn:uuid:bc13651b-eee8-533e-9b1a-2bad8d68d694",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/catalog.json",
+      "type": "application/opds+json"
+    },
+    {
+      "rel": "start",
+      "href": "https://avatarqz.github.io/pic/opds-gh/catalog.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "navigation": [
+    {
+      "title": "电子书库（根目录）（94）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/ebooks.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "论文译文 Articles（75）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/articles.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "水野弘元论文集（24）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/mizuno.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "梵文与佛学文献（47）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/sanskrit.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "AbhK 阿毗达磨（11）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/abhkk.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "Books 专著（9）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/books.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "khandhaka 犍度（15）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/khandhaka.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "vibhasa 毗婆沙（17）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/vibhasa.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "smallpdfs 论文（629）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/smallpdfs.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "smallepubs 电子书（147）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/smallepubs.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "mediumfiles 书籍（13）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/mediumfiles.json",
+      "type": "application/opds+json"
+    },
+    {
+      "title": "Anālayo 研究资料库（60）",
+      "href": "https://avatarqz.github.io/pic/opds-gh/analayo.json",
+      "type": "application/opds+json"
+    }
+  ]
+}

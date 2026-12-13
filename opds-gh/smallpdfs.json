@@ -1,0 +1,5621 @@
+{
+  "metadata": {
+    "title": "smallpdfs 论文",
+    "id": "urn:uuid:61b2b4e3-e401-5a44-b734-c6aa0c719929",
+    "modified": "2026-12-06T00:45:03Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://avatarqz.github.io/pic/opds-gh/smallpdfs.json",
+      "type": "application/opds+json"
+    },
+    {
+      "rel": "next",
+      "href": "https://avatarqz.github.io/pic/opds-gh/smallpdfs-2.json",
+      "type": "application/opds+json"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "title": "abeysekara-ananda 1999 politics-of-higher-ordination",
+        "id": "urn:uuid:ac768064-135c-5d24-b3ce-47f7b804c3df",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/abeysekara-ananda_1999_politics-of-higher-ordination.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/abeysekara-ananda_1999_politics-of-higher-ordination.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/abeysekara-ananda_1999_politics-of-higher-ordination",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "adam-enid-l 2000 buddhist-women-in-australia",
+        "id": "urn:uuid:7fc1a679-86de-5edc-b680-a3f18ac64317",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/adam-enid-l_2000_buddhist-women-in-australia.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/adam-enid-l_2000_buddhist-women-in-australia.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/adam-enid-l_2000_buddhist-women-in-australia",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "akbar-shreenath 2023 high-fiber-diet",
+        "id": "urn:uuid:637caa30-ebe4-5ca4-a524-440c345fbea3",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/akbar-shreenath_2023_high-fiber-diet.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/akbar-shreenath_2023_high-fiber-diet.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/akbar-shreenath_2023_high-fiber-diet",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "alastair-henry 2017 beautifully-moral",
+        "id": "urn:uuid:1066f05a-c696-5d3d-b811-4904f9bf59f5",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/alastair-henry_2017_beautifully-moral.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/alastair-henry_2017_beautifully-moral.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/alastair-henry_2017_beautifully-moral",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "albahari-miri 2014 insight-knowledge-of-no-self-in-buddhism",
+        "id": "urn:uuid:3c1ce028-bc27-51e9-b910-6b58ab5eab65",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/albahari-miri_2014_insight-knowledge-of-no-self-in-buddhism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/albahari-miri_2014_insight-knowledge-of-no-self-in-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/albahari-miri_2014_insight-knowledge-of-no-self-in-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "albright-thomas 2015 perceiving",
+        "id": "urn:uuid:ad36331f-b927-57cb-9bd1-4a0b6fbd9546",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/albright-thomas_2015_perceiving.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/albright-thomas_2015_perceiving.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/albright-thomas_2015_perceiving",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "allen-chris 2020 balance-of-personality",
+        "id": "urn:uuid:71bc4837-323e-50a3-956c-5f30a4df3b19",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/allen-chris_2020_balance-of-personality.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/allen-chris_2020_balance-of-personality.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/allen-chris_2020_balance-of-personality",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "amaro 1984 tudong",
+        "id": "urn:uuid:ac3a1cce-124a-57bc-81f1-9656d207d131",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/amaro_1984_tudong.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/amaro_1984_tudong.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/amaro_1984_tudong",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "amaro 2003 small-boat-great-mountain",
+        "id": "urn:uuid:2971a283-9c5a-5b81-93ce-4bae491ea68c",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/amaro_2003_small-boat-great-mountain.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/amaro_2003_small-boat-great-mountain.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/amaro_2003_small-boat-great-mountain",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "an.005.167",
+        "id": "urn:uuid:582ad3f8-e4ad-53c8-9cf9-3e5bb2070e6c",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/an.005.167.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/an.005.167.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/an.005.167",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "analayo 2020 centrality-of-mindfulness-related",
+        "id": "urn:uuid:1acadd35-95fe-5f32-922f-0e2274af9533",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/analayo_2020_centrality-of-mindfulness-related.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/analayo_2020_centrality-of-mindfulness-related.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/analayo_2020_centrality-of-mindfulness-related",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "analayo 2025 meeting-buddhas-now",
+        "id": "urn:uuid:eed1bb0e-5f31-5619-b5b2-7310ea3c9d6c",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/analayo_2025_meeting-buddhas-now.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/analayo_2025_meeting-buddhas-now.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/analayo_2025_meeting-buddhas-now",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2008 exalted-utterances",
+        "id": "urn:uuid:d3221030-5237-52ca-9f99-b4eee03be32b",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2008_exalted-utterances.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2008_exalted-utterances.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2008_exalted-utterances",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2011 abhidhammamatika",
+        "id": "urn:uuid:3291871f-bdb6-5045-b3d7-ea544ad00d27",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2011_abhidhammamatika.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2011_abhidhammamatika.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2011_abhidhammamatika",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2012 maps-of-ancient-india",
+        "id": "urn:uuid:6517b2c5-400b-50de-862c-9c4fdf33de4f",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2012_maps-of-ancient-india.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2012_maps-of-ancient-india.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2012_maps-of-ancient-india",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2014 gotamisuttani",
+        "id": "urn:uuid:d97b06f9-9245-5b09-af22-756384229e70",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2014_gotamisuttani.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2014_gotamisuttani.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2014_gotamisuttani",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2015 foremost-nuns",
+        "id": "urn:uuid:cea3f9f6-8cd7-5639-94e5-372dc702925e",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2015_foremost-nuns.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2015_foremost-nuns.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2015_foremost-nuns",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2016 thai-chanting",
+        "id": "urn:uuid:af7bcc96-61ad-5788-88fd-33ffeeffabd8",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2016_thai-chanting.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2016_thai-chanting.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2016_thai-chanting",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2020 karma-vibanga-reliefs-at-borobudur",
+        "id": "urn:uuid:de6ad5e9-b700-502d-b24f-ac58c394a876",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2020_karma-vibanga-reliefs-at-borobudur.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2020_karma-vibanga-reliefs-at-borobudur.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2020_karma-vibanga-reliefs-at-borobudur",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2021 ja1+cmy",
+        "id": "urn:uuid:77e14da1-75b3-50f6-846f-c15204034957",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2021_ja1%2Bcmy.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2021_ja1%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2021_ja1%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2022 ja2+cmy",
+        "id": "urn:uuid:9e64906b-3b3c-55f8-a5f9-cf125efa1d77",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2022_ja2%2Bcmy.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2022_ja2%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2022_ja2%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2022 ja3+cmy",
+        "id": "urn:uuid:bb52eb96-76d8-5ad4-9b45-13e915ca8719",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2022_ja3%2Bcmy.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2022_ja3%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2022_ja3%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anandajoti 2023 ja+cmy",
+        "id": "urn:uuid:1219f875-2cab-5e7a-bae8-4ef31dbc7733",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anandajoti_2023_ja%2Bcmy.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anandajoti_2023_ja%2Bcmy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anandajoti_2023_ja%2Bcmy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "angell-jane 2007 women-in-brown",
+        "id": "urn:uuid:1046e44a-652b-572b-9afc-172c3de8800c",
+        "modified": "2026-11-15T02:00:02Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/angell-jane_2007_women-in-brown.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/angell-jane_2007_women-in-brown.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/angell-jane_2007_women-in-brown",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "anikin-andrey-et-al 2023 do-some-languages-sound-more-beautiful",
+        "id": "urn:uuid:28514b59-c47b-58c5-8c9a-e06b0ec745f2",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/anikin-andrey-et-al_2023_do-some-languages-sound-more-beautiful.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/anikin-andrey-et-al_2023_do-some-languages-sound-more-beautiful.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/anikin-andrey-et-al_2023_do-some-languages-sound-more-beautiful",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "appleton 2007 story-of-the-horse-king",
+        "id": "urn:uuid:e7f259ff-8bf3-56bd-bd08-de17fb911102",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/appleton_2007_story-of-the-horse-king.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/appleton_2007_story-of-the-horse-king.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/appleton_2007_story-of-the-horse-king",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "aryasura 2008 verses-on-buddhas-previous-lives",
+        "id": "urn:uuid:1e4290ca-5e89-56c0-920b-1e827cd74f4d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/aryasura_2008_verses-on-buddhas-previous-lives.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/aryasura_2008_verses-on-buddhas-previous-lives.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/aryasura_2008_verses-on-buddhas-previous-lives",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ashby-elizabeth 1965 our-reaction-to-dukkha",
+        "id": "urn:uuid:74265387-ad88-5ecb-8136-564a3bafe873",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/ashby-elizabeth_1965_our-reaction-to-dukkha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/ashby-elizabeth_1965_our-reaction-to-dukkha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/ashby-elizabeth_1965_our-reaction-to-dukkha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "atir-stav-et-al 2022 talking-with-strangers-surprisingly",
+        "id": "urn:uuid:7062a2ac-21aa-520b-9d04-c730af0f8692",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/atir-stav-et-al_2022_talking-with-strangers-surprisingly.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/atir-stav-et-al_2022_talking-with-strangers-surprisingly.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/atir-stav-et-al_2022_talking-with-strangers-surprisingly",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "atisha 2008 bodhisattvamanyavali",
+        "id": "urn:uuid:6804d9d7-6919-535c-b76a-3f872a23dd01",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/atisha_2008_bodhisattvamanyavali.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/atisha_2008_bodhisattvamanyavali.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/atisha_2008_bodhisattvamanyavali",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "attwood-j-s 2017 form-not-emptiness-enigma-at-heart-of",
+        "id": "urn:uuid:6af706b9-2235-5dad-9b85-dc03a81f9731",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/attwood-j-s_2017_form-not-emptiness-enigma-at-heart-of.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/attwood-j-s_2017_form-not-emptiness-enigma-at-heart-of.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/attwood-j-s_2017_form-not-emptiness-enigma-at-heart-of",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "attwood-jayarava 2017 epithets-of-mantra-in-heart-sutra",
+        "id": "urn:uuid:bbd7814e-368b-5079-9f10-025aea1d65f7",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/attwood-jayarava_2017_epithets-of-mantra-in-heart-sutra.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/attwood-jayarava_2017_epithets-of-mantra-in-heart-sutra.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/attwood-jayarava_2017_epithets-of-mantra-in-heart-sutra",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "balietti-stefano-et-al 2021 reducing-opinion-polarization-effects-of",
+        "id": "urn:uuid:611b9858-87e6-57a4-a079-e7e828672487",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/balietti-stefano-et-al_2021_reducing-opinion-polarization-effects-of.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/balietti-stefano-et-al_2021_reducing-opinion-polarization-effects-of.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/balietti-stefano-et-al_2021_reducing-opinion-polarization-effects-of",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bao-jiemin 2017 not-simple-temple-food",
+        "id": "urn:uuid:cf7afcda-c430-59d6-bf31-ac19ae2e16fa",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bao-jiemin_2017_not-simple-temple-food.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bao-jiemin_2017_not-simple-temple-food.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bao-jiemin_2017_not-simple-temple-food",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bao-willis 2022 appropriation-of-buddha",
+        "id": "urn:uuid:5b942d52-7e5b-5e60-b5ff-19d02d86b0a6",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bao-willis_2022_appropriation-of-buddha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bao-willis_2022_appropriation-of-buddha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bao-willis_2022_appropriation-of-buddha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "baragwanath-kathryn-et-al 2023 collective-property-rights-lead-to",
+        "id": "urn:uuid:a33e4827-7113-598e-9909-8de3797d21b8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/baragwanath-kathryn-et-al_2023_collective-property-rights-lead-to.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/baragwanath-kathryn-et-al_2023_collective-property-rights-lead-to.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/baragwanath-kathryn-et-al_2023_collective-property-rights-lead-to",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "barua-dipen 2021 concept-of-bhavannga-citta-in-theravada-buddhism",
+        "id": "urn:uuid:af98db11-8154-54ef-9d08-4575d99571e6",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/barua-dipen_2021_concept-of-bhavannga-citta-in-theravada-buddhism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/barua-dipen_2021_concept-of-bhavannga-citta-in-theravada-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/barua-dipen_2021_concept-of-bhavannga-citta-in-theravada-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bausch-lauren 2018 kanva-brahmanas-and-buddhist-kosala",
+        "id": "urn:uuid:09788206-5dfa-508e-ad77-b4cd363ade56",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bausch-lauren_2018_kanva-brahmanas-and-buddhist-kosala.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bausch-lauren_2018_kanva-brahmanas-and-buddhist-kosala.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bausch-lauren_2018_kanva-brahmanas-and-buddhist-kosala",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bell-sandra 2000 being-creative-with-tradition",
+        "id": "urn:uuid:154679b4-5130-5cb5-b953-89f947a644e3",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bell-sandra_2000_being-creative-with-tradition.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bell-sandra_2000_being-creative-with-tradition.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bell-sandra_2000_being-creative-with-tradition",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bellani-luna-et-al 2024 political-fallout-of-air-pollution",
+        "id": "urn:uuid:e2e0ba65-0dad-5062-8d1b-cfb017089433",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bellani-luna-et-al_2024_political-fallout-of-air-pollution.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bellani-luna-et-al_2024_political-fallout-of-air-pollution.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bellani-luna-et-al_2024_political-fallout-of-air-pollution",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bing-xu-et-al 2024 homophily-selection-and-choice-in",
+        "id": "urn:uuid:572dfd6d-0930-506b-8f72-1de73133ac25",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bing-xu-et-al_2024_homophily-selection-and-choice-in.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bing-xu-et-al_2024_homophily-selection-and-choice-in.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bing-xu-et-al_2024_homophily-selection-and-choice-in",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bischoff-roger 1995 buddhism-in-myanmar",
+        "id": "urn:uuid:0c3188ef-a38a-5e72-b0b5-21e8c1f25fc0",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bischoff-roger_1995_buddhism-in-myanmar.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bischoff-roger_1995_buddhism-in-myanmar.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bischoff-roger_1995_buddhism-in-myanmar",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "blackburn-anne 1999 looking-for-vinaya",
+        "id": "urn:uuid:51e5518d-13de-59b3-8e59-a009dae5f4ce",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/blackburn-anne_1999_looking-for-vinaya.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/blackburn-anne_1999_looking-for-vinaya.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/blackburn-anne_1999_looking-for-vinaya",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "blasche-gerhard-et-al 2021 meditation-retreat-better-vacation",
+        "id": "urn:uuid:1c5dfd5c-8e3b-5c69-9abf-8725d4854df3",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/blasche-gerhard-et-al_2021_meditation-retreat-better-vacation.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/blasche-gerhard-et-al_2021_meditation-retreat-better-vacation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/blasche-gerhard-et-al_2021_meditation-retreat-better-vacation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bloom-a 2006 amida-buddha-ideal-of-universal-salvation",
+        "id": "urn:uuid:6c54baf9-aa28-5760-9216-04ef84759da4",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bloom-a_2006_amida-buddha-ideal-of-universal-salvation.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bloom-a_2006_amida-buddha-ideal-of-universal-salvation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bloom-a_2006_amida-buddha-ideal-of-universal-salvation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bloom-alfred 2008 kannon",
+        "id": "urn:uuid:50594042-6ed2-5e72-bb36-e881b97e7435",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bloom-alfred_2008_kannon.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bloom-alfred_2008_kannon.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bloom-alfred_2008_kannon",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bloom 1984 pure-land",
+        "id": "urn:uuid:f6dd6f6f-317c-5b24-9a1c-798b2564f435",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bloom_1984_pure-land.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bloom_1984_pure-land.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bloom_1984_pure-land",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi-et-al 1990 dana",
+        "id": "urn:uuid:83afbc56-fd42-5c58-bede-fc14e2312d1e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi-et-al_1990_dana.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi-et-al_1990_dana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi-et-al_1990_dana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1978 nourishing-the-roots",
+        "id": "urn:uuid:a07d4854-da3e-51ae-85e1-e612e8677cf1",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1978_nourishing-the-roots.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1978_nourishing-the-roots.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1978_nourishing-the-roots",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1980 transcendantal-arising",
+        "id": "urn:uuid:0d384227-8a8b-57b7-91c6-658e29ea4c8e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1980_transcendantal-arising.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1980_transcendantal-arising.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1980_transcendantal-arising",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1981 going-for-refuge-taking-precepts",
+        "id": "urn:uuid:901ee86c-3da3-5abf-aa01-e9abdd5b03ac",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1981_going-for-refuge-taking-precepts.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1981_going-for-refuge-taking-precepts.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1981_going-for-refuge-taking-precepts",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1984 noble-eightfold-path",
+        "id": "urn:uuid:5e8a4711-9ab9-59c6-91ea-e99ead669dff",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1984_noble-eightfold-path.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1984_noble-eightfold-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1984_noble-eightfold-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1993 anatta-as-ontology",
+        "id": "urn:uuid:ac8a089d-0b22-52a0-aae9-5b0cbf128c66",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1993_anatta-as-ontology.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1993_anatta-as-ontology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1993_anatta-as-ontology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 1999 buddha-and-his-dhamma",
+        "id": "urn:uuid:ebd965b8-9087-5375-b21e-a9ae4f258d9d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_1999_buddha-and-his-dhamma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_1999_buddha-and-his-dhamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_1999_buddha-and-his-dhamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 2000 facing-the-future",
+        "id": "urn:uuid:bf51bf5d-6fea-52aa-b9ee-1434da6e5be3",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_2000_facing-the-future.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_2000_facing-the-future.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_2000_facing-the-future",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bodhi 2019 an-thematic-guide",
+        "id": "urn:uuid:f469028d-6b3f-5721-9c51-d260ce1dc425",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bodhi_2019_an-thematic-guide.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bodhi_2019_an-thematic-guide.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bodhi_2019_an-thematic-guide",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bogoda-r 1994 simple-guide-to-life",
+        "id": "urn:uuid:ef767a94-61ab-5777-9167-606dbabc2943",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bogoda-r_1994_simple-guide-to-life.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bogoda-r_1994_simple-guide-to-life.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bogoda-r_1994_simple-guide-to-life",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "borg-charmaine-et-al 2012 feelings-of-disgust-and-sexual-arousal",
+        "id": "urn:uuid:3ad3ddee-dabb-504b-9837-7734db051b10",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/borg-charmaine-et-al_2012_feelings-of-disgust-and-sexual-arousal.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/borg-charmaine-et-al_2012_feelings-of-disgust-and-sexual-arousal.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/borg-charmaine-et-al_2012_feelings-of-disgust-and-sexual-arousal",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bowie-katherine 2025 beliefs-of-khruba-srivichai",
+        "id": "urn:uuid:ccd178c6-91e6-5486-9d6b-b4b5c32022a9",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bowie-katherine_2025_beliefs-of-khruba-srivichai.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bowie-katherine_2025_beliefs-of-khruba-srivichai.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bowie-katherine_2025_beliefs-of-khruba-srivichai",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "bowker 2022 angels-wont-help",
+        "id": "urn:uuid:0408defd-5f7e-5e50-8723-135bd62388c3",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/bowker_2022_angels-wont-help.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/bowker_2022_angels-wont-help.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/bowker_2022_angels-wont-help",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "braarvig-jens 1985 dharani-pratibhana",
+        "id": "urn:uuid:74ec9d53-e4c3-53d6-9676-15f995611ed6",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/braarvig-jens_1985_dharani-pratibhana.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/braarvig-jens_1985_dharani-pratibhana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/braarvig-jens_1985_dharani-pratibhana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brady-timothy-f-et-al 2008 visual-long-term-memory-has-massive-storage",
+        "id": "urn:uuid:5d5be155-e3d5-5f7e-9776-2fd022ecce0b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brady-timothy-f-et-al_2008_visual-long-term-memory-has-massive-storage.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brady-timothy-f-et-al_2008_visual-long-term-memory-has-massive-storage.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brady-timothy-f-et-al_2008_visual-long-term-memory-has-massive-storage",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brahm 2001 ending-of-things",
+        "id": "urn:uuid:332d97a0-3e73-5575-b1fd-b2b8e471bec1",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brahm_2001_ending-of-things.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brahm_2001_ending-of-things.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brahm_2001_ending-of-things",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brahm 2008 dealing-with-difficult-people",
+        "id": "urn:uuid:b4098725-174f-51a7-a0e7-97e6866440c7",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brahm_2008_dealing-with-difficult-people.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brahm_2008_dealing-with-difficult-people.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brahm_2008_dealing-with-difficult-people",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brahm 2017 basic-meditation-method",
+        "id": "urn:uuid:0ee8cd70-cc5e-5bd3-8e59-0ff6158ae595",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brahm_2017_basic-meditation-method.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brahm_2017_basic-meditation-method.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brahm_2017_basic-meditation-method",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brahm 2021 opening-up-to-kindfulness",
+        "id": "urn:uuid:e8bee3c4-b3eb-5b82-bc37-a9338c260940",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brahm_2021_opening-up-to-kindfulness.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brahm_2021_opening-up-to-kindfulness.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brahm_2021_opening-up-to-kindfulness",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brahmali 2009 what-the-nikayas-say-about-nibbana",
+        "id": "urn:uuid:b81d313c-c668-58b9-a4c0-679bdc7e1e54",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brahmali_2009_what-the-nikayas-say-about-nibbana.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brahmali_2009_what-the-nikayas-say-about-nibbana.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brahmali_2009_what-the-nikayas-say-about-nibbana",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brereton-bonnie-pacala 1992 phra-malai-legend-thai-buddhist-literature",
+        "id": "urn:uuid:f0f4408f-4e42-5247-8448-71da1dbb0d2d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brereton-bonnie-pacala_1992_phra-malai-legend-thai-buddhist-literature.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brereton-bonnie-pacala_1992_phra-malai-legend-thai-buddhist-literature.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brereton-bonnie-pacala_1992_phra-malai-legend-thai-buddhist-literature",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "brink-jack 2008 imagining-head-smashed-in",
+        "id": "urn:uuid:416aad12-f533-51e6-b452-31ee6e1fee5e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/brink-jack_2008_imagining-head-smashed-in.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/brink-jack_2008_imagining-head-smashed-in.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/brink-jack_2008_imagining-head-smashed-in",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhadasa 1968 buddhadhamma-for-students",
+        "id": "urn:uuid:46edb402-fbbd-5714-8946-6f7e8ad32d47",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddhadasa_1968_buddhadhamma-for-students.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddhadasa_1968_buddhadhamma-for-students.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddhadasa_1968_buddhadhamma-for-students",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhadasa 1969 no-religion",
+        "id": "urn:uuid:7c0887d7-516d-5f68-bcdf-e854f8adc4b4",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddhadasa_1969_no-religion.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddhadasa_1969_no-religion.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddhadasa_1969_no-religion",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhadasa 1983 where-is-suan-mokkh",
+        "id": "urn:uuid:0c3ddbb2-5c8f-599d-8765-062d48846221",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddhadasa_1983_where-is-suan-mokkh.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddhadasa_1983_where-is-suan-mokkh.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddhadasa_1983_where-is-suan-mokkh",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhaghosa 1956 vsm",
+        "id": "urn:uuid:6a96e846-aeca-52b6-8048-cebbce0adb50",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddhaghosa_1956_vsm.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddhaghosa_1956_vsm.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddhaghosa_1956_vsm",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddharakkhita 1959 dhammapada",
+        "id": "urn:uuid:f0be24b3-e852-564d-acf4-32778db85889",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddharakkhita_1959_dhammapada.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddharakkhita_1959_dhammapada.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddharakkhita_1959_dhammapada",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "buddhism-and-science",
+        "id": "urn:uuid:8e3d15b5-b9b0-5536-82df-329dfc9ae80f",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/buddhism-and-science.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/buddhism-and-science.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/buddhism-and-science",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "carnes-fine-sheridan 2019 diversity-statements",
+        "id": "urn:uuid:4187061c-835d-53fb-8ca7-110af87fac2f",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/carnes-fine-sheridan_2019_diversity-statements.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/carnes-fine-sheridan_2019_diversity-statements.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/carnes-fine-sheridan_2019_diversity-statements",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "carrera-oscar 2019 voices-of-buddhaghosa",
+        "id": "urn:uuid:d16e8920-a9c3-5a34-936d-cb321a9d6ebd",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/carrera-oscar_2019_voices-of-buddhaghosa.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/carrera-oscar_2019_voices-of-buddhaghosa.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/carrera-oscar_2019_voices-of-buddhaghosa",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "carrithers-michael 2014 anthropology-as-irony",
+        "id": "urn:uuid:7d7a8089-3e9f-5c09-a860-5c7f97b5f680",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/carrithers-michael_2014_anthropology-as-irony.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/carrithers-michael_2014_anthropology-as-irony.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/carrithers-michael_2014_anthropology-as-irony",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "caturarakkha",
+        "id": "urn:uuid:a3b9f55a-ea5f-5a0b-9a13-bb706503f3a4",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/caturarakkha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/caturarakkha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/caturarakkha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chah 1980 taste-of-freedom",
+        "id": "urn:uuid:5d5b7e54-4eda-59b0-b0fd-27af6afa131d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chah_1980_taste-of-freedom.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chah_1980_taste-of-freedom.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chah_1980_taste-of-freedom",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chah 2007 unshakable-peace",
+        "id": "urn:uuid:eb5ae2e2-5d1c-52ae-93ca-1be8a1f22fae",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chah_2007_unshakable-peace.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chah_2007_unshakable-peace.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chah_2007_unshakable-peace",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chakme 2017 confession-to-earth-lords",
+        "id": "urn:uuid:e6edeb6e-f87c-5220-8d0e-b4e7317934d0",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chakme_2017_confession-to-earth-lords.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chakme_2017_confession-to-earth-lords.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chakme_2017_confession-to-earth-lords",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chan-ks 2002 buddhist-pilgrimage",
+        "id": "urn:uuid:74328408-aecd-5765-88a8-906c9fdbf0c8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chan-ks_2002_buddhist-pilgrimage.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chan-ks_2002_buddhist-pilgrimage.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chan-ks_2002_buddhist-pilgrimage",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chandako 2019 kor-what",
+        "id": "urn:uuid:55639825-a16d-5c60-bd84-d74dcdac16a8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chandako_2019_kor-what.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chandako_2019_kor-what.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chandako_2019_kor-what",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chandler-stuart 2002 globalizing-chinese-culture",
+        "id": "urn:uuid:562f1917-ca24-54ed-907f-0bd1e9de06fe",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chandler-stuart_2002_globalizing-chinese-culture.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chandler-stuart_2002_globalizing-chinese-culture.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chandler-stuart_2002_globalizing-chinese-culture",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chang-gordon-c 2023 revolution-and-witchcraft",
+        "id": "urn:uuid:3aebd195-7538-51fa-ad91-ecde5601dcea",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chang-gordon-c_2023_revolution-and-witchcraft.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chang-gordon-c_2023_revolution-and-witchcraft.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chang-gordon-c_2023_revolution-and-witchcraft",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "changchup 2018 bringing-sickness-onto-the-path",
+        "id": "urn:uuid:b9e8caf4-8325-55dc-8e5c-fdfdd31688f1",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/changchup_2018_bringing-sickness-onto-the-path.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/changchup_2018_bringing-sickness-onto-the-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/changchup_2018_bringing-sickness-onto-the-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chen-ruxin 2018 nandimitravadana-living-text-from",
+        "id": "urn:uuid:5f3ef669-1587-5185-97cc-51a0769179f6",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chen-ruxin_2018_nandimitravadana-living-text-from.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chen-ruxin_2018_nandimitravadana-living-text-from.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chen-ruxin_2018_nandimitravadana-living-text-from",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chiodelli-et-al 2018 effects-of-mindfulness-intervention",
+        "id": "urn:uuid:9bace4de-a009-5ca5-bf2e-ccc466f0d706",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chiodelli-et-al_2018_effects-of-mindfulness-intervention.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chiodelli-et-al_2018_effects-of-mindfulness-intervention.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chiodelli-et-al_2018_effects-of-mindfulness-intervention",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "choji-yuki-et-al 2025 factors-influencing-chopstick-use",
+        "id": "urn:uuid:ddec33f0-957b-5870-b430-028e190d7820",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/choji-yuki-et-al_2025_factors-influencing-chopstick-use.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/choji-yuki-et-al_2025_factors-influencing-chopstick-use.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/choji-yuki-et-al_2025_factors-influencing-chopstick-use",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-gyaltsen 2019 four-powers-confession",
+        "id": "urn:uuid:1d0560f0-7f40-5994-91aa-428ddce2fefc",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-gyaltsen_2019_four-powers-confession.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-gyaltsen_2019_four-powers-confession.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-gyaltsen_2019_four-powers-confession",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 1956 devavatara",
+        "id": "urn:uuid:bcb4a361-e3f1-5fbf-9039-37a0d34bee26",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_1956_devavatara.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_1956_devavatara.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_1956_devavatara",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2017 great-perfection",
+        "id": "urn:uuid:a1fae2c5-d998-5c57-ada4-886a5873b946",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2017_great-perfection.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2017_great-perfection.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2017_great-perfection",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2018 in-praise-of-tso-pema",
+        "id": "urn:uuid:e53c337d-535e-588a-bbcb-d3e5a6708919",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2018_in-praise-of-tso-pema.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2018_in-praise-of-tso-pema.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2018_in-praise-of-tso-pema",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2019 plea-to-those-who-present-red-offerings",
+        "id": "urn:uuid:5f0d657f-a55b-5013-bfda-01b7a22a4d75",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2019_plea-to-those-who-present-red-offerings.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2019_plea-to-those-who-present-red-offerings.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2019_plea-to-those-who-present-red-offerings",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2020 four-point-advice",
+        "id": "urn:uuid:97e835a4-fbf6-5263-a7d4-76e9e2c6dde8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2020_four-point-advice.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2020_four-point-advice.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2020_four-point-advice",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2020 opening-door-of-dharma",
+        "id": "urn:uuid:c3ab7cc4-ce90-5573-ac5c-e4a2d3c966d0",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2020_opening-door-of-dharma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2020_opening-door-of-dharma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2020_opening-door-of-dharma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2021 advice-to-myself",
+        "id": "urn:uuid:922e9c9d-6f36-5991-b810-defcb879090d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2021_advice-to-myself.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2021_advice-to-myself.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2021_advice-to-myself",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2021 drops-of-nectarous-advice",
+        "id": "urn:uuid:30c49f39-094e-5b16-a9dd-19b21cff5842",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2021_drops-of-nectarous-advice.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2021_drops-of-nectarous-advice.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2021_drops-of-nectarous-advice",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2021 great-stake-to-the-heart",
+        "id": "urn:uuid:3adabd3f-e52c-566a-a39b-9d3e9b0e9816",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2021_great-stake-to-the-heart.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2021_great-stake-to-the-heart.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2021_great-stake-to-the-heart",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2021 khandros-plea",
+        "id": "urn:uuid:22792e40-3744-5c1e-b00a-d0e480fa6983",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2021_khandros-plea.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2021_khandros-plea.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2021_khandros-plea",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "chokyi-lodro 2022 for-nubla-chopel",
+        "id": "urn:uuid:1642e3be-0b7a-50a8-a1f6-a50e8d98738a",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/chokyi-lodro_2022_for-nubla-chopel.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/chokyi-lodro_2022_for-nubla-chopel.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/chokyi-lodro_2022_for-nubla-chopel",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "choong-mk 2011 pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas",
+        "id": "urn:uuid:321668c8-7495-5759-bac9-a0683e3d59ea",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/choong-mk_2011_pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/choong-mk_2011_pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/choong-mk_2011_pali-and-chinese-versions-of-the-devata-and-devaputta-samyuttas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "choong-mk 2018 entering-arising-affliction-rahula",
+        "id": "urn:uuid:9cd14dfe-3f9c-5710-a072-2b76df5c071b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/choong-mk_2018_entering-arising-affliction-rahula.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/choong-mk_2018_entering-arising-affliction-rahula.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/choong-mk_2018_entering-arising-affliction-rahula",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "choong-mun-keat 2012 bala-samyutta-comparison",
+        "id": "urn:uuid:c04ddb11-1169-5632-9a8e-841b3d52dab1",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/choong-mun-keat_2012_bala-samyutta-comparison.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/choong-mun-keat_2012_bala-samyutta-comparison.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/choong-mun-keat_2012_bala-samyutta-comparison",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "choong-mun-keat 2014 gamani-samyutta-comparison",
+        "id": "urn:uuid:ac9fd56e-abfb-5c95-9ab9-cab8d67fed9c",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/choong-mun-keat_2014_gamani-samyutta-comparison.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/choong-mun-keat_2014_gamani-samyutta-comparison.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/choong-mun-keat_2014_gamani-samyutta-comparison",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cintita 2012 what-did-the-buddha-think-of-women",
+        "id": "urn:uuid:114029fd-cc48-5822-a394-c07e9a467d1e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cintita_2012_what-did-the-buddha-think-of-women.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cintita_2012_what-did-the-buddha-think-of-women.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cintita_2012_what-did-the-buddha-think-of-women",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cintita 2013 cushion-or-world",
+        "id": "urn:uuid:30b92437-c7a8-5a31-970d-ef7955b224a4",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cintita_2013_cushion-or-world.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cintita_2013_cushion-or-world.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cintita_2013_cushion-or-world",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cintita 2015 buddhist-life-buddhist-path",
+        "id": "urn:uuid:6e6ec922-3b7e-570b-aa0f-ff445acba31a",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cintita_2015_buddhist-life-buddhist-path.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cintita_2015_buddhist-life-buddhist-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cintita_2015_buddhist-life-buddhist-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cintita 2018 am-i-my-khandas",
+        "id": "urn:uuid:0ab0c68a-dcab-5727-a132-b8a32ecc1336",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cintita_2018_am-i-my-khandas.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cintita_2018_am-i-my-khandas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cintita_2018_am-i-my-khandas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "clarke-shayne 2021 curious-cases-where-buddha-did-not-make-a-rule",
+        "id": "urn:uuid:b5850993-98a4-5110-addf-b2e55fd6abcd",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/clarke-shayne_2021_curious-cases-where-buddha-did-not-make-a-rule.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/clarke-shayne_2021_curious-cases-where-buddha-did-not-make-a-rule.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/clarke-shayne_2021_curious-cases-where-buddha-did-not-make-a-rule",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "concise-pali-dictionary",
+        "id": "urn:uuid:08d60669-6aa4-51d4-9545-a71f147a1af0",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/concise-pali-dictionary.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/concise-pali-dictionary.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/concise-pali-dictionary",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cousins 2013 early-development-of-buddhist-literature",
+        "id": "urn:uuid:f5ee7b5e-6962-5be4-8856-3639a6a972ee",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cousins_2013_early-development-of-buddhist-literature.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cousins_2013_early-development-of-buddhist-literature.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cousins_2013_early-development-of-buddhist-literature",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cowen-alan-et-al 2017 distinct-categories-of-emotion",
+        "id": "urn:uuid:d332b0b6-5d6d-5460-8ccb-6da51afa4758",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cowen-alan-et-al_2017_distinct-categories-of-emotion.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cowen-alan-et-al_2017_distinct-categories-of-emotion.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cowen-alan-et-al_2017_distinct-categories-of-emotion",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cox-laurence-et-al 2009 border-country-dharma",
+        "id": "urn:uuid:d6e62e9d-9fac-58ea-8bd4-1f838aebf1c8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cox-laurence-et-al_2009_border-country-dharma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cox-laurence-et-al_2009_border-country-dharma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cox-laurence-et-al_2009_border-country-dharma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "cribb-joe 1980 kaniskas-buddha-coins",
+        "id": "urn:uuid:53e38e1c-20a7-5adf-aa5e-f7aa238297df",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/cribb-joe_1980_kaniskas-buddha-coins.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/cribb-joe_1980_kaniskas-buddha-coins.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/cribb-joe_1980_kaniskas-buddha-coins",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "culture-and-psychology",
+        "id": "urn:uuid:b91c2cc6-da34-599e-8b0e-6c6a2ed85248",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/culture-and-psychology.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/culture-and-psychology.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/culture-and-psychology",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "damann-taylor-j-et-al 2023 persistence-of-gender-biases-in-europe",
+        "id": "urn:uuid:bf86c3ef-cb4a-515d-9aa0-f9e7a4e24b6b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/damann-taylor-j-et-al_2023_persistence-of-gender-biases-in-europe.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/damann-taylor-j-et-al_2023_persistence-of-gender-biases-in-europe.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/damann-taylor-j-et-al_2023_persistence-of-gender-biases-in-europe",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "deleanu-f 2019 how-gnosis-met-logos-story-of",
+        "id": "urn:uuid:b1319150-bf86-529d-befb-86013d72755b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/deleanu-f_2019_how-gnosis-met-logos-story-of.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/deleanu-f_2019_how-gnosis-met-logos-story-of.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/deleanu-f_2019_how-gnosis-met-logos-story-of",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "desbordes-et-al 2012 ordinary-amygdala-effects-of-meditation",
+        "id": "urn:uuid:ea0cb95b-a50a-5e80-92a1-b513f671a2b8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/desbordes-et-al_2012_ordinary-amygdala-effects-of-meditation.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/desbordes-et-al_2012_ordinary-amygdala-effects-of-meditation.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/desbordes-et-al_2012_ordinary-amygdala-effects-of-meditation",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "desilva 1976 psychology-of-emotions",
+        "id": "urn:uuid:da6f125b-70bb-5698-af04-4251b64d2592",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/desilva_1976_psychology-of-emotions.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/desilva_1976_psychology-of-emotions.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/desilva_1976_psychology-of-emotions",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "devido-elise 2009 taixu-in-vietnam",
+        "id": "urn:uuid:9f4b7979-097b-5ed3-9c6a-dc4761b7456b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/devido-elise_2009_taixu-in-vietnam.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/devido-elise_2009_taixu-in-vietnam.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/devido-elise_2009_taixu-in-vietnam",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammadinna 2021 bhiksuni-sailas-rebuttal-of-maras",
+        "id": "urn:uuid:0b2a0c2c-3151-5cc0-b9e7-bceeac44ac9f",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammadinna_2021_bhiksuni-sailas-rebuttal-of-maras.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammadinna_2021_bhiksuni-sailas-rebuttal-of-maras.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammadinna_2021_bhiksuni-sailas-rebuttal-of-maras",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 1990 encounters",
+        "id": "urn:uuid:6e9c0ff6-00d5-5cc5-8938-ee97d334d97c",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_1990_encounters.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_1990_encounters.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_1990_encounters",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 1991 steadfast-gaze-shrine",
+        "id": "urn:uuid:d6109ea4-79b0-5705-bca7-e57ededcdf81",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_1991_steadfast-gaze-shrine.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_1991_steadfast-gaze-shrine.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_1991_steadfast-gaze-shrine",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 1996 navel-of-the-earth",
+        "id": "urn:uuid:cd183931-591d-5e39-b529-bf4f6d4253e5",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_1996_navel-of-the-earth.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_1996_navel-of-the-earth.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_1996_navel-of-the-earth",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2006 broken-buddha",
+        "id": "urn:uuid:90bc01f4-9894-5c5f-a153-05f8fa8bff65",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2006_broken-buddha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2006_broken-buddha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2006_broken-buddha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 caves-of-the-paccekabuddhas",
+        "id": "urn:uuid:ac112b34-a6eb-5bea-a362-0dde0e0dd7a8",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_caves-of-the-paccekabuddhas.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_caves-of-the-paccekabuddhas.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_caves-of-the-paccekabuddhas",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 food-of-awakening",
+        "id": "urn:uuid:72e89e8f-dd64-5809-b83e-5886f8125c22",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_food-of-awakening.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_food-of-awakening.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_food-of-awakening",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 sacred-island",
+        "id": "urn:uuid:6ca20ab1-2b53-5c86-b908-dc9c2d481f2b",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_sacred-island.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_sacred-island.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_sacred-island",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 sankassa",
+        "id": "urn:uuid:925ef4bb-39a2-5826-a447-c33325bc58fa",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_sankassa.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_sankassa.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_sankassa",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 smoking",
+        "id": "urn:uuid:bc98789c-13ca-5958-8c70-6ab59be58daa",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_smoking.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_smoking.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_smoking",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2008 toilet",
+        "id": "urn:uuid:b63aa250-9b4f-5e6d-82d0-6deee38ed592",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2008_toilet.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2008_toilet.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2008_toilet",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2009 ancient-sri-lanka",
+        "id": "urn:uuid:6e01b624-10aa-51da-8130-64dccf89bfdd",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2009_ancient-sri-lanka.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2009_ancient-sri-lanka.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2009_ancient-sri-lanka",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2009 building-bridges",
+        "id": "urn:uuid:05d2f820-042f-58b4-b095-e83151c6e13c",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2009_building-bridges.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2009_building-bridges.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2009_building-bridges",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2009 europes-first-temple",
+        "id": "urn:uuid:b1b64b83-ad8f-5eab-a56c-4812fe09f8f0",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2009_europes-first-temple.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2009_europes-first-temple.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2009_europes-first-temple",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2009 kalmyks",
+        "id": "urn:uuid:a63b7786-6cb2-5dfb-9fe3-913ad800227e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2009_kalmyks.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2009_kalmyks.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2009_kalmyks",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2010 ashokas-engineers",
+        "id": "urn:uuid:e03110fd-526c-51c1-9a51-1a2cfe267946",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2010_ashokas-engineers.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2010_ashokas-engineers.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2010_ashokas-engineers",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2011 buddha-travels",
+        "id": "urn:uuid:9a78e4f6-4570-5a05-a124-f92b2d625d15",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2011_buddha-travels.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2011_buddha-travels.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2011_buddha-travels",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2011 dalai-lama",
+        "id": "urn:uuid:f74b2012-80a9-5611-ab70-9b84376a6c58",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2011_dalai-lama.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2011_dalai-lama.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2011_dalai-lama",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2012 bharhut",
+        "id": "urn:uuid:2cd1464b-8cb5-5d59-ab49-2501b224ce37",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2012_bharhut.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2012_bharhut.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2012_bharhut",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2012 prinsep-discovers-ashoka",
+        "id": "urn:uuid:4fda5b57-b86f-5505-b4da-dc41f660827e",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2012_prinsep-discovers-ashoka.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2012_prinsep-discovers-ashoka.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2012_prinsep-discovers-ashoka",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2013 buddhist-peoples-review",
+        "id": "urn:uuid:29ca41fb-a259-59f8-afc6-0373c5d01042",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2013_buddhist-peoples-review.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2013_buddhist-peoples-review.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2013_buddhist-peoples-review",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2013 like-milk-and-water-mixed",
+        "id": "urn:uuid:6b25813f-66b8-5f9a-ab9f-2cbd148d6787",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2013_like-milk-and-water-mixed.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2013_like-milk-and-water-mixed.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2013_like-milk-and-water-mixed",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2015 buddha-you-never-knew",
+        "id": "urn:uuid:375ba738-99f6-5179-adc5-60b92803414a",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2015_buddha-you-never-knew.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2015_buddha-you-never-knew.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2015_buddha-you-never-knew",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2015 buddhas-toothbrush",
+        "id": "urn:uuid:4db17355-3467-5c80-a8b2-7013988d3481",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2015_buddhas-toothbrush.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2015_buddhas-toothbrush.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2015_buddhas-toothbrush",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2015 nature-in-ebts",
+        "id": "urn:uuid:90c75658-e5fc-55f8-8dab-f7414c48ea5d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2015_nature-in-ebts.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2015_nature-in-ebts.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2015_nature-in-ebts",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2015 what-is-kamma",
+        "id": "urn:uuid:f7dd5e39-34fe-5af0-bfeb-8f06e34a7a11",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2015_what-is-kamma.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2015_what-is-kamma.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2015_what-is-kamma",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2016 big-buddhas-of-bamiyan",
+        "id": "urn:uuid:92ac5b27-20ca-561f-b9c1-5104b1d71397",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2016_big-buddhas-of-bamiyan.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2016_big-buddhas-of-bamiyan.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2016_big-buddhas-of-bamiyan",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2016 buddhism-trees-and-forests",
+        "id": "urn:uuid:0b6505db-6ef1-5d0f-89c6-2838f1f5199a",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2016_buddhism-trees-and-forests.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2016_buddhism-trees-and-forests.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2016_buddhism-trees-and-forests",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2018 jesus-and-the-buddha",
+        "id": "urn:uuid:bdd119b8-70e8-5a75-a92d-63432b89c570",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2018_jesus-and-the-buddha.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2018_jesus-and-the-buddha.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2018_jesus-and-the-buddha",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2019 first-yellow-robes",
+        "id": "urn:uuid:359dfb59-8d40-55f4-a3ad-d6cc4328d14d",
+        "modified": "2026-11-15T02:00:03Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2019_first-yellow-robes.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2019_first-yellow-robes.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2019_first-yellow-robes",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2019 mary-foster",
+        "id": "urn:uuid:090bda8c-b851-5e0c-9bc2-c0ba184a0a79",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2019_mary-foster.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2019_mary-foster.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2019_mary-foster",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 buddha-as-a-teacher",
+        "id": "urn:uuid:a717e61f-25b8-5a48-9112-94ff79112e77",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_buddha-as-a-teacher.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_buddha-as-a-teacher.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_buddha-as-a-teacher",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 buddhism-and-the-incorruptible-body",
+        "id": "urn:uuid:9515ec42-94d3-5bf5-9f50-43f6f6d2049b",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_buddhism-and-the-incorruptible-body.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_buddhism-and-the-incorruptible-body.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_buddhism-and-the-incorruptible-body",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 erotica-in-the-pali-tipitaka",
+        "id": "urn:uuid:017f1903-5008-5807-aa75-278cf3333a15",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_erotica-in-the-pali-tipitaka.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_erotica-in-the-pali-tipitaka.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_erotica-in-the-pali-tipitaka",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 eye-transplant-and-pound-of-flesh",
+        "id": "urn:uuid:eb08e3f5-d35d-5503-8531-8ab6c38ef53a",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_eye-transplant-and-pound-of-flesh.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_eye-transplant-and-pound-of-flesh.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_eye-transplant-and-pound-of-flesh",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 is-it-possible-to-transfer-merit",
+        "id": "urn:uuid:414195eb-a8aa-500e-9e45-8eb378aa09b9",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_is-it-possible-to-transfer-merit.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_is-it-possible-to-transfer-merit.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_is-it-possible-to-transfer-merit",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 iyothee-tass",
+        "id": "urn:uuid:23398d2a-d91b-5dfc-a5e3-192d1cf7c1c3",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_iyothee-tass.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_iyothee-tass.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_iyothee-tass",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 mt-kailash",
+        "id": "urn:uuid:b09f4539-ff4c-541a-b083-9779c29f017e",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_mt-kailash.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_mt-kailash.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_mt-kailash",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 real-sal-flower",
+        "id": "urn:uuid:b7c2515b-99f8-5a87-94c0-8a8adb911cd0",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_real-sal-flower.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_real-sal-flower.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_real-sal-flower",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 sanctuary-forgotten-buddhist-tradition",
+        "id": "urn:uuid:67e0d22c-a7bc-5f1f-b065-de8a9a14ff5f",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_sanctuary-forgotten-buddhist-tradition.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_sanctuary-forgotten-buddhist-tradition.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_sanctuary-forgotten-buddhist-tradition",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2020 sri-lanka-and-tibet",
+        "id": "urn:uuid:afdc8036-8536-57b8-8e4d-b1638b9e1e18",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2020_sri-lanka-and-tibet.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2020_sri-lanka-and-tibet.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2020_sri-lanka-and-tibet",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2021 out-of-the-ordinary",
+        "id": "urn:uuid:16214c49-538f-5f4a-b181-9d2f327e3d39",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2021_out-of-the-ordinary.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2021_out-of-the-ordinary.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2021_out-of-the-ordinary",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2022 footprints-in-the-dust",
+        "id": "urn:uuid:9ca43741-95c2-58e8-8ffa-ec6380a8eac8",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2022_footprints-in-the-dust.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2022_footprints-in-the-dust.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2022_footprints-in-the-dust",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dhammika 2022 lumbini",
+        "id": "urn:uuid:f7ca4c13-0127-57e4-b5e0-76f42e873a57",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dhammika_2022_lumbini.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dhammika_2022_lumbini.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dhammika_2022_lumbini",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "diem-nguyen-thi 2012 role-of-animals-in-indian-buddhism-with",
+        "id": "urn:uuid:a9d0d788-00cc-5cc7-8457-b151905d0876",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/diem-nguyen-thi_2012_role-of-animals-in-indian-buddhism-with.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/diem-nguyen-thi_2012_role-of-animals-in-indian-buddhism-with.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/diem-nguyen-thi_2012_role-of-animals-in-indian-buddhism-with",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ding-yu-et-al 2024 when-one-true-faith-trumps-all",
+        "id": "urn:uuid:ee08ff3c-4475-5fde-829f-90933b1ac74e",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/ding-yu-et-al_2024_when-one-true-faith-trumps-all.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/ding-yu-et-al_2024_when-one-true-faith-trumps-all.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/ding-yu-et-al_2024_when-one-true-faith-trumps-all",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dipamkara-atisha 2017 lamp-for-path-to-enlightenment",
+        "id": "urn:uuid:3b0d1324-677a-589d-8f16-ed57e65b20c4",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dipamkara-atisha_2017_lamp-for-path-to-enlightenment.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dipamkara-atisha_2017_lamp-for-path-to-enlightenment.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dipamkara-atisha_2017_lamp-for-path-to-enlightenment",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "disimone-c 2016 da16-comparison",
+        "id": "urn:uuid:f942f3f3-7f26-582d-8c6b-e0fb857313e6",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/disimone-c_2016_da16-comparison.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/disimone-c_2016_da16-comparison.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/disimone-c_2016_da16-comparison",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dissanayake-mudiyanselage 2022 vinaya-therapeutic",
+        "id": "urn:uuid:31e193bc-429f-57b2-8ba3-369ccb121549",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dissanayake-mudiyanselage_2022_vinaya-therapeutic.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dissanayake-mudiyanselage_2022_vinaya-therapeutic.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dissanayake-mudiyanselage_2022_vinaya-therapeutic",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dixon-graham 2015 assertion-and-restraint",
+        "id": "urn:uuid:6389894b-598b-5e5f-9b6d-1074369b55d4",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dixon-graham_2015_assertion-and-restraint.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dixon-graham_2015_assertion-and-restraint.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dixon-graham_2015_assertion-and-restraint",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dn02",
+        "id": "urn:uuid:8e284be2-0783-5265-9b11-ab5350fcb496",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dn02.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dn02.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dn02",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dn22",
+        "id": "urn:uuid:eab424b9-c51f-50dc-8bf7-42a466f9d9ce",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dn22.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dn22.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dn22",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dodrupchen-jikme-tenpe-nyima 2014 on-the-ignorance-of-the-learned",
+        "id": "urn:uuid:87fbe24d-40e5-50d2-aaf0-37a06c4bceae",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dodrupchen-jikme-tenpe-nyima_2014_on-the-ignorance-of-the-learned.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dodrupchen-jikme-tenpe-nyima_2014_on-the-ignorance-of-the-learned.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dodrupchen-jikme-tenpe-nyima_2014_on-the-ignorance-of-the-learned",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dodrupchen 2004 offering-flowers",
+        "id": "urn:uuid:379a8216-ac04-5ad2-bce4-5ae99b27e37d",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dodrupchen_2004_offering-flowers.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dodrupchen_2004_offering-flowers.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dodrupchen_2004_offering-flowers",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dorji-tsering 2020 objectless-loving-kindness-compassion",
+        "id": "urn:uuid:35e0416a-ecbd-5d8b-9471-924d0a4caa5c",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dorji-tsering_2020_objectless-loving-kindness-compassion.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dorji-tsering_2020_objectless-loving-kindness-compassion.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dorji-tsering_2020_objectless-loving-kindness-compassion",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dtun-t 2009 this-is-the-path",
+        "id": "urn:uuid:173cdd85-a06c-51e9-b3f8-3dfdac846899",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dtun-t_2009_this-is-the-path.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dtun-t_2009_this-is-the-path.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dtun-t_2009_this-is-the-path",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "duc-anthony-le 2018 framework-for-buddhist-environmentalism",
+        "id": "urn:uuid:6c71554f-e9fe-57e3-b605-0fea72bbc35e",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/duc-anthony-le_2018_framework-for-buddhist-environmentalism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/duc-anthony-le_2018_framework-for-buddhist-environmentalism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/duc-anthony-le_2018_framework-for-buddhist-environmentalism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "duddul-pema 2022 awakening-to-joy",
+        "id": "urn:uuid:30f7c5dd-510f-5590-bcf6-8cf355fa2ebe",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/duddul-pema_2022_awakening-to-joy.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/duddul-pema_2022_awakening-to-joy.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/duddul-pema_2022_awakening-to-joy",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dun 2005 gifts-he-left-behind",
+        "id": "urn:uuid:21e5c7d7-6264-5434-b89a-432339495b42",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dun_2005_gifts-he-left-behind.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dun_2005_gifts-he-left-behind.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dun_2005_gifts-he-left-behind",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dundul 2004 advice-for-giving-up-meat",
+        "id": "urn:uuid:41d882ae-f975-5630-b546-99c7da889b0c",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dundul_2004_advice-for-giving-up-meat.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dundul_2004_advice-for-giving-up-meat.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dundul_2004_advice-for-giving-up-meat",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dundul 2013 advice-on-the-worldly-concerns",
+        "id": "urn:uuid:52d571e4-e068-5ad3-94fa-feefdf55e70b",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dundul_2013_advice-on-the-worldly-concerns.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dundul_2013_advice-on-the-worldly-concerns.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dundul_2013_advice-on-the-worldly-concerns",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dundul 2013 heaven-of-solitude",
+        "id": "urn:uuid:6fe3aa62-3c74-5892-90ab-1cf1bf39e207",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dundul_2013_heaven-of-solitude.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dundul_2013_heaven-of-solitude.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dundul_2013_heaven-of-solitude",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dwivedi-kedar 1994 meditation-in-buddhism",
+        "id": "urn:uuid:7855944d-54df-5414-a9d6-eefb9576fd19",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dwivedi-kedar_1994_meditation-in-buddhism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dwivedi-kedar_1994_meditation-in-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dwivedi-kedar_1994_meditation-in-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "dyer-alison 2018 female-authority",
+        "id": "urn:uuid:88fb0451-56e2-5c9a-b37d-42934bfff0b5",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/dyer-alison_2018_female-authority.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/dyer-alison_2018_female-authority.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/dyer-alison_2018_female-authority",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "ecocrisis-perspectives",
+        "id": "urn:uuid:35d4de60-1480-5868-97b5-668ab1127e48",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/ecocrisis-perspectives.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/ecocrisis-perspectives.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/ecocrisis-perspectives",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "edelglass-william 2009 interbeing",
+        "id": "urn:uuid:255cd684-663e-5ae8-807c-d12e5d564484",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/edelglass-william_2009_interbeing.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/edelglass-william_2009_interbeing.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/edelglass-william_2009_interbeing",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "efurd-david 2018 western-india-in-the-aftermath",
+        "id": "urn:uuid:32d8a630-2f67-5356-8a1b-12b7464c8d6c",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/efurd-david_2018_western-india-in-the-aftermath.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/efurd-david_2018_western-india-in-the-aftermath.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/efurd-david_2018_western-india-in-the-aftermath",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "eisner-leila-et-al 2024 impact-of-marriage-equality-campaigns-on",
+        "id": "urn:uuid:d2835cee-369f-5c22-8108-c4dcc3f36fc0",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/eisner-leila-et-al_2024_impact-of-marriage-equality-campaigns-on.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/eisner-leila-et-al_2024_impact-of-marriage-equality-campaigns-on.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/eisner-leila-et-al_2024_impact-of-marriage-equality-campaigns-on",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "elwell-frank 2013 sociocultural-systems",
+        "id": "urn:uuid:169ae745-d1e5-58a8-a43c-5c3346944b16",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/elwell-frank_2013_sociocultural-systems.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/elwell-frank_2013_sociocultural-systems.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/elwell-frank_2013_sociocultural-systems",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "endevelt-kinneret-et-al 2024 zoom-out",
+        "id": "urn:uuid:fcba3860-943b-57ad-be4e-1112b1f19eae",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/endevelt-kinneret-et-al_2024_zoom-out.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/endevelt-kinneret-et-al_2024_zoom-out.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/endevelt-kinneret-et-al_2024_zoom-out",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "engel-david 2009 landscapes-of-law",
+        "id": "urn:uuid:efb0a295-bed8-53ab-ae06-6c0217c7f4af",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/engel-david_2009_landscapes-of-law.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/engel-david_2009_landscapes-of-law.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/engel-david_2009_landscapes-of-law",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "everard-et-al 2019 viewpoint-are-well-intended-buddhist-practices",
+        "id": "urn:uuid:073db740-fdde-5027-8532-f7d0455ea5f8",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/everard-et-al_2019_viewpoint-are-well-intended-buddhist-practices.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/everard-et-al_2019_viewpoint-are-well-intended-buddhist-practices.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/everard-et-al_2019_viewpoint-are-well-intended-buddhist-practices",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fa-hsien",
+        "id": "urn:uuid:db0a7b79-7401-556e-8fdb-e5dceba38a43",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/fa-hsien.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/fa-hsien.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/fa-hsien",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "farrell-henry-et-al 2023 moral-economy-of-high-tech-modernism",
+        "id": "urn:uuid:e62a24ca-f8b8-5b5e-870c-077d550f7966",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/farrell-henry-et-al_2023_moral-economy-of-high-tech-modernism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/farrell-henry-et-al_2023_moral-economy-of-high-tech-modernism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/farrell-henry-et-al_2023_moral-economy-of-high-tech-modernism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "faure-bernard 2017 can-and-should-neuroscience-naturalize-buddhism",
+        "id": "urn:uuid:68c50d8d-fc9d-55cb-b3c4-9e93dcc6122d",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/faure-bernard_2017_can-and-should-neuroscience-naturalize-buddhism.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/faure-bernard_2017_can-and-should-neuroscience-naturalize-buddhism.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/faure-bernard_2017_can-and-should-neuroscience-naturalize-buddhism",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fenn-mavis-l 2001 teaching-buddhism-in-west",
+        "id": "urn:uuid:407ab64f-0278-5f65-be91-c5489f33e19a",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/fenn-mavis-l_2001_teaching-buddhism-in-west.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/fenn-mavis-l_2001_teaching-buddhism-in-west.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/fenn-mavis-l_2001_teaching-buddhism-in-west",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fpmt 1981 bodhisattva-vows",
+        "id": "urn:uuid:3c1128dd-1c90-5cf3-8b00-3eaf5ed04eaa",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/fpmt_1981_bodhisattva-vows.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/fpmt_1981_bodhisattva-vows.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/fpmt_1981_bodhisattva-vows",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "metadata": {
+        "title": "fuang 1993 awareness-itself",
+        "id": "urn:uuid:fb3f7909-08fd-519e-bb6b-18633bc7df50",
+        "modified": "2026-11-15T02:00:04Z",
+        "languages": [
+          "zh"
+        ]
+      },
+      "links": [
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/fuang_1993_awareness-itself.pdf",
+          "type": "application/pdf"
+        },
+        {
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "href": "https://avatarqz.github.io/pic/smallpdfs/zh/fuang_1993_awareness-itself.md",
+          "type": "text/markdown"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://avatarqz.github.io/pic/#/smallpdfs/zh/fuang_1993_awareness-itself",
+          "type": "text/html"
+        }
+      ],
+      "images": []
+    }
+  ]
+}
