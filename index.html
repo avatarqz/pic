@@ -19,6 +19,73 @@
     .footnotes { font-size: .9em; color: #555; margin-top: 2em; }
     .footnotes ol { padding-left: 1.6em; }
     .fn-back { margin-left: .35em; }
+
+    /* footnote hover / click popover */
+    .fn-popover {
+      position: fixed;
+      z-index: 9999;
+      box-sizing: border-box;
+      width: max-content;
+      min-width: 140px;
+      max-width: min(430px, calc(100vw - 24px));
+      padding: 10px 14px 6px;
+      border: 1px solid #cddccd;
+      border-radius: 8px;
+      background: #fff;
+      color: #333;
+      font-size: .86rem;
+      line-height: 1.65;
+      text-align: left;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, .16);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(4px);
+      transition: opacity .12s ease, transform .12s ease, visibility .12s;
+      pointer-events: none;
+    }
+    .fn-popover.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      pointer-events: auto;
+    }
+    .fn-popover::before {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      border: 1px solid #cddccd;
+      transform: rotate(45deg);
+      left: var(--arrow-x, 50%);
+      margin-left: -5px;
+    }
+    .fn-popover.fn-pop-top::before { bottom: -6px; border-top: 0; border-left: 0; }
+    .fn-popover.fn-pop-bottom::before { top: -6px; border-bottom: 0; border-right: 0; }
+    /* invisible bridge so the pointer can travel across the gap into the popover */
+    .fn-popover.fn-pop-top::after {
+      content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px;
+    }
+    .fn-popover.fn-pop-bottom::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 14px;
+    }
+    .fn-pop-body {
+      max-height: min(50vh, 340px);
+      overflow: auto;
+      overflow-wrap: anywhere;
+      padding-right: 2px;
+    }
+    .fn-pop-body p { margin: .35em 0; }
+    .fn-pop-body .fn-back { display: none; }
+    .fn-pop-foot {
+      margin-top: 6px;
+      padding-top: 4px;
+      border-top: 1px dashed #e0e6e0;
+      font-size: .78rem;
+      text-align: right;
+    }
+    .fn-pop-foot a { color: #2c662d; text-decoration: none; }
+    .fn-pop-foot a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -27,6 +94,14 @@
   <script src="vendor_search.min.js"></script>
   <script src="wiki-pages.js"></script>
   <script>
+  // A deep link like #/twha5/index.html is a docsify route, not a document —
+  // docsify would fetch "twha5/index.html.md" and render a blank page. Send
+  // such hashes straight to the real standalone HTML app.
+  (function () {
+    var m = (location.hash || '').match(/^#\/(twha5\/[^?#]*)/);
+    if (m) location.replace('/' + m[1].replace(/\/$/, '') + (/\.html?$/i.test(m[1]) ? '' : '/index.html'));
+  })();
+
   // Known wikilink targets that have a corresponding page in this repo.
   // Anything else is rendered as plain text (no dead links), since the full
   // vault is not hosted here.
@@ -186,9 +261,178 @@
     return result;
   }
 
+  // --- Footnote popover (hover / click / focus) --------------------------
+  // The footnote definitions themselves stay in the page (the list at the
+  // bottom); the popover clones the matching <li> so its rendered HTML
+  // (links, emphasis, etc.) is shared without duplicating markup.
+  var fnPop = null, fnPopTimer = null, fnPinned = null, fnActiveRef = null, fnFocusOpened = null;
+
+  function ensureFnPop() {
+    if (fnPop) return fnPop;
+    fnPop = document.createElement('div');
+    fnPop.className = 'fn-popover';
+    fnPop.setAttribute('role', 'dialog');
+    fnPop.setAttribute('aria-label', '脚注');
+    fnPop.setAttribute('aria-hidden', 'true');
+    fnPop.innerHTML = '<div class="fn-pop-body"></div>' +
+      '<div class="fn-pop-foot"><a href="#" class="fn-pop-jump">跳至脚注 ↩</a></div>';
+    document.body.appendChild(fnPop);
+    fnPop.addEventListener('mouseenter', function () { clearTimeout(fnPopTimer); });
+    fnPop.addEventListener('mouseleave', function () { if (!fnPinned) scheduleHideFnPop(); });
+    fnPop.querySelector('.fn-pop-body').addEventListener('click', function (e) {
+      var link = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (link) hideFnPop();
+    });
+    fnPop.querySelector('.fn-pop-jump').addEventListener('click', function (e) {
+      e.preventDefault();
+      var ref = fnActiveRef;
+      hideFnPop();
+      if (ref) jumpToAnchor(ref);
+    });
+    return fnPop;
+  }
+
+  function fillFnPop(a) {
+    var pop = ensureFnPop();
+    var href = a.getAttribute('href') || '';
+    var id = href.charAt(0) === '#' ? href.slice(1) : href;
+    var def = document.getElementById(id);
+    if (!def) return false;
+    var clone = def.cloneNode(true);
+    var junk = clone.querySelectorAll('.fn-back, [id]');
+    for (var i = junk.length - 1; i >= 0; i--) {
+      if (junk[i].classList.contains('fn-back')) junk[i].parentNode.removeChild(junk[i]);
+      else junk[i].removeAttribute('id');
+    }
+    pop.querySelector('.fn-pop-body').innerHTML = clone.innerHTML;
+    return true;
+  }
+
+  function positionFnPop(a) {
+    var pop = ensureFnPop();
+    pop.className = 'fn-popover is-open fn-pop-top';
+    pop.style.visibility = 'hidden';
+    var r = a.getBoundingClientRect();
+    var pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var vw = document.documentElement.clientWidth;
+    var vh = window.innerHeight;
+    var gap = 10;
+    var left = r.left + r.width / 2 - pw / 2;
+    left = Math.max(8, Math.min(left, vw - pw - 8));
+    var placement, top;
+    if (r.top - ph - gap >= 8) {
+      placement = 'top';
+      top = r.top - ph - gap;
+    } else {
+      placement = 'bottom';
+      top = r.bottom + gap;
+    }
+    top = Math.max(8, Math.min(top, vh - ph - 8));
+    pop.className = 'fn-popover is-open fn-pop-' + placement;
+    pop.style.left = Math.round(left) + 'px';
+    pop.style.top = Math.round(top) + 'px';
+    var ax = Math.round(Math.max(12, Math.min(r.left + r.width / 2 - left, pw - 12)));
+    pop.style.setProperty('--arrow-x', ax + 'px');
+    pop.style.visibility = '';
+    pop.setAttribute('aria-hidden', 'false');
+  }
+
+  function showFnPop(a, pin) {
+    clearTimeout(fnPopTimer);
+    if (!fillFnPop(a)) return;
+    if (pin) fnPinned = a;
+    else if (fnPinned && fnPinned !== a) fnPinned = null;
+    fnActiveRef = a;
+    positionFnPop(a);
+  }
+
+  function hideFnPop() {
+    clearTimeout(fnPopTimer);
+    fnPinned = null;
+    fnActiveRef = null;
+    fnFocusOpened = null;
+    if (fnPop) {
+      fnPop.className = 'fn-popover';
+      fnPop.style.visibility = '';
+      fnPop.setAttribute('aria-hidden', 'true');
+    }
+  }
+
+  function scheduleHideFnPop() {
+    clearTimeout(fnPopTimer);
+    fnPopTimer = setTimeout(function () {
+      if (!fnPinned) hideFnPop();
+    }, 180);
+  }
+
+  function jumpToAnchor(a) {
+    var href = a.getAttribute('href') || '';
+    var id = href.charAt(0) === '#' ? href.slice(1) : href;
+    var el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (history.replaceState) history.replaceState(null, '', '#' + id);
+    }
+  }
+
+  document.addEventListener('mouseover', function (e) {
+    var t = e.target;
+    var a = (t && t.closest) ? t.closest('sup.fn-ref a') : null;
+    if (!a) return;
+    if (fnActiveRef === a && fnPop && fnPop.classList.contains('is-open')) return;
+    showFnPop(a, false);
+  });
+  document.addEventListener('mouseout', function (e) {
+    var t = e.target;
+    var a = (t && t.closest) ? t.closest('sup.fn-ref a') : null;
+    if (!a) return;
+    var to = e.relatedTarget;
+    if (fnPop && to && fnPop.contains(to)) return;
+    if (!fnPinned) scheduleHideFnPop();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!fnPinned) return;
+    var t = e.target;
+    if (fnPop && fnPop.contains(t)) return;
+    if (t && t.closest && t.closest('sup.fn-ref a')) return;
+    hideFnPop();
+  });
+
+  document.addEventListener('focusin', function (e) {
+    var t = e.target;
+    var a = (t && t.closest) ? t.closest('sup.fn-ref a') : null;
+    if (a) { showFnPop(a, true); fnFocusOpened = a; }
+  });
+  document.addEventListener('focusout', function (e) {
+    if (!fnPinned) return;
+    setTimeout(function () {
+      var a = document.activeElement;
+      if (a && ((fnPop && fnPop.contains(a)) ||
+          (a.closest && a.closest('sup.fn-ref a') === fnPinned))) return;
+      hideFnPop();
+    }, 0);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && fnPop && fnPop.classList.contains('is-open')) hideFnPop();
+  });
+
+  window.addEventListener('scroll', function (e) {
+    if (!fnActiveRef || !fnPop || !fnPop.classList.contains('is-open')) return;
+    if (fnPop.contains(e.target)) return;
+    if (!document.body.contains(fnActiveRef)) { hideFnPop(); return; }
+    var r = fnActiveRef.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) { hideFnPop(); return; }
+    positionFnPop(fnActiveRef);
+  }, true);
+  window.addEventListener('resize', function () {
+    if (fnActiveRef && fnPop && fnPop.classList.contains('is-open')) positionFnPop(fnActiveRef);
+  });
+  window.addEventListener('hashchange', hideFnPop);
+
   // Footnote links are same-page anchors. docsify would otherwise treat the
   // bare "#fn-1" hash as a route and 404, so we intercept the click in the
-  // capture phase (before docsify's own handler) and scroll natively.
+  // capture phase (before docsify's own handler) and handle them here.
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
@@ -205,6 +449,26 @@
         return;
       }
     }
+    // Standalone HTML apps (e.g. twha5) must bypass docsify's SPA router.
+    var htmlA = t.closest('a[href]');
+    if (htmlA) {
+      var hh = htmlA.getAttribute('href') || '';
+      var hashApp = hh.match(/^#\/(twha5\/[^?#]*)/);
+      if (hashApp) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var p = hashApp[1].replace(/\/$/, '');
+        window.open(/\/index\.html$/i.test(p) ? '/' + p : '/' + p + '/index.html', '_blank', 'noopener');
+        return;
+      }
+      if (/\.html?(\?|$)/i.test(hh) && hh.indexOf('://') === -1 && hh.charAt(0) !== '#') {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var realHtml = hh.charAt(0) === '/' ? hh.slice(1) : hh;
+        window.open(realHtml, '_blank', 'noopener');
+        return;
+      }
+    }
     // any relative .md link (catalog books) — captured for the route rewrite below
     var mdA = t.closest('a[href]');
     // footnote reference <a> sits inside <sup class="fn-ref">, so match the
@@ -213,12 +477,18 @@
     if (a) {
       e.preventDefault();
       e.stopImmediatePropagation();
-      var href = a.getAttribute('href') || '';
-      var id = href.charAt(0) === '#' ? href.slice(1) : href;
-      var el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        if (history.replaceState) history.replaceState(null, '', '#' + id);
+      if (a.classList.contains('fn-back')) {
+        hideFnPop();
+        jumpToAnchor(a);
+        return;
+      }
+      // A focus event precedes the click when a reference is activated with a
+      // mouse or keyboard; that first click keeps the popover open.
+      if (fnPinned === a && fnFocusOpened !== a && fnPop && fnPop.classList.contains('is-open')) {
+        hideFnPop();
+      } else {
+        showFnPop(a, true);
+        fnFocusOpened = null;
       }
       return;
     }
