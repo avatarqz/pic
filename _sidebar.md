@@ -3,6 +3,7 @@
   * [七库合并总目（1230 篇 · 统一搜索）](all-catalog.md)
   * [Anālayo 研究资料库（60 PDF）](analayo/index.md)
   * [OPDS 目录（1.2 XML / 2.0 JSON）](opds/index.md)
+  * [世界历史地图（The World Historical Atlas）](/twha5/index.html)
 
 * 摄异门分研究（《瑜伽师地论》）
   * [结论总表](yogacara/06_结论总表.md)
@@ -30,3 +31,6 @@
 
 * 学报总目
   * [PTS 学报总目](pts.md)
+
+* 大智度论（100 卷 · md_gfm）
+  * [《大智度论》100 卷总目](md_gfm/index.md)
