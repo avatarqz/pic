@@ -3,6 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <title>《瑜伽师地论》摄异门分 · 加注研究</title>
+  <script>
+  // md_gfm-hash-alias: make root-level 1509-xxx routes (e.g. old links or
+  // direct URLs) resolve to md_gfm/1509-xxx.md instead of 404.
+  (function () {
+    function fixHash() {
+      var h = location.hash || '';
+      if (/^#\/1509-/.test(h) && !/^#\/md_gfm\//.test(h)) {
+        history.replaceState(null, '', location.pathname + location.search + '#/md_gfm/' + h.slice(2));
+      }
+    }
+    fixHash();
+    window.addEventListener('hashchange', fixHash);
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="vendor_vue.css">
   <style>
@@ -620,7 +634,8 @@
             p.indexOf('src/site/notes/') === 0 || p.indexOf('smallpdfs/') === 0 ||
             p.indexOf('ebooks/') === 0 || p.indexOf('04journal/') === 0 ||
             p.indexOf('abhk俱舍論福严/') === 0 ||
-            p.indexOf('妙法蓮華經sdp-dila/') === 0;
+            p.indexOf('妙法蓮華經sdp-dila/') === 0 ||
+            p.indexOf('福嚴慧日講義/') === 0;
         }
         function renderSidebar(tree) {
           var nav = document.querySelector('.sidebar-nav');
@@ -642,10 +657,12 @@
           // Fixed local entries: not guaranteed to be in the GitHub tree (served locally).
           html += '<li><a href="#/all-catalog.md">七库合并总目（1230 篇 · 统一搜索）</a></li>';
           html += '<li><a href="#/abhk俱舍論福严/index.md">俱舍論福严（91 篇）</a></li>';
+          html += '<li><a href="#/福嚴慧日講義/index.md">福嚴慧日講義（2015 篇）</a></li>';
           html += '<li><a href="#/妙法蓮華經sdp-dila/index.md">妙法蓮華經 SDP 對照（130 篇）</a></li>';
           html += '<li><a href="#/smallpdfs/zh/README.md">论文译文总目（629 篇）</a></li>';
           html += '<li><a href="#/ebooks/README.md">电子书库总目（242 篇）</a></li>';
           html += '<li><a href="#/pts.md">PTS 学报总目</a></li>';
+          html += '<li><a href="#/md_gfm/index.md">《大智度论》100 卷（md_gfm）</a></li>';
           Object.keys(groups).sort().forEach(function (g) {
             if (g === '(root)') {
               groups[g].sort().forEach(function (p) {
