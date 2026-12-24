@@ -635,7 +635,8 @@
             p.indexOf('ebooks/') === 0 || p.indexOf('04journal/') === 0 ||
             p.indexOf('abhk俱舍論福严/') === 0 ||
             p.indexOf('妙法蓮華經sdp-dila/') === 0 ||
-            p.indexOf('福嚴慧日講義/') === 0;
+            p.indexOf('福嚴慧日講義/') === 0 ||
+            p.indexOf('福嚴慧日講義_md/') === 0;
         }
         function renderSidebar(tree) {
           var nav = document.querySelector('.sidebar-nav');
@@ -658,6 +659,7 @@
           html += '<li><a href="#/all-catalog.md">七库合并总目（1230 篇 · 统一搜索）</a></li>';
           html += '<li><a href="#/abhk俱舍論福严/index.md">俱舍論福严（91 篇）</a></li>';
           html += '<li><a href="#/福嚴慧日講義/index.md">福嚴慧日講義（2015 篇）</a></li>';
+          html += '<li><a href="#/福嚴慧日講義_md/index.md">福嚴慧日講義 Markdown（2015 篇）</a></li>';
           html += '<li><a href="#/妙法蓮華經sdp-dila/index.md">妙法蓮華經 SDP 對照（130 篇）</a></li>';
           html += '<li><a href="#/smallpdfs/zh/README.md">论文译文总目（629 篇）</a></li>';
           html += '<li><a href="#/ebooks/README.md">电子书库总目（242 篇）</a></li>';
